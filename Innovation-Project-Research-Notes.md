@@ -27,3 +27,6 @@ https://www.youtube.com/watch?v=vfDNJMSduJo
 
 # Rogelio's Notes
 - [[Rogelio's innovation project notes 9‐23‐2024]]
+
+# Weston's Notes
+- [[Weston's innovation project notes 9‐23‐24]]
