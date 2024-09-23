@@ -15,3 +15,6 @@ https://www.youtube.com/watch?v=vfDNJMSduJo
 
 # Joseph's Notes
 - [[joseph's innovation project notes 9‐23‐24]]
+
+# Phanaelah's Notes
+- [[Phanaelah Innovation Project Notes 9 23 24]]
