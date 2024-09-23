@@ -11,4 +11,4 @@ https://www.youtube.com/watch?v=vfDNJMSduJo
 - learn most by catching them erupt
 
 # Lucas Notes
--[[Lucas's Innovation Project Notes 9‐23‐24]]
+- [[Lucas's Innovation Project Notes 9‐23‐24]]
