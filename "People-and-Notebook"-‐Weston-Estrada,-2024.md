@@ -1,3 +1,4 @@
+*Please forgive us if any of these notes were not intended as jokes.*
 - "people and notebook" - Weston 2024
 - "wifi"
 - "The livgotnoh"
