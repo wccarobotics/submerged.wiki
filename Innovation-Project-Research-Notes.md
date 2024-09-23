@@ -11,4 +11,3 @@ https://www.youtube.com/watch?v=vfDNJMSduJo
 - learn most by catching them erupt
 
 # Lucas Notes
-https://github.com/wccarobotics/submerged.wiki.git
