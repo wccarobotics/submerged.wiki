@@ -30,3 +30,6 @@ https://www.youtube.com/watch?v=vfDNJMSduJo
 
 # Weston's Notes
 - [[Weston's innovation project notes 9‐23‐24]]
+
+# William's Notes
+- [[william's inovation project notes]]
