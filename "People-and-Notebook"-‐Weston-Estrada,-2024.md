@@ -1,0 +1,19 @@
+- "people and notebook" - Weston 2024
+- "wifi"
+- "The livgotnoh"
+- "lost city of atlantis"
+- "fortnite" (Why, Leo?)
+- "red tide is bad"
+- "the big sea creatures"
+- "bad water"
+- "call of duty"
+- "the fish"
+- "the megalodch"
+- "the big monsters"
+- "end ocean hunger instead of world hunger"
+- "people that can breathe water"
+- "internet. gone."
+- "scratch under the water" (seriously, Nathaneal!)
+- "animals"
+- "submarine that needs internet"
+- "extinction :("
