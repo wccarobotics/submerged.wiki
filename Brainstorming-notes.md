@@ -10,5 +10,4 @@
 
 # ideas for innovation project
 - [[Serious Ideas]]
-- [["People and Notebook" ‐Weston Estrada, 2024 (aka the Joke Notes)
-]]
+- [["People and Notebook" ‐Weston Estrada, 2024 (aka the Joke Notes)]]
