@@ -12,3 +12,6 @@ https://www.youtube.com/watch?v=vfDNJMSduJo
 
 # Lucas Notes
 - [[Lucas's Innovation Project Notes 9‐23‐24]]
+
+# Joseph Notes
+- [[joseph's innovation project notes 9‐23‐24]]
