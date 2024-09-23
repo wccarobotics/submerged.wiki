@@ -1,0 +1,9 @@
+- used to come up with ideas
+- identify problem before thinking of solution
+- get all ideas
+- build on others' ideas
+- write problem as question
+- write all ideas
+- see if you can combine ideas
+- find best ideas
+- write selected ideas
