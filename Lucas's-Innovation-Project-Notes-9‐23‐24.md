@@ -13,3 +13,4 @@
 - sea cucumbers in trench
 - deepest fish (snail fish) at 26,000 feet
 - big single celled organisms
+- plastic found in trench
