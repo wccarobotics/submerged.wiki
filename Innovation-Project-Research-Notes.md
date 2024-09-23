@@ -10,8 +10,8 @@ https://www.youtube.com/watch?v=vfDNJMSduJo
 - 4 teams doing different work
 - learn most by catching them erupt
 
-# Lucas Notes
+# Lucas's Notes
 - [[Lucas's Innovation Project Notes 9‐23‐24]]
 
-# Joseph Notes
+# Joseph's Notes
 - [[joseph's innovation project notes 9‐23‐24]]
