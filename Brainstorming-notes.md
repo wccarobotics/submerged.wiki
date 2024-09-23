@@ -7,3 +7,6 @@
 - see if you can combine ideas
 - find best ideas
 - write selected ideas
+
+# ideas for innovation project
+- [[Serious Ideas]]
