@@ -13,7 +13,7 @@
 - garden in submarine
 
 # Cramped In Submersibles
-- No Solution
+- No Proposed Solution
 
 # Trash
 - cleaning robots
@@ -29,5 +29,6 @@
 - dust catching nets
 
 # Animals are Dying
-- No Solution
+- No Proposed Solution
 - Idk if this is a real note or a joke note.
+- Animals will die until God returns.
