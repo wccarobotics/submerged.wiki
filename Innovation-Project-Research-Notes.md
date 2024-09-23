@@ -16,6 +16,12 @@ https://www.youtube.com/watch?v=vfDNJMSduJo
 # Joseph's Notes
 - [[joseph's innovation project notes 9‐23‐24]]
 
+# Caleb's Notes
+- [[Caleb's Innovation Project Notes on 09‐23‐24]]
+
+# Diego's Notes
+- [[Diegos innovation project notes 9‐23‐24]]
+
 # Phanaelah's Notes
 - [[Phanaelah Innovation Project Notes]]
 
