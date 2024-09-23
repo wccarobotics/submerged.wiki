@@ -2,7 +2,7 @@
 - "people and notebook" - Weston 2024
 - "wifi" Why are you addicted to ytshorts?
 - "The livgotnoh"
-- "lost city of atlantis" It's fake/
+- "lost city of atlantis" It's fake
 - "fortnite" (Why, Leo?)
 - "red tide is bad" Yes it is
 - "the big sea creatures" 
