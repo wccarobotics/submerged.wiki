@@ -18,3 +18,6 @@ https://www.youtube.com/watch?v=vfDNJMSduJo
 
 # Phanaelah's Notes
 - [[Phanaelah Innovation Project Notes]]
+
+# Rogelio's Notes
+- [[Rogelio's innovation project notes 9‐23‐2024]]
