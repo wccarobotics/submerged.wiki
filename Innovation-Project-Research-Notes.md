@@ -18,6 +18,3 @@ https://www.youtube.com/watch?v=vfDNJMSduJo
 
 # Phanaelah's Notes
 - [[Phanaelah Innovation Project Notes]]
-
-# Phanaelah's Notes
-- [[Phanaelah Innovation Project Notes 9 23 24]]
