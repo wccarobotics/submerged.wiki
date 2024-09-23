@@ -1,20 +1,20 @@
 *Please forgive us if any of these notes were not intended as jokes.*
 - "people and notebook" - Weston 2024
-- "wifi"
+- "wifi" Why are you addicted to ytshorts?
 - "The livgotnoh"
-- "lost city of atlantis"
+- "lost city of atlantis" It's fake/
 - "fortnite" (Why, Leo?)
-- "red tide is bad"
-- "the big sea creatures"
-- "bad water"
-- "call of duty"
+- "red tide is bad" Yes it is
+- "the big sea creatures" 
+- "bad water" what's bad water?
+- "call of duty" There's already cod in the ocean.
 - "the fish"
 - "the megalodch"
 - "the big monsters"
 - "end ocean hunger instead of world hunger"
-- "people that can breathe water"
-- "internet. gone."
+- "people that can breathe water" You're not God
+- "internet. gone." Good no more tiktoc.
 - "scratch under the water" (seriously, Nathaneal!)
 - "animals"
-- "submarine that needs internet"
-- "extinction :("
+- "submarine that needs internet" You need a break from social media.
+- "extinction :(" Could be a real problem.
