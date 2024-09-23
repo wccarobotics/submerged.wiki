@@ -1,0 +1,4 @@
+-Fishes lack faces
+-Sunless
+-larger animals rely on bacteria
+-Animals blend in with their surroundings
