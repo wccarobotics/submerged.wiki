@@ -11,3 +11,23 @@
 
 # No Food
 - garden in submarine
+
+# Cramped In Submersibles
+- No Solution
+
+# Trash
+- cleaning robots
+
+# Oil Spills
+- oil catching robots
+
+# Pressure
+- strong alloy
+- "stepped hull"
+
+# Dust in Water
+- dust catching nets
+
+# Animals are Dying
+- No Solution
+- Idk if this is a real note or a joke note.
