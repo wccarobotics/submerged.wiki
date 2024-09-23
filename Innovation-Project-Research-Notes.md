@@ -9,3 +9,6 @@ https://www.youtube.com/watch?v=vfDNJMSduJo
 - 3 eruptions last 30 years
 - 4 teams doing different work
 - learn most by catching them erupt
+
+# Lucas Notes
+https://github.com/wccarobotics/submerged.wiki.git
