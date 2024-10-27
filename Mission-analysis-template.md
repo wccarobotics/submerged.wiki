@@ -1,3 +1,5 @@
+Examine the mission model(s).  Make sure they are built and function correctly.
+
 For each set of available points:
 
 - What are different ways we could score those points?
