@@ -2,6 +2,7 @@ Examine the mission model(s).  Make sure they are built and function correctly.
 
 For each set of available points:
 
+- How many points is this worth?  What needs to be done to score them?
 - What are different ways we could score those points?
   - Passive or active attachments?
   - What shape attachments?  How would they move?
