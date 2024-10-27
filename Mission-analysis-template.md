@@ -3,6 +3,7 @@ For each set of available points:
 - What are different ways we could score those points?
   - Passive or active attachments?
   - What shape attachments?  How would they move?
-- How difficult would it be to score these points?
+  - How high would the attachment need to reach?
+- How difficult would it be to score these points? (On a scale of 1 to 10, 1 being very easy and 10 being extremely hard).
 - Build a prototype attachment and test it out.  Get a picture taken and record the picture in the wiki.
   
