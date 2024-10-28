@@ -2,4 +2,14 @@
 
 - How many points is this worth?  What needs to be done to score them?
     
-   -
+   - 30 points in total actually.
+
+- What are different ways we could score those points?
+  
+   - Passive or active attachments?
+
+       - we could use a active attachment actually
+
+   - What shape attachments? How would they move?
+
+       - 
