@@ -8,8 +8,32 @@
   
    - Passive or active attachments?
 
-       - we could use a active attachment actually
+       - we could use a passive attachment actually
 
    - What shape attachments? How would they move?
 
-       - 
+       - well, it could have a bar at the end, and it could push the yellow thing so the shark (Markus) can go freely into the water
+ 
+   - How high would the attachment need to reach?
+
+       - not that high actually because the yellow lever is very low and that will make things easier
+
+   - How reliable would the scoring mechanism be?
+
+      - well, it depends actually if the tires slip if you don't clean it. Or if you put the wrong code in the robot. But after that, its reliable
+
+- How difficult would it be to score these points? (On a scale of 1 to 10, 1 being very easy and 10 being extremely hard).
+
+   - well kind of like 7. Because there are the krill to avoid along the way and part of the shipwreck is sticking out. 
+
+- How would the robot get into position to score these points? How hard would that be?
+ 
+   - well, it depends where you are to start. if you started closer to it, it would be easier
+
+- How long would it take to score these points?
+
+   - yeah, not that long. According to my big brain calculations, all you have to do is get up close, push it, then go back. Not that hard
+
+- How fun would it be to score these points?
+
+   - eh. not that fun. Because you just push it. Nothing fancy here
