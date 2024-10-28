@@ -3,12 +3,16 @@
 # 20 points - no longer on coral nursery
 
 - What are different ways we could score those points?
+
 we could build attachments   we can watch a video to help us get answers 
 
   - Passive or active attachments?   
+
 WE CAN USE BOTH because for the passive we can push the coral buds and attive for the two last ones 
+
      - What shape attachments?  How would 
 they move?
+
 we have to use hooks and it would move be coding 
   - How high would the 
 attachment need to reach? 
