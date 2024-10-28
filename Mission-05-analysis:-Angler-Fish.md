@@ -9,7 +9,7 @@
  
   - Passive or active attachments?
 
-active attachments
+passive attachments
   - What shape attachments?  How would they move?
 
    they would be like a rectangular kind of hand thing that can grab it
