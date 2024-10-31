@@ -41,3 +41,41 @@
    - eh. not that fun. Because you just push it. Nothing fancy here
 
 # Shark in habitat
+
+- How many points is this worth?  What needs to be done to score them?
+
+  - 10 points. to put it in that oval which is its habitat.
+
+-  What are different ways we could score those points?
+
+   - Passive or active attachments?
+
+      - active actually
+
+   - What shape attachments? How would they move?
+
+      - well, we could make an attachment that has 2 long bars that can pull and push the shark.
+
+   - How high would the attachment need to reach?
+
+      - actually, it just needs to go up and over the shark and go back down to pull the shark.
+
+   - How reliable would the scoring mechanism be? 
+
+      - uh I think that it would be a 50/50 chance of it to work or not, but we will try to make it more reliable.
+
+- How difficult would it be to score these points? (On a scale of 1 to 10, 1 being very easy and 10 being extremely hard).
+
+   - I think a 4 or 5. because it depends how reliable the attachment is and I'm pretty sure that it will slip or something.
+
+- How would the robot get into position to score these points? How hard would that be?
+
+   - it would have to do this right after it pushes the yellow thing. I guess we need to modify the OG attachment. I Dunno.
+
+- How long would it take to score these points?
+
+   - kind of long because it needs to go around a mission model and try to get the shark.
+
+- How fun would it be to score these points?
+
+   - not fun either. it's going to be annoying to watch the shark slip off. Probably not going to do it anyways. 😤
