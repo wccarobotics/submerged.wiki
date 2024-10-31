@@ -25,8 +25,10 @@
   o score them?
    This question makes no sense😐.
 
+# 5 Points Each: Reef Segments Upright.
 
-- How many points is this worth?  What needs to be done t
+- How many points is this worth?  What needs to be done to score?
+     5 points each, reef segments upright.
 - What are different ways we could score those points?
   -  Passive or active attachments?
     Active attachments.
