@@ -12,7 +12,7 @@
 
    - What shape attachments? How would they move?
 
-       - well, it could have a bar at the end, and it could push the yellow thing so the shark (Markus) can go freely into the water
+       - well, it could have a bar at the end, and it could push the yellow thing so Marcus Bartholomeu the 3rd jr.(shark) can go freely into the water
  
    - How high would the attachment need to reach?
 
