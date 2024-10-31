@@ -20,7 +20,12 @@ How difficult would it be to score these points? (On a scale of 1 to 10, 1 being
 Probably about a 7.
 
 How would the robot get into position to score these points? How hard would that be?
+We could move it from home when we cross the field. It would not be that difficult.
+
 How long would it take to score these points?
+It may take a while, because we need to collect the krill.
+
 How fun would it be to score these points?
+I think it would be pretty fun.
 Build a prototype attachment and test it out. Get a picture taken and record the picture in the wiki.
 [ Ad](https://github.com/wccarobotics/submerged/wiki/_new?wiki%5Bname%5D=_Footer)
