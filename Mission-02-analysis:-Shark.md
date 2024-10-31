@@ -2,7 +2,7 @@
 
 - How many points is this worth?  What needs to be done to score them?
     
-   - 30 points in total actually.
+   - 30 points in total actually. To push the yellow thing.
 
 - What are different ways we could score those points?
   
@@ -12,7 +12,7 @@
 
    - What shape attachments? How would they move?
 
-       - well, it could have a bar at the end, and it could push the yellow thing so Marcus Bartholomeu the 3rd jr.(shark) can go freely into the water
+       - well, it could have a Buncha bar at the end, and it could push the yellow thing so Marcus Bartholomeu the 3rd jr.(I don't even know the sharks name sorry if I spelled all of it wrong) can go freely into the water
  
    - How high would the attachment need to reach?
 
