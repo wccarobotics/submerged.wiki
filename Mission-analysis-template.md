@@ -4,9 +4,9 @@ For each set of available points:
 
 - How many points is this worth?  What needs to be done to score them?
 
-10 points, the krill will have to be partly in the whales mouth
-
 - What are different ways we could score those points?
+
+
   - Passive or active attachments?
   - What shape attachments?  How would they move?
   - How high would the attachment need to reach?
