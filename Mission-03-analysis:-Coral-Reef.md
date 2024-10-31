@@ -21,5 +21,6 @@
 - How would the robot get into position to score these points?  How hard would that be?
 - How long would it take to score these points?
 - How fun would it be to score these points?
+-not so fun 
 - Build a prototype attachment and test it out.  Get a picture taken and record the picture in the wiki.
   
