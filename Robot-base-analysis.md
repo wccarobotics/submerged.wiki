@@ -15,7 +15,7 @@
 
 
 # "People and Notebook" Notes
-- ![goofy](https://github.com/user-attachments/assets/d67e1c3e-9d65-4d6a-92b0-966ebcf697bb) (really, Nathaneal?)
+- sonic (really, Nathaneal?) ![goofy](https://github.com/user-attachments/assets/d67e1c3e-9d65-4d6a-92b0-966ebcf697bb)
 
 - We should do a race with the three robots to see which one is the fastest.
 - Use my robot (Your robot sucks)
