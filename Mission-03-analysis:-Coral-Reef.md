@@ -37,9 +37,9 @@
   - How high would the attachment need to reach?
      About 7 inches high.
   - How reliable would the scoring mechanism be?
-     Probably like half reliable😅. 
+     It could be helpful. 
 - How difficult would it be to score these points? (On a scale of 1 to 10, 1 being very easy and 10 being extremely hard).
-    Probably a 9.99999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999.
+   10..
 - How would the robot get into position to score these points?  How hard would that be?
    Maybe like 6 seconds and it would be kinda hard (probably).
 - How long would it take to score these points?
