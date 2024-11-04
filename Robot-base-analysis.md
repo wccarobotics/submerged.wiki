@@ -1,3 +1,5 @@
-# real notes
+# Real Notes
 
-# "people and notebook" notes
+# "Point Misunderstood" Notes
+
+# "People and Notebook" Notes
