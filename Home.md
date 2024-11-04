@@ -23,6 +23,10 @@ Welcome to the submerged wiki!
 - [[Mission 14 analysis: Sample Collection]]
 - [[Mission 15 analysis: Research Vessel]]
 
+# Robot Design
+
+[[Robot base analysis]]
+
 # Innovation Project
 
 - [[Innovation Project Research Notes]]
