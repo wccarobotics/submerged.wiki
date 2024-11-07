@@ -16,6 +16,12 @@ Write program to drive forward across field, turn around, and come back.  Measur
 
 Test at 50% speed and 100% speed to start with.
 
+# Turn accuracy
+
+Start robot in home.  Drive in rectangle around shipwreck.  Return to home.  Measure how close robot ended up to target position.
+
+Experiment with measuring 1, 3, 5 loops around shipwreck.
+
 # Stability
 
 Shake robot violently and see if it holds together.
