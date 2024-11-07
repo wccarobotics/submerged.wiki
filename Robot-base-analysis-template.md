@@ -14,3 +14,11 @@ Write program to drive forward across field, turn around, and come back.  Measur
 
 Test at 50% speed and 100% speed to start with.
 
+# Stability
+
+Shake robot violently and see if it holds together.
+
+Drop robot from 3 inches.
+
+
+
