@@ -12,7 +12,7 @@
 - We could pick one that is wider and smaller in length.
 - Attachment a passive is better for long run.
 - One that is not too big.
-
+- Choose the one we've coded with the most
 
 # "People and Notebook" Notes
 - sonic (really, Nathaneal?) ![goofy](https://github.com/user-attachments/assets/d67e1c3e-9d65-4d6a-92b0-966ebcf697bb)
