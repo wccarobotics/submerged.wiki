@@ -28,5 +28,9 @@ Shake robot violently and see if it holds together.
 
 Drop robot from 3 inches.
 
+# Other observations
 
+- Is the robot square?  Does it have a lot of flat edges for lining up?
+- How big is the robot?  Will that make it easier or harder to navigate the field and complete missions?
+- Attachments, what can we build?  How convenient are the motors to use?  What kind of motion can we create?
 
