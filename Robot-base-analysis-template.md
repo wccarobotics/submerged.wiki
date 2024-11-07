@@ -6,3 +6,11 @@ Need 2 attachments for each robot.  Measure time it takes to swap attachments 5 
 
 Write program to drive straight at full speed, measure time it takes to start from one wall and crash into other wall on Robot field.
 
+# Accuracy
+
+Clean wheels before test.
+
+Write program to drive forward across field, turn around, and come back.  Measure how close to starting position robot ends up on.
+
+Test at 50% speed and 100% speed to start with.
+
