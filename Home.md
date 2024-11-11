@@ -25,7 +25,7 @@ Welcome to the submerged wiki!
 
 # Robot Design
 
-- [[Robot base analysis]]
+- [[Robot base analysis brainstorming]]
 - [[Robot base analysis template]]
 
 # Innovation Project
