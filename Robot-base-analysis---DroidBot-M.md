@@ -2,6 +2,6 @@
 
 | Name | Test 1 | Test 2 | Test 3 | Test 4 | Test 5 | Average |
 | ---- | ------ | ------ | ------ | ------ | ------ | ------- |
-| Tester 1 | | | | | | |
-| Tester 2 | | | | | | |
+| Phanaelah & Payton | 8 | 8.5 | 10.4 | 7.8 | 6.3 |8.2 |
+| Leo & Weston | 10.1 | 8.5 | 7.1 | 4.8 | 6.4 | 7.4 |
 | Tester 3 | | | | | | |
