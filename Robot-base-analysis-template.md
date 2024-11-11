@@ -4,9 +4,11 @@ Slow motion footage for each test.
 
 Need 2 attachments for each robot.  Measure time it takes to swap attachments 5 times).
 
-| Name | Test 1 | Test 2 | Test 3 | Test 4 | Test 5 |
-| ---- | ------ | ------ | ------ | ------ | ------ |
-| | | | | | |
+| Name | Test 1 | Test 2 | Test 3 | Test 4 | Test 5 | Average |
+| ---- | ------ | ------ | ------ | ------ | ------ | ------- |
+| Tester 1 | | | | | | |
+| Tester 2 | | | | | | |
+| Tester 3 | | | | | | |
 
 # Robot Speed
 
