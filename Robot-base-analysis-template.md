@@ -4,6 +4,10 @@ Slow motion footage for each test.
 
 Need 2 attachments for each robot.  Measure time it takes to swap attachments 5 times).
 
+| Name | Test 1 | Test 2 | Test 3 | Test 4 | Test 5 |
+| ---- | ------ | ------ | ------ | ------ | ------ |
+| | | | | | |
+
 # Robot Speed
 
 Write program to drive straight at full speed, measure time it takes to start from one wall and crash into other wall on Robot field.
@@ -33,4 +37,5 @@ Drop robot from 3 inches.
 - Is the robot square?  Does it have a lot of flat edges for lining up?
 - How big is the robot?  Will that make it easier or harder to navigate the field and complete missions?
 - Attachments, what can we build?  How convenient are the motors to use?  What kind of motion can we create?
+
 
