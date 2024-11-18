@@ -24,9 +24,17 @@ For each set of available points:
 
  - pretty reliable 8.5(85%)
 - How difficult would it be to score these points? (On a scale of 1 to 10, 1 being very easy and 10 being extremely hard).
+
+-  5
 - How would the robot get into position to score these points?  How hard would that be?
+
+ - make a straight line and turning to get to the model(the attachment would already be in the position) 7
 - How long would it take to score these points?
+
+ - 10-15 seconds
 - How fun would it be to score these points?
+
+ -
 - Build a prototype attachment and test it out.  Get a picture taken and record the picture in the wiki.
   
 # Deliver creature to cold seep - 10 points
