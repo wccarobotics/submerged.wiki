@@ -1,3 +1,5 @@
+ # 20 PTS: Ship In Shipping Lane Touching Mat
+
 - How many points is this worth?  What needs to be done to score them?
 
 - What are different ways we could score those points?
