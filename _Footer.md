@@ -1,1 +1,0 @@
-you got to push the mission model unexpected encounter  and you need to make something to take the mission and take somewhere. the unknown creature is released that is 20 points. and if theunknown creature is at the least partly in the cold seep. 
