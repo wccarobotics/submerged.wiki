@@ -9,16 +9,20 @@ For each set of available points:
 
 - What are different ways we could score those points?
 
-
-
-
+ - by using an attachment that pushes the unknown creature
   - Passive or active attachments?
 
  - passive attachments
 
   - What shape attachments?  How would they move?
+
+  - a line shape attachment that just pushes it off
   - How high would the attachment need to reach?
+
+  - as high as the creature is to reach it
   - How reliable would the scoring mechanism be?
+
+ - pretty reliable 8.5(85%)
 - How difficult would it be to score these points? (On a scale of 1 to 10, 1 being very easy and 10 being extremely hard).
 - How would the robot get into position to score these points?  How hard would that be?
 - How long would it take to score these points?
