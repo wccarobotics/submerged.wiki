@@ -1,13 +1,22 @@
 Examine the mission model(s).  Make sure they are built and function correctly.
 
-For each set of available points:
+For each set of available points: 20, and 10
 
 - How many points is this worth?  What needs to be done to score them?
 
+  30,  for the first task, you need to  released  the unknown creature, for the 2nd task the unknown creature is at least partly in the cold seep
+
+
+
 - What are different ways we could score those points?
+
+-by using a attachment that can do each task fast 
 
 
   - Passive or active attachments?
+
+
+
   - What shape attachments?  How would they move?
   - How high would the attachment need to reach?
   - How reliable would the scoring mechanism be?
