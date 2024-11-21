@@ -1,6 +1,6 @@
 # Attachment Swapping
 | Name | Test 1 | Test 2 | Test 3 | Test 4 | Test 5 | Average |
 | ---- | ------ | ------ | ------ | ------ | ------ | ------- |
-| Joeseph and Caleb East | 5.3 | 7 | 6.7 | 6.8 | 5.2 | 6.2 |
-| Human | | | | | | |
-| Human | | | | | | |
+| Joeseph and Caleb | 5.3 | 7 | 6.7 | 6.8 | 5.2 | 6.2 |
+| Lucas and William | 6.6 | 6 | 5 | 4.7 | 7.7 | 6 |
+| Abbieh and Payton | 7.6 | 5.2 | 5.5 | 6.9 | 5.7 | 6.2 |
