@@ -1,1 +1,0 @@
-we need to build a attachment to do the mission model. the points or 10 to 20. and we need to make a attachment this reliably to get points. And it is easy to do so we save time.  
