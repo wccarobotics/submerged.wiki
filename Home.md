@@ -35,3 +35,4 @@ Welcome to the submerged wiki!
 # Innovation Project
 
 - [[Innovation Project Research Notes]]
+- [[Innovation Project]]
