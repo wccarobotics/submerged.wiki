@@ -1,2 +1,2 @@
 - We separate hydrogen and oxygen from water using electricity to breath. https://www.instructables.com/Separate-Hydrogen-and-Oxygen-from-Water-Through-El/
-- We need a co2 scrubber to separate the carbon dioxide from the oxygen, so we don't die of carbon dioxide poisoning. 
+- We need a co2 scrubber to separate the carbon dioxide from the oxygen, so we don't die of carbon dioxide poisoning. https://science.howstuffworks.com/carbon-dioxide-eliminated-aboard-spacecraft.htm
