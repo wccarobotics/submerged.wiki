@@ -2,6 +2,7 @@
 - Clear definition of the problem
 - Submarines are under water thus they don't have renewable air.
 - Clear, detailed research from a variety of sources
+- https://www.chemistrylearner.com/electrolysis-of-water.html,
 
 # Design
 - Clear evidence of an effective project plan 
