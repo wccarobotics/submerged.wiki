@@ -1,5 +1,6 @@
 # Identify
 - Clear definition of the problem
+- Submarines are under water thus they don't have renewable air.
 - Clear, detailed research from a variety of sources
 
 # Design
