@@ -1,9 +1,19 @@
 # Identify
+- Clear definition of the problem
+- Clear, detailed research from a variety of sources
 
 # Design
+- Clear evidence of an effective project plan 
+- Clear evidence that development process involved all team members 
 
 # Create
+- Detailed explanation pf innovation in solution
+- Detailed model/drawing that represents the solution
 
 # Iterate
+- Solution shared with multiple people/groups
+- Clear evidence of improvements based on feedback
 
 # Communicate 
+- Clear evidence of solution and its potential impact on others 
+- Presentation clearly shows pride or enthusiasm for their work
