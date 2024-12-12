@@ -35,5 +35,5 @@ Welcome to the submerged wiki!
 # Innovation Project
 
 - [[Innovation Project Research Notes]]
-- [[Innovation Project]]
+- [[Innovation Project Plan]]
 - [[FLL Innovation Project Grading Sheet]]
