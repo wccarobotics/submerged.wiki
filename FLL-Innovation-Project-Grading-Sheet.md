@@ -6,6 +6,7 @@
 
 # Design
 - Clear evidence of an effective project plan 
+  - [[Innovation Project Plan]]
 - Clear evidence that development process involved all team members 
 
 # Create
