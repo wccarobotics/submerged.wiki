@@ -11,7 +11,7 @@
 # Create
 - Detailed explanation pf innovation in solution
 - Detailed model/drawing that represents the solution
-  - Do electrolysis in front of judges (Hopefully don't kill them with hydrogen
+  - Do electrolysis in front of judges (Hopefully don't kill them with hydrogen)
 
 # Iterate
 - Solution shared with multiple people/groups
