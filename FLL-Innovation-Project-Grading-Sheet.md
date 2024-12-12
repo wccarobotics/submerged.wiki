@@ -9,7 +9,7 @@
 - Clear evidence that development process involved all team members 
 
 # Create
-- Detailed explanation pf innovation in solution
+- Detailed explanation of innovation in solution
 - Detailed model/drawing that represents the solution
   - Do electrolysis in front of judges (Hopefully don't kill them with hydrogen)
 
