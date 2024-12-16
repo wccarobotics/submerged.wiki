@@ -7,6 +7,7 @@
 
 # Other Observations
 
+
 -Is the robot square? Yes.  Does it have a lot of flat edge Is the robot square? Yes.  Does it have a lot of flas for lining up? Yes.
 - How big is the robot? | L8,w4.5,h4 | Will that make it easier or harder to navigate the field and complete missions? Yes.
 - Attachments, what can we build? One way door.  How convenient are the motors to use? Idk.  What kind of motion can we create? Forward.
