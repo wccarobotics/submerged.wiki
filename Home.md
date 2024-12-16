@@ -40,7 +40,7 @@ Welcome to the submerged wiki!
 
 # Engineering Logs
 
-- [[Engineering Log - Abbieh]]
+- [[Engineering Log Abbieh]]
 - [[Engineering Log - Alex]]
 - [[Engineering Log - Caleb]]
 - [[Engineering Log - Diego]]
