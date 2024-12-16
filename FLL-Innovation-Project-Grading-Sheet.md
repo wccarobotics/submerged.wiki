@@ -22,5 +22,7 @@
   - Fix based on expert's opinion 
 
 # Communicate 
-- Clear evidence of solution and its potential impact on others 
+- Clear evidence of solution and its potential impact on others
+  - Explain why breathing underwater will advance science 
 - Presentation clearly shows pride or enthusiasm for their work
+  - We breath it?
