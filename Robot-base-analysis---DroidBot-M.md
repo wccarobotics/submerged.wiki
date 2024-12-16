@@ -6,3 +6,9 @@
 | Leo & Weston | 10.1 | 8.5 | 7.1 | 4.8 | 6.4 | 7.4 | |
 | Joseph & Caleb | 5.4 | 5.6 | 5.7 | 6.1 | 4.8 | 5.5 | hard to swap |
 | Joseph & Leo | 4.8 | 4.9 | 4.6 | 3.6 | 4.2 | 4.4 | |
+
+# Other Observations
+
+- Is the robot square? Yes.  Does it have a lot of flat edge Is the robot square? Yes.  Does it have a lot of flat sides for lining up? 
+- How big is the robot?  Will that make it easier or harder to navigate the field and complete missions? 
+- Attachments, what can we build? How convenient are the motors to use? What kind of motion can we create?
