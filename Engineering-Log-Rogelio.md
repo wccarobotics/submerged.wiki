@@ -5,6 +5,6 @@ Each day, record what you DID and what you LEARNED.
 - What you did
  - build
 - What you did
-- building attachments
+ - learning basic fundamentals of building
 - What you learned
 - building ramps, and to scoop things up
