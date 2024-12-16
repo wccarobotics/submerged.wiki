@@ -9,6 +9,6 @@
 
 # Other Observations
 
-- Is the robot square? Does it have a lot of flat edge Is the robot square? Yes.  Does it have a lot of flat sides for lining up? 
-- How big is the robot?  Will that make it easier or harder to navigate the field and complete missions? 
-- Attachments, what can we build? How convenient are the motors to use? What kind of motion can we create?
+- Is the robot square? Yes. Does it have a lot of flat sides for lining up? Yes.
+- How big is the robot? L=4.5 in|W=5.5 in|H=3.5 in| Will that make it easier or harder to navigate the field and complete missions? Yeah.
+- Attachments, what can we build? A grabber or a pusher. How convenient are the motors to use? Kinda convenient. What kind of motion can we create? Side to side or up and down or just nothing.
