@@ -8,6 +8,7 @@
 - Clear evidence of an effective project plan 
   - [[Innovation Project Plan]]
 - Clear evidence that development process involved all team members 
+  - Everyone explains a bit
 
 # Create
 - Detailed explanation of innovation in solution
