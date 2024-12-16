@@ -2,9 +2,9 @@ Each day, record what you DID and what you LEARNED.
 
 # 12/16/2024
 
-- What you did
-- What you did
-- What you learned
+- I worked on the innovation project
+- I started work on AcuriTurn
+- I didn't really learn much
 
 # 12/19/2024
 
