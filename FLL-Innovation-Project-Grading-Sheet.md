@@ -11,6 +11,7 @@
 
 # Create
 - Detailed explanation of innovation in solution
+  - There's no way to breath underwater indefinitely
 - Detailed model/drawing that represents the solution
   - Do electrolysis in front of judges (Hopefully don't kill them with hydrogen)
 
