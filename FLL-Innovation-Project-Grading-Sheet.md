@@ -16,7 +16,9 @@
 
 # Iterate
 - Solution shared with multiple people/groups
+  - Talk to experts
 - Clear evidence of improvements based on feedback
+  - Fix based on expert's opinion 
 
 # Communicate 
 - Clear evidence of solution and its potential impact on others 
