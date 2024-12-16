@@ -3,5 +3,8 @@ Each day, record what you DID and what you LEARNED.
 # 12/16/2024
 
 - What you did
+ - build
 - What you did
+- building attachments
 - What you learned
+- building ramps, and to scoop things up
