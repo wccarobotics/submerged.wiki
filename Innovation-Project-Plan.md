@@ -1,2 +1,2 @@
-# plan
-- Reasearch
+# Plan
+- Follow the rubric 
