@@ -8,3 +8,9 @@ Each day, record what you DID and what you LEARNED.
  - learning basic fundamentals of building
 - What you learned
 - building ramps, and to scoop things up
+
+
+# 12/19/24 
+
+- discuss about robots
+- get the feel of robots
