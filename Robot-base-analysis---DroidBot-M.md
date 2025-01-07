@@ -7,6 +7,14 @@
 | Joseph & Caleb | 5.4 | 5.6 | 5.7 | 6.1 | 4.8 | 5.5 | hard to swap |
 | Joseph & Leo | 4.8 | 4.9 | 4.6 | 3.6 | 4.2 | 4.4 | |
 
+# Driving Accuracy
+
+Drive across field and back
+
+| Run 1 | Run 2 | Run 3 | Run 4 | Run 5 | Average |
+| ----- | ----- | ----- | ----- | ----- | ------- |
+
+
 # Other Observations
 
 - Is the robot square? Yes. Does it have a lot of flat sides for lining up? Yes.
