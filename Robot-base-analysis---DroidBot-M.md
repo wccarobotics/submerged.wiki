@@ -11,8 +11,9 @@
 
 Drive across field and back
 
-| Run 1 | Run 2 | Run 3 | Run 4 | Run 5 | Average |
-| ----- | ----- | ----- | ----- | ----- | ------- |
+| Speed | Run 1 | Run 2 | Run 3 | Run 4 | Run 5 | Average |
+| ----- | ----- | ----- | ----- | ----- | ----- | ------- |
+| 50% | 0.6 in (N) | 0.6 in (N) | 1 in (N) | 0.7 in (N) | 0.7 in (N) | |
 
 
 # Other Observations
