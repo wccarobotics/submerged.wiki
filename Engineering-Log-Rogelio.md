@@ -14,3 +14,10 @@ Each day, record what you DID and what you LEARNED.
 
 - discuss about robots
 - get the feel of robots
+
+
+# 1/7/2025
+
+- tested accuracy for robots
+- learned how to align robots
+- how to set up robots
