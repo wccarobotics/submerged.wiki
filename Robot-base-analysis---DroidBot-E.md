@@ -7,6 +7,15 @@
 |Nathanael&Joseph|5.5|5.6|6.0|7.0 |7.3| 5.1    
 |Nathanael&Phanaelah|7.2 |12.2 | 8.6| 10.3|6.7 | 8|
 
+# Driving Accuracy
+
+Drive across field and back
+
+| Speed | Run 1 | Run 2 | Run 3 | Run 4 | Run 5 | Average |
+| ----- | ----- | ----- | ----- | ----- | ----- | ------- |
+| 50% | 0.2 in (S) | 1.2 in (N) | 0.8 in (N) | 0.8 in (N) | 0.2 in (E) | |
+| 35% | hit mission model | 0.9 in (S) | 0.1 in (S) | 0.6 in (N) | 0.3 in (SSE) | |
+
 # Other Observations
 
 - Is the robot square? Yes. Does it have a lot of flat sides for lining up?  Yes.
