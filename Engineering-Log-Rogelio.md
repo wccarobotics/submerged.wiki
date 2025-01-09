@@ -2,11 +2,11 @@ Each day, record what you DID and what you LEARNED.
 
 # 12/16/2024
 
-- What you did
+
  - build
-- What you did
+
  - learning basic fundamentals of building
-- What you learned
+
 - building ramps, and to scoop things up
 
 
@@ -21,3 +21,8 @@ Each day, record what you DID and what you LEARNED.
 - tested accuracy for robots
 - learned how to align robots
 - how to set up robots
+
+# 1/9/2025
+- tested accuracy 
+- tried to figure out what was the best robot
+- small wheels did the best
