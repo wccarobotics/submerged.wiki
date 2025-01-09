@@ -11,7 +11,7 @@ Drive across field and back
 
 | Speed | Run 1 | Run 2 | Run 3 | Run 4 | Run 5 | Average | Average Deviation |
 | ----- | ----- | ----- | ----- | ----- | ----- | ------- | -- |
-| 50% |1.75 in (N) | 2.75 in (N) | 2.5 in (N) | 1.5 in (N) | 0.0 in | | |
+| 50% |1.75 in (N) | 2.75 in (N) | 2.5 in (N) | 1.5 in (N) | 0.0 in | 1.7 | 0.76 |
 
 # Other Observations
 
