@@ -5,6 +5,14 @@
 | Lucas and Paul | 4.300 | 6.700 | 5.8 | 4.6 | 4.7 | 5.2 | |
 | G.O.A.T (Caleb and Joseph) | 3.7 | 6.7 | 5.1 | 4.4 | 5.2 | 5 | Nice and easy |
 
+# Driving Accuracy
+
+Drive across field and back
+
+| Speed | Run 1 | Run 2 | Run 3 | Run 4 | Run 5 | Average | Average Deviation |
+| ----- | ----- | ----- | ----- | ----- | ----- | ------- | -- |
+| 50% |1.75 in (N) | 2.75 in (N) | 2.5 in (N) | 1.5 in (N) | 0.0 in | | |
+
 # Other Observations
 
 
