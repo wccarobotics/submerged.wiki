@@ -11,10 +11,10 @@
 
 Drive across field and back
 
-| Speed | Run 1 | Run 2 | Run 3 | Run 4 | Run 5 | Average |
-| ----- | ----- | ----- | ----- | ----- | ----- | ------- |
-| 50% | 0.2 in (S) | 1.2 in (N) | 0.8 in (N) | 0.8 in (N) | 0.2 in (E) | 0.64 |
-| 35% | hit mission model | 0.9 in (S) | 0.1 in (S) | 0.6 in (N) | 0.3 in (SSE) | 0.475 (with one failure) |
+| Speed | Run 1 | Run 2 | Run 3 | Run 4 | Run 5 | Average | Average Deviation |
+| ----- | ----- | ----- | ----- | ----- | ----- | ------- | -- |
+| 50% | 0.2 in (S) | 1.2 in (N) | 0.8 in (N) | 0.8 in (N) | 0.2 in (E) | 0.64 | 0.352 |
+| 35% | hit mission model | 0.9 in (S) | 0.1 in (S) | 0.6 in (N) | 0.3 in (SSE) | 0.475 (with one failure) | 0.275 |
 
 # Other Observations
 
