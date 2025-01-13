@@ -6,9 +6,9 @@ Need 2 attachments for each robot.  Measure time it takes to swap attachments 5 
 
 | Name | Test 1 | Test 2 | Test 3 | Test 4 | Test 5 | Average |
 | ---- | ------ | ------ | ------ | ------ | ------ | ------- |
-| Tester 1 | | | | | | |
-| Tester 2 | | | | | | |
-| Tester 3 | | | | | | |
+| Joseph & Lucas | 6.5 | 3.7 | 3.5 | 3.6 | 3.3 | 4.12 |
+| Caleb & Leo | 8.3 | 3.9 | 7.6 | 3.8 | 4.3 | 5.58|
+| Diego & Rogelio | 5.8 | 9.2 | 7.4 | 5.4 | 5.7 | 6.7 |
 
 # Robot Speed
 
