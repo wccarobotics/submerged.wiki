@@ -26,3 +26,8 @@ Each day, record what you DID and what you LEARNED.
 - tested accuracy 
 - tried to figure out what was the best robot
 - small wheels did the best
+
+# 1/13/25
+ - tested accuracy for other robots
+ - tested attachments
+ -how to swap attachments 
