@@ -5,3 +5,10 @@ Each day, record what you DID and what you LEARNED.
 - What you did
 - What you did
 - What you learned
+
+
+
+# 1/13/25
+ -swapping adjustments
+ -testing robots accuracy
+ -i learned what robots are easier for swapping
