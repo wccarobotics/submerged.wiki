@@ -30,4 +30,4 @@ Each day, record what you DID and what you LEARNED.
 # 1/13/25
  - tested accuracy for other robots
  - tested attachments
- -how to swap attachments 
+ - learned how to swap attachments
