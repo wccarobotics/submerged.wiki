@@ -10,17 +10,13 @@ Need 2 attachments for each robot.  Measure time it takes to swap attachments 5 
 | Caleb & Leo | 8.3 | 3.9 | 7.6 | 3.8 | 4.3 | 5.58|
 | Diego & Rogelio | 5.8 | 9.2 | 7.4 | 5.4 | 5.7 | 6.7 |
 
-# Robot Speed
+# Driving Accuracy
 
-Write program to drive straight at full speed, measure time it takes to start from one wall and crash into other wall on Robot field.
+Drive across field and back
 
-# Accuracy
-
-Clean wheels before test.
-
-Write program to drive forward across field, turn around, and come back.  Measure how close to starting position robot ends up on.
-
-Test at 50% speed and 100% speed to start with.
+| Speed | Run 1 | Run 2 | Run 3 | Run 4 | Run 5 | Average | Average Deviation |
+| ----- | ----- | ----- | ----- | ----- | ----- | ------- | -- |
+| 75% | fail | 2 in (SSW) | fail | fail | fail | -- | -- |
 
 # Turn accuracy
 
