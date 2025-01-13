@@ -9,3 +9,6 @@ Each day, record what you DID and what you LEARNED.
 # 12/19/2024
 
 - More stuff
+
+# 1/13/2025
+- Good attachments on Alpha but driving sucks 
