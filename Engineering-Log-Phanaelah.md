@@ -1,7 +1,7 @@
 Each day, record what you DID and what you LEARNED.
 
-# 12/16/2024
+ #1/13/25
 
-- What you did
-- What you did
-- What you learned
+- Driving accuracy
+- Voting (it was rigged)
+- life isn't fair
