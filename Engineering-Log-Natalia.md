@@ -4,4 +4,5 @@ Each day, record what you DID and what you LEARNED.
 
 - What you did
 - What you did
-- What you learned
+- What you learned\
+i learned that the more accuracy the better and you have to test to see whats better.
