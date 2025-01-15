@@ -12,3 +12,7 @@ Each day, record what you DID and what you LEARNED.
 
 # 1/13/2025
 - Good attachments on Alpha but driving sucks 
+
+# 1/15/2025
+
+- chose droidbot E aka ImBetterThanU
