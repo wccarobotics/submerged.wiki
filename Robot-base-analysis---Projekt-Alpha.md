@@ -18,6 +18,12 @@ Drive across field and back
 | ----- | ----- | ----- | ----- | ----- | ----- | ------- | -- |
 | 75% | fail | 2 in (SSW) | fail | fail | fail | -- | -- |
 
+2nd copy with hub B
+
+| Speed | Run 1 | Run 2 | Run 3 | Run 4 | Run 5 | Average | Average Deviation |
+| ----- | ----- | ----- | ----- | ----- | ----- | ------- | -- |
+| 75% | 0.5 in (SW) | 1 in (S) | 2 in (S) | 1.2 in (S) | 1.75 in (S) | 1.29 | 0.468 |
+
 # Turn accuracy
 
 Start robot in home.  Drive in rectangle around shipwreck.  Return to home.  Measure how close robot ended up to target position.
