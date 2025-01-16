@@ -12,3 +12,4 @@ Each day, record what you DID and what you LEARNED.
  -swapping adjustments
  -testing robots accuracy
  -i learned what robots are easier for swapping
+ -voting what robots are better
