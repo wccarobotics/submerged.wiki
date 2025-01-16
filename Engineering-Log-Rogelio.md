@@ -31,3 +31,7 @@ Each day, record what you DID and what you LEARNED.
  - tested accuracy for other robots
  - tested attachments
  - learned how to swap attachments
+
+# 1/15/25
+ - chose a robot
+ - learned new ways to use robots
