@@ -21,3 +21,14 @@
 - Very easy to swap attachments
 - Very poor driving accuracy in testing - maybe we can fix
 - 9 votes
+
+
+# Projekt Alpha vs DroidBot E
+
+## Projekt Alpha
+- Easy to switch attachments
+- Harder to build attachments
+
+## DroidBot E
+- 
+
