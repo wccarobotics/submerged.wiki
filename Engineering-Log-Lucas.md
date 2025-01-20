@@ -16,3 +16,7 @@ Each day, record what you DID and what you LEARNED.
 # 1/15/2025
 
 - chose droidbot E aka ImBetterThanU
+
+# 1/20/25
+- disassembled a robot
+- made mission strategy
