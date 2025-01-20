@@ -11,3 +11,9 @@ Each day, record what you DID and what you LEARNED.
  - We re-voted (we actually got a good robot)
  - We tested Droid Bot E
  - Don't get too confident, or else you might get proven wrong. Brutally.
+
+ # 1/20/25
+
+ - We took apart robots.
+ - We built more Droid Bot Es.
+ - Not everything lasts forever.
