@@ -35,3 +35,9 @@ Each day, record what you DID and what you LEARNED.
 # 1/15/25
  - chose a robot
  - learned new ways to use robots
+
+# 1/20/25
+- took apart robots
+- sorted pieces
+- learned where things go 
+-sorted pieces 
