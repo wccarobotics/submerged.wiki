@@ -1,7 +1,6 @@
 Each day, record what you DID and what you LEARNED.
 
-# 12/15/2024
-
-- we ended up doing tests on the Alpha and lumanis
-- we ended up voted the lumanis
--we learned that lumanis was made for most 
+# 1/20/2024
+- today I helped dismembering the robots and attachments
+- I helped in sorting the bricks and pieces
+- I learned not much today than being tidy and organized
