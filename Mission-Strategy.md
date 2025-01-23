@@ -29,10 +29,9 @@
 - drop off Marcus at his area
 - do anglerfish
 - drop Squidward off at his area.
+- end on right side
 
 # Run 5
 - start on right side
 - remove kelp sample from stand
 - do sonar mission.
-
- # ☆*: .｡. o(≧▽≦)o .｡.:*☆
