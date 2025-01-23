@@ -9,6 +9,7 @@ then I helped junior with his triangle thing for the robot to fit
 - What you learned
 I learned how to help more people 
 first, I helped with building the robot then I did swap attachment
-i vcoted for alpha 
+i vcoted for alpha
+ i helped build the robot E  
 
     
