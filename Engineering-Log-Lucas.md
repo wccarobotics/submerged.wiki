@@ -20,3 +20,6 @@ Each day, record what you DID and what you LEARNED.
 # 1/20/25
 - disassembled a robot
 - made mission strategy
+
+# 1/23/25
+- worked on sonar mission - partial success 
