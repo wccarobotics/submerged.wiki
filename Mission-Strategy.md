@@ -34,3 +34,5 @@
 - start on right side
 - remove kelp sample from stand
 - do sonar mission.
+
+ # ☆*: .｡. o(≧▽≦)o .｡.:*☆
