@@ -17,3 +17,7 @@ Each day, record what you DID and what you LEARNED.
 # 01/20/25
 - I helped build an attachment that can to the shark, coral nursery, and squid mission models.
 - I learned that it is important to have a sturdy attachment. If the attachment is not sturdy, it won't be as consistent and it may fall apart. 
+
+# 01/23/25
+- I helped build a thing for lining up the robot so it can be more reliable.
+- I learned more about or plan for the robot game and what is required to complete the missions and earn more points.
