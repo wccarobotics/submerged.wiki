@@ -17,3 +17,8 @@ Each day, record what you DID and what you LEARNED.
  - We took apart robots.
  - We built more Droid Bot Es.
  - Not everything lasts forever.
+
+ # 1/23/25
+ - We built another Droid Bot E before the boys could finish one （￣︶￣）
+ - We did this log
+ - Boys are not better than girls. For girls its 51% and for boys its 49% :)
