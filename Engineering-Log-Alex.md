@@ -18,3 +18,9 @@ Each day, record what you DID and what you LEARNED.
 
 - What we did is we pick the robot that we are going to use.
 - I learned is that there a new way to the robots.
+
+
+# 1/23/25
+
+- what I did is that I help out building robots.
+- What I learned is that how to build robots.
