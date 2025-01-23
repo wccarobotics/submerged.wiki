@@ -41,3 +41,5 @@ Each day, record what you DID and what you LEARNED.
 - sorted pieces
 - learned where things go 
 -sorted pieces 
+
+ # Phanaelah Wuz Hear >:) 
