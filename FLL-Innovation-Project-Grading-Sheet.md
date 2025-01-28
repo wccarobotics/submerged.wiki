@@ -1,6 +1,6 @@
 # Identify
 - Clear definition of the problem
-  - Submarines are under water thus they don't have renewable air.
+  - Submarines and divers are under water thus they don't have renewable air.
 - Clear, detailed research from a variety of sources
   - https://www.chemistrylearner.com/electrolysis-of-water.html
   - https://www.collinsaerospace.com/what-we-do/industries/military-and-defense/submarines-and-surface-ships/submarine-life-support-and-atmospheric-monitoring-technology
