@@ -23,3 +23,7 @@ Each day, record what you DID and what you LEARNED.
 
 # 1/23/25
 - worked on sonar mission - partial success 
+
+# 1/28/25
+- worked on innovation project
+- finished sonar attachment
