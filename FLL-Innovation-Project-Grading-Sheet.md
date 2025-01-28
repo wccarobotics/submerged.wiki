@@ -5,6 +5,7 @@
   - https://www.chemistrylearner.com/electrolysis-of-water.html
   - https://www.collinsaerospace.com/what-we-do/industries/military-and-defense/submarines-and-surface-ships/submarine-life-support-and-atmospheric-monitoring-technology
   - https://www.scienceabc.com/eyeopeners/how-do-people-get-oxygen-and-drinking-water-inside-a-submarine.html
+  - https://www.physicsforums.com/threads/separating-h2-from-o2-after-electrolysis.1003303/
 
 # Design
 - Clear evidence of an effective project plan 
