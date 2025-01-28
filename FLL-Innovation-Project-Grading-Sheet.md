@@ -2,7 +2,9 @@
 - Clear definition of the problem
   - Submarines are under water thus they don't have renewable air.
 - Clear, detailed research from a variety of sources
-  - https://www.chemistrylearner.com/electrolysis-of-water.html, https://www.collinsaerospace.com/what-we-do/industries/military-and-defense/submarines-and-surface-ships/submarine-life-support-and-atmospheric-monitoring-technology, https://www.scienceabc.com/eyeopeners/how-do-people-get-oxygen-and-drinking-water-inside-a-submarine.html
+  - https://www.chemistrylearner.com/electrolysis-of-water.html
+  - https://www.collinsaerospace.com/what-we-do/industries/military-and-defense/submarines-and-surface-ships/submarine-life-support-and-atmospheric-monitoring-technology
+  - https://www.scienceabc.com/eyeopeners/how-do-people-get-oxygen-and-drinking-water-inside-a-submarine.html
 
 # Design
 - Clear evidence of an effective project plan 
