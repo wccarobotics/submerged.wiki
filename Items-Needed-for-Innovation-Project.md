@@ -1,0 +1,6 @@
+- Two batteries of the same type (like two AA batteries or two AAA batteries)
+- Some wires
+- A bucket of water
+- Some salt (speeds up the process)
+- A fire lighter (to remove the hydrogen, only for the demo)
+- Common Sense (I'd say this is the most important, at least if you want to remain alive)
