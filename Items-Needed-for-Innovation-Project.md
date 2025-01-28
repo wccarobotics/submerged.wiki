@@ -2,4 +2,5 @@
 - Some wires
 - A bucket of water
 - A fire lighter (to remove the hydrogen, only for the demo)
+- Pencil lead
 - Common Sense (I'd say this is the most important, at least if you want to remain alive)
