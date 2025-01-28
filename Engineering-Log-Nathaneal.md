@@ -38,3 +38,11 @@ Each day, record what you DID and what you LEARNED.
  ![1fba2514-3f00-4787-a049-9a952e645e38-1661841297142](https://github.com/user-attachments/assets/9947b699-86a0-4dac-8383-32bad14f3df5)
 
 
+# 1/28/2025
+
+- I helped Paul, and the others code the robot to perform the scuba diver task and the shark one
+- I learned that you need to help others and no slacking off.
+
+- DAILY COOL MEMEZ
+![AnyConv com__OIP (1)](https://github.com/user-attachments/assets/64d7feb3-ab55-4367-9010-3d6ba0c00304)
+
