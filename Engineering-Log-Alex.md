@@ -25,7 +25,7 @@
 - what I did is that I help out building robots.
 - What I learned is that how to build robots.
 
-# 1/25/25
+# 1/28/25
 
 - I help Rogelio to build and attachment.
 - How to help to do things during robotics.
