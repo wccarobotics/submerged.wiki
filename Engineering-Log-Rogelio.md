@@ -42,4 +42,7 @@ Each day, record what you DID and what you LEARNED.
 - learned where things go 
 -sorted pieces 
 
- # Phanaelah Wuz Hear >:) 
+ # 1/28/25# 
+ -building
+ -attachment
+ -learned how to build attachment
