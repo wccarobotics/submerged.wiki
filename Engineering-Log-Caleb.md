@@ -21,3 +21,7 @@ Each day, record what you DID and what you LEARNED.
 # 01/23/25
 - I helped build a thing for lining up the robot so it can be more reliable.
 - I learned more about or plan for the robot game and what is required to complete the missions and earn more points.
+
+# 01/2724
+- I worked on our Innovation project pretty much the whole time
+- I learned that salt and electricity is very dangerous, so it is a bad idea to use it in our Innovation Project. 
