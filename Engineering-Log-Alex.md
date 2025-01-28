@@ -1,4 +1,4 @@
-Each day, record what you DID and what you LEARNED.
+1. Each day, record what you DID and what you LEARNED.
 
 # 12/16/2024
 
@@ -24,3 +24,8 @@ Each day, record what you DID and what you LEARNED.
 
 - what I did is that I help out building robots.
 - What I learned is that how to build robots.
+
+# 1/25/25
+
+- I help Rogelio to build and attachment.
+- How to help to do things during robotics.
