@@ -22,3 +22,13 @@ Each day, record what you DID and what you LEARNED.
  - We built another Droid Bot E before the boys could finish one （￣︶￣）
  - We did this log
  - Boys are not better than girls. For girls its 51% and for boys its 49% :)
+
+ # 1/28/25
+ - I built an attachment to raise the mast (Payton helped too)
+ - The attachment worked (kinda)
+ - Just be a chill guy 
+   
+    
+![Screenshot_28-1-2025_95119_www bing com](https://github.com/user-attachments/assets/de359111-3809-4f55-a9da-99e971be707a)
+
+
