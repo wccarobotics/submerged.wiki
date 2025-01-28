@@ -1,4 +1,4 @@
-- Two batteries of the same type (like two AA batteries or two AAA batteries)
+- A few batteries
 - Some wires
 - A bucket of water
 - A fire lighter (to remove the hydrogen, only for the demo)
