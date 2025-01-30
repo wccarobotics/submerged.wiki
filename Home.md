@@ -1,6 +1,5 @@
 Welcome to the submerged wiki!
 
-MEMES ARE NOT ALLOWED
 
 # General
 
