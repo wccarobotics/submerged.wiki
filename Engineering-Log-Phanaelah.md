@@ -31,6 +31,14 @@ Each day, record what you DID and what you LEARNED.
    
 ![Screenshot_28-1-2025_95119_www bing com](https://github.com/user-attachments/assets/19fc7d2c-5f48-42ad-ae0f-fb62a514ce75)
 
+ # 1/30/25
+  - Me, Natalia, And Payton built more things onto the attachment for droid bot e
+  - We worked on raising the mast and taking the treasure from the kraken (don’t worry we gave it back)
+  - Just do what u gotta do
+ 
+![Screenshot_30-1-2025_102818_www bing com](https://github.com/user-attachments/assets/6e5d5116-5388-4530-a5ab-9547fa82c117)
+
+
     
 
 
