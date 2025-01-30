@@ -29,6 +29,6 @@ Each day, record what you DID and what you LEARNED.
  - Just be a chill guy 
    
     
-![Screenshot_28-1-2025_95119_www bing com](https://github.com/user-attachments/assets/de359111-3809-4f55-a9da-99e971be707a)
+
 
 
