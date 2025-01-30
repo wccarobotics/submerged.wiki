@@ -2,6 +2,7 @@ Welcome to the submerged wiki!
 
 # General
 
+MEMES ARE NOT ALLOWED
 - [[Brainstorming notes]]
 
 # Robot Game
