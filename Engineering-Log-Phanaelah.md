@@ -19,7 +19,7 @@ Each day, record what you DID and what you LEARNED.
  - Not everything lasts forever.
 
  # 1/23/25
- - We built another Droid Bot E before the boys could finish one （￣︶￣）
+ - We rush built another Droid Bot E before the boys could finish one (they were taking their time to do it right) （￣︶￣）
  - We did this log
  - Boys are better than girls. For girls its 3% and for boys its 97% :)
  - Phanelah I know u secretly know boys are better. Admit the truth.
