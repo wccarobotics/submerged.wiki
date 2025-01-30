@@ -1,8 +1,9 @@
 Welcome to the submerged wiki!
 
+MEMES ARE NOT ALLOWED
+
 # General
 
-MEMES ARE NOT ALLOWED
 - [[Brainstorming notes]]
 
 # Robot Game
