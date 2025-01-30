@@ -27,3 +27,6 @@ Each day, record what you DID and what you LEARNED.
 # 1/28/25
 - worked on innovation project
 - finished sonar attachment
+
+# 1/30/25
+- finished kelp sample mission
