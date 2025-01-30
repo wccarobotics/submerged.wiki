@@ -46,3 +46,6 @@ Each day, record what you DID and what you LEARNED.
  -building
  -attachment
  -learned how to build attachment
+
+ # 1/30/25
+ - finished attachment
