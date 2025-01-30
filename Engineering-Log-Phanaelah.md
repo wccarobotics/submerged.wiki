@@ -22,7 +22,7 @@ Each day, record what you DID and what you LEARNED.
  - We built another Droid Bot E before the boys could finish one （￣︶￣）
  - We did this log
  - Boys are better than girls. For girls its 3% and for boys its 97% :)
- - Lucas I know u tried to change stuff. I'm watching u.
+ - Phanelah I know u secretly know boys are better. Admit the truth.
 
  # 1/28/25
  - I built an attachment to raise the mast (Payton helped too)
