@@ -39,3 +39,9 @@ Each day, record what you DID and what you LEARNED.
 - I helped Paul, and the others code the robot to perform the scuba diver task and the shark one
 - I learned that you need to help others and no slacking off.
 
+
+
+# 1/30/2025
+
+- I helped Paul, and the others do one of the mission models and we picked another one to do next time
+- I learned that you need to stay focused
