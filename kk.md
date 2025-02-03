@@ -1,0 +1,1 @@
+they are going to do something. salt water and Vinger. water and salt in no light. 600 grams. not clean. a lot of things i don't know what it means. vinger cleans it up so nothing bad happens to anything.
