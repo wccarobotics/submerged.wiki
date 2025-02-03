@@ -13,6 +13,7 @@ i vcoted for alpha
  i helped build the robot E
 help build robot e
 help reasearch
+i did reashearc about how to purify water and stuff
   
 
     
