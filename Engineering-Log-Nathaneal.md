@@ -31,6 +31,8 @@ Each day, record what you DID and what you LEARNED.
 - I helped Paul and Caleb to build an attachment to do those 2 missions
 - I learned that you always need to be locked in and stop yapping.
 
+-Cool Daily MEMEZ
+![x24](https://github.com/user-attachments/assets/164c735f-4ad8-430b-872d-8826d579fa27)
 
 
 
