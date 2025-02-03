@@ -47,3 +47,14 @@ Each day, record what you DID and what you LEARNED.
 
 - I helped Paul, and the others do one of the mission models and we picked another one to do next time
 - I learned that you need to stay focused
+
+
+
+# 2/3/2025
+
+- I helped Paul do an attachment for the boat one. Also, we watched a video about this thing.
+- I learned that you need to stay focused and about energy in those spoons with salt & stuff.
+
+- cool memez daily
+![helo](https://github.com/user-attachments/assets/5b926f36-b142-45de-80c2-28d587da8029)
+cool memez daily
