@@ -22,6 +22,14 @@ Each day, record what you DID and what you LEARNED.
 - I helped build a thing for lining up the robot so it can be more reliable.
 - I learned more about or plan for the robot game and what is required to complete the missions and earn more points.
 
-# 01/2724
+# 01/27/5
 - I worked on our Innovation project pretty much the whole time
 - I learned that salt and electricity is very dangerous, so it is a bad idea to use it in our Innovation Project. 
+
+# 01/30/25
+- I was with the group that was trying to choose which attachment to use for the boat. I thought that the long stick-like thing could work, as long as it is sturdy enough. I also helped Lucas a bit trying to find the scuba diver. 
+- I learned that it can sometimes be a very big deal if you are missing even something small. Without the scuba diver, we couldn't work on that specific attachment.
+
+# 02/03/25
+- I worked on research for our Innovation Project.
+- I learned that it can be dangerous to do electrolysis, so we must be careful.
