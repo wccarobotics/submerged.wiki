@@ -38,6 +38,15 @@ Each day, record what you DID and what you LEARNED.
  
 ![Screenshot_30-1-2025_102818_www bing com](https://github.com/user-attachments/assets/6e5d5116-5388-4530-a5ab-9547fa82c117)
 
+ # 2/3/25
+ - Me, Natalia, Payton, and Lesly (well, mostly me and Mr. Plaisted) finally built a successful attachment for Raise The Mast.
+ - We tested it on the robot and it worked.
+ - Hard work sometimes actually pays off.
+
+ 
+![Screenshot_3-2-2025_95627_www bing com](https://github.com/user-attachments/assets/3a14d15e-de58-4301-8513-af89e00d3743)
+
+
 
     
 
