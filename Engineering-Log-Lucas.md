@@ -30,3 +30,6 @@ Each day, record what you DID and what you LEARNED.
 
 # 1/30/25
 - finished kelp sample mission
+
+# 2/3/25
+- finished rotating boat mission
