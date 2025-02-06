@@ -33,3 +33,7 @@ Each day, record what you DID and what you LEARNED.
 # 02/03/25
 - I worked on research for our Innovation Project.
 - I learned that it can be dangerous to do electrolysis, so we must be careful.
+
+# 02/06/25
+- I did research on electrolysis for the Innovation Project.
+- I learned that when the process of electrolysis is done, it can have traces of KOH, which is dangerous. To breath the air we are generating by doing the electrolysis, we must find a way to remove the KOH.
