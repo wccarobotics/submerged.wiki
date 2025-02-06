@@ -42,10 +42,9 @@ Each day, record what you DID and what you LEARNED.
 - learned where things go 
 -sorted pieces 
 
- # 1/28/25# 
- -building
- -attachment
- -learned how to build attachment
-
+ # 1/28/25
+ - building
+ - attachments things
+ - 
  # 1/30/25
  - finished attachment
