@@ -15,3 +15,4 @@ Each day, record what you DID and what you LEARNED.
  -voting what robots are better
  -building a attachment 
  -working on attachment
+ -building a wall
