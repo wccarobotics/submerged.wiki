@@ -48,3 +48,7 @@ Each day, record what you DID and what you LEARNED.
  - 
  # 1/30/25
  - finished attachment
+
+ # 2/6/25
+ - started building wall for robots
+ 
