@@ -1,3 +1,0 @@
-### **DO NOT USE FOOTERS**
-### **MEMES ARE EVIL**
-### **DO NOT USE CHAT GPT**
