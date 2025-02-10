@@ -29,7 +29,7 @@ Each day, record what you DID and what you LEARNED.
  - The attachment worked (kinda)
  - Just be a chill guy 
    
-![Screenshot_28-1-2025_95119_www bing com](https://github.com/user-attachments/assets/19fc7d2c-5f48-42ad-ae0f-fb62a514ce75)
+
 
  # 1/30/25
   - Me, Natalia, And Payton built more things onto the attachment for droid bot e
@@ -44,7 +44,7 @@ Each day, record what you DID and what you LEARNED.
  - Hard work sometimes actually pays off.
 
  
-![Screenshot_3-2-2025_95627_www bing com](https://github.com/user-attachments/assets/3a14d15e-de58-4301-8513-af89e00d3743)
+
 
 
  # 2/6/25
