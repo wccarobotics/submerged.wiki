@@ -1,6 +1,6 @@
 Each day, record what you DID and what you LEARNED.
 
-# 1/20/2024
-- today I helped making the robot
-- I helped i giving them the pieces
-- I learned not much today than being tidy and organized
+# 2/10/2024
+- today i helped Weston making the attachment
+- i also helped weston with the codes
+- i learned about filtering water and making oxygen
