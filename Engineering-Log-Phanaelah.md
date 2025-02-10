@@ -53,13 +53,4 @@ Each day, record what you DID and what you LEARNED.
  - MY HARD WORK WAS DESTROYED😭
  - Not all good things can last
 
-
-
-
-
-
-
-    
-
-
-
+ANY MEMES WILL BE REPORTED TO SGT. PLAISTED AND DELETED IMMEDIATLY. 
