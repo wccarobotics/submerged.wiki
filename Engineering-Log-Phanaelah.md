@@ -21,8 +21,7 @@ Each day, record what you DID and what you LEARNED.
  # 1/23/25
  - We rush built another Droid Bot E before the boys could finish one （￣︶￣）
  - We did this log
- - Boys are better than girls. For girls its 3% and for boys its 97% :)
- - Phanelah I know u secretly know boys are better. Admit the truth.
+ - Boys are better than girls. For girls its 100% and for boys its 0 :(
 ![Screenshot_3-2-2025_83623_www bing com](https://github.com/user-attachments/assets/3e7c9298-38b5-4e88-889d-db5e58c53896)
 
 
@@ -60,8 +59,6 @@ Each day, record what you DID and what you LEARNED.
  - The boys RUINED my work of art 😭
  - MY HARD WORK WAS DESTROYED😭
  - Not all good things can last
-![Screenshot_6-2-2025_9573_www bing com](https://github.com/user-attachments/assets/6000ff2a-62df-4d57-84bd-55bb042b706d)
+![Screenshot_6-2-2025_9573_www bing com](https://github.com/user-attachments/assets/fbfbdf51-4061-4084-ba3f-85453ef61b6a)
 
-
-ANY MEMES WILL BE REPORTED TO SGT. PLAISTED AND DELETED IMMEDIATLY.
-TO BAD CALEB HAHAHAHAHAHAHAH 
+CALEB LEAVE MY ENGENEERING LOG ALONE OR ELSE
