@@ -54,7 +54,7 @@ Each day, record what you DID and what you LEARNED.
  - Not all good things can last
 
 
-![Screenshot_6-2-2025_9573_www bing com](https://github.com/user-attachments/assets/0ffdc80e-2b5e-475f-b67d-5bd9b7085a13)
+
 
 
 
