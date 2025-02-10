@@ -14,6 +14,7 @@ i vcoted for alpha
 help build robot e
 help reasearch
 i did reashearc about how to purify water and stuff
+i help to do the kraken with weston
   
 
     
