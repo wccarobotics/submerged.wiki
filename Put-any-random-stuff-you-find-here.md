@@ -9,3 +9,6 @@
 ![Screenshot_24-1-2025_13124_www bing com](https://github.com/user-attachments/assets/3d4ae3fa-5cb2-427b-bf80-ab8f86914aa3)
 ![Screenshot_20-1-2025_10166_www bing com](https://github.com/user-attachments/assets/c0ef0189-2e84-4f04-a18e-b5e59a8ce270)
 ![BUTTERFIIIIIIIEIIIIIES](https://github.com/user-attachments/assets/f9593fb5-3786-49b7-ba03-4e9dc79eb433)
+![Screenshot_10-2-2025_84650_www bing com](https://github.com/user-attachments/assets/03a7928a-72e4-4b2d-977e-d302474be0ec)
+![Screenshot_10-2-2025_84729_www bing com](https://github.com/user-attachments/assets/6daabd68-458c-491c-85a9-1d6afb56d8f4)
+
