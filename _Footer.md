@@ -1,1 +1,3 @@
-i progarm a robot to do a mission and we got it is and we are goimg to work more on it next classssssssssssssssssss!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
+### **DO NOT USE FOOTERS**
+### **MEMES ARE EVIL**
+### **DO NOT USE CHAT GPT**
