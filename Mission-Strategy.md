@@ -13,12 +13,12 @@
 # Run 2
 - start on left side
 - slanted attachment to raise mast and maybe remove chest
-- maybe remove seabed sample from stand
 - end on left side
 
 # Run 3
 - start on left side
 - carry Marcus over
+- maybe remove seabed sample from stand
 - bump into the submersible mission to lower yellow flag and maybe use a long rod to push it over.
 - end on right side
 
