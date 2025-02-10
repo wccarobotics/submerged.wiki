@@ -3,5 +3,6 @@
 - A bucket of water
 - A fire lighter (to remove the hydrogen, only for the demo)
 - Pencil lead
-- Common Sense (I'd say this is the most important, at least if you want to remain alive)
-- Something to remove KOH 
+- Common Sense (I'd say this is the most important, at least if you want to continue to be an alive human)
+- test tubes
+- sulpheric acid (let someone with more than 1 brain cell use this)
