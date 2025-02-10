@@ -12,18 +12,22 @@
 
 # Run 2
 - start on left side
-- carry Marcus over
 - slanted attachment to raise mast and maybe remove chest
 - maybe remove seabed sample from stand
+- end on left side
+
+# Run 3
+- start on left side
+- carry Marcus over
 - bump into the submersible mission to lower yellow flag and maybe use a long rod to push it over.
 - end on right side
 
-# Run 3
+# Run 4
 - start on right side
 - bump into squid (Squidward)
 - end on right side
 
-# Run 4
+# Run 5
 - start on right side
 - carry Marcus and Squidward
 - drop off Marcus at his area
@@ -31,7 +35,8 @@
 - drop Squidward off at his area.
 - end on right side
 
-# Run 5
+# Run 6
 - start on right side
 - remove kelp sample from stand
-- do sonar mission.
+- do boat mission
+- do sonar mission
