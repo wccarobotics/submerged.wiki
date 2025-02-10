@@ -36,7 +36,7 @@ Each day, record what you DID and what you LEARNED.
   - We worked on raising the mast and taking the treasure from the kraken (don’t worry we gave it back)
   - Just do what u gotta do
  
-![Screenshot_30-1-2025_102818_www bing com](https://github.com/user-attachments/assets/6e5d5116-5388-4530-a5ab-9547fa82c117)
+
 
  # 2/3/25
  - Me, Natalia, Payton, and Lesly (well, mostly me and Mr. Plaisted) finally built a successful attachment for Raise The Mast.
