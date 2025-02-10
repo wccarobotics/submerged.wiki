@@ -52,3 +52,7 @@ Each day, record what you DID and what you LEARNED.
  # 2/6/25
  - started building wall for robots
  
+
+ # 2/10/25
+ - finished wall for attachments
+ - learned to not leave it on the edge
