@@ -37,3 +37,7 @@ Each day, record what you DID and what you LEARNED.
 # 2/10/25
 - I was part of the Meme Police: a group of me, Caleb, and Joseph that works to take down unnecessary content posted in the wiki that could possibly distract people from doing their work.
 - Worked on send over the submersible
+
+# 2/13/25
+- I did meme police duties and deleted two pages with illegal memes.
+- I finished the send over the submersible mission.
