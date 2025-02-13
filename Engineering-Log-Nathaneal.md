@@ -58,3 +58,12 @@ Each day, record what you DID and what you LEARNED.
 - cool memez daily
 ![helo](https://github.com/user-attachments/assets/5b926f36-b142-45de-80c2-28d587da8029)
 cool memez daily
+
+# 2/13/2025
+
+- I helped Paul fix that long attachment and I did most of the coding, but Lucas helped me with the gyro.
+- I learned that the robot needs gyro for our attachment to fix itself for the boat.
+
+- meme? eh... not now...
+![th-removebg-preview](https://github.com/user-attachments/assets/4ef3a134-c23e-4f37-b6ea-f5ee1643a2ce)
+
