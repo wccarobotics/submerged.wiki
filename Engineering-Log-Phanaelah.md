@@ -72,6 +72,8 @@ Each day, record what you DID and what you LEARNED.
  - I annoyed people
  - I starved
  - Eat breakfast before you leave home
+
+
 ![Screenshot_13-2-2025_8353_www bing com](https://github.com/user-attachments/assets/3693043e-40c0-4ea0-98bc-3a1d386c1238)
 
 
