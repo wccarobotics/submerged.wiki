@@ -67,4 +67,12 @@ Each day, record what you DID and what you LEARNED.
  - I made 32 pages of just memes
  - Memes are cool
 
-CALEB LEAVE MY ENGENEERING LOG ALONE OR ELSE ;OSJHFO;WURGHFOWIRFBNOI[WEDHF;JD VBOIWEHFIOWebfsl?KnbvwiorhfWOPHFIksbdvuowe9hfn nvjgut758rieosiruftyhfgbnjdkie983uy4h5ntjifo9d8eu7yw3hgb4rn5tjgkvoi8u7deyhnr4jm5tkogi8fu7ydegswben3jm4rk5
+ # 2/12/25
+
+ - I annoyed people
+ - I starved
+ - Eat breakfast before you leave home
+![Screenshot_13-2-2025_8353_www bing com](https://github.com/user-attachments/assets/3693043e-40c0-4ea0-98bc-3a1d386c1238)
+
+
+CALEB LEAVE MY ENGENEERING LOG ALONE OR ELSE
