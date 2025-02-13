@@ -42,3 +42,7 @@ Each day, record what you DID and what you LEARNED.
 # 02/10/25
 - I was part of the Meme Police: a group of me, Lucas, and Joseph that works to take down unnecessary content posted in the wiki that could possibly distract people from doing their work. I also worked on a survey for the Innovation Project, which we will take to Outdoor Education to get feedback.
 - I learned that feedback is always very useful, even if you don't get that much of it.  
+
+# 02/13/25
+- I continued to work on the survey for the innovation project.
+- I learned that sometimes it can be useful to design a prototype of something before you make it.
