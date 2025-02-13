@@ -65,5 +65,5 @@ cool memez daily
 - I learned that the robot needs gyro for our attachment to fix itself for the boat.
 
 - meme? eh... not now...
-![th-removebg-preview](https://github.com/user-attachments/assets/4ef3a134-c23e-4f37-b6ea-f5ee1643a2ce)
+![th](https://github.com/user-attachments/assets/a7b9f04e-2f97-4a19-8901-14145e7944d8)
 
