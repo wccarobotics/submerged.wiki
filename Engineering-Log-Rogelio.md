@@ -56,3 +56,9 @@ Each day, record what you DID and what you LEARNED.
  # 2/10/25
  - finished wall for attachments
  - learned to not leave it on the edge
+
+ # 2/13/25
+
+ - sorted pieces
+ - built line up thing
+ - learned how to build line up thing 
