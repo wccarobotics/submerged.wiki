@@ -1,0 +1,1 @@
+i work on a robot for a mission model the Carkin and i work on resich for the enjernelog    
