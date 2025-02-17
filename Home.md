@@ -42,6 +42,7 @@ Welcome to the submerged wiki!
 - [[Innovation Project Plan]]
 - [[FLL Innovation Project Grading Sheet]]
 - [[Items Needed for Innovation Project]]
+- [[Innovation Project Survey]]
 
 # Engineering Logs
 
