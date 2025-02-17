@@ -1,1 +1,2 @@
 - I learned that we can combine the gases of hydrogen and oxygen and then separate to get 2 hydrogen and 1 oxygen.
+- I LEARNED how submarines breath by having a generator that's has oxygen and electrolysis  
