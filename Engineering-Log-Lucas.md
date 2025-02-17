@@ -41,3 +41,6 @@ Each day, record what you DID and what you LEARNED.
 # 2/13/25
 - I did meme police duties and deleted two pages with illegal memes.
 - I finished the send over the submersible mission.
+
+# 2/17/25
+- I started coding the boat, sonar, and kelp sample missions.
