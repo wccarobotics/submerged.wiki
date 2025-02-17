@@ -46,3 +46,7 @@ Each day, record what you DID and what you LEARNED.
 # 02/13/25
 - I continued to work on the survey for the innovation project.
 - I learned that sometimes it can be useful to design a prototype of something before you make it.
+
+# 02/16/25
+- I read over the research sites we found and put what we learned from it in the page [[What We Learned From Sources]]. 
+- I learned that sometimes you should consult an expert before trying something.
