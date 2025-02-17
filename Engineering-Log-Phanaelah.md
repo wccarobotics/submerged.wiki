@@ -72,9 +72,17 @@ Each day, record what you DID and what you LEARNED.
  - I annoyed people
  - I starved
  - Eat breakfast before you leave home
-
-
 ![Screenshot_13-2-2025_8353_www bing com](https://github.com/user-attachments/assets/3693043e-40c0-4ea0-98bc-3a1d386c1238)
+
+ # 2/17/25
+
+ - I did nothing
+ - I ate egg rolls from Pei Wei
+ - I'm hungry
+![image](https://github.com/user-attachments/assets/4ccd9a63-746e-4fc0-92b8-770f6ccc4518)
+
+
+
 
 
 CALEB LEAVE MY ENGENEERING LOG ALONE OR ELSE
