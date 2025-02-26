@@ -87,7 +87,9 @@ Each day, record what you DID and what you LEARNED.
  - I annoyed more people
  - I sat
  - You are my sunshine
-![Screenshot_13-2-2025_114643_www bing com](https://github.com/user-attachments/assets/08283c77-2ffe-4830-a0d0-a1afd1b3c268)
+![Screenshot_13-2-2025_83613_www bing com](https://github.com/user-attachments/assets/b4b6e855-48cb-4a52-a076-3deb99b16d0e)
+
+
 
 
 
