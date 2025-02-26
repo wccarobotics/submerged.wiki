@@ -62,3 +62,10 @@ Each day, record what you DID and what you LEARNED.
  - sorted pieces
  - built line up thing
  - learned how to build line up thing 
+
+ # 2/26/25
+
+ - learned how to use python
+ - learned basic things
+ - learned u can take notes in python
+
