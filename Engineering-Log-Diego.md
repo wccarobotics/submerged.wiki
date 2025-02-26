@@ -16,6 +16,7 @@ Each day, record what you DID and what you LEARNED.
  -building a attachment 
  -working on attachment
  -building a wall
+ -seeing how to use python for robotics
  -sorting pieces
  -building a floor
  -completing wall
