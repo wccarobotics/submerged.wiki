@@ -50,3 +50,7 @@ Each day, record what you DID and what you LEARNED.
 # 02/16/25
 - I read over the research sites we found and put what we learned from it in the page [[What We Learned From Sources]]. 
 - I learned that sometimes you should consult an expert before trying something.
+
+# 02/26/25
+- I made a diagram for our Innovation Project.
+- I started learning how to use python to code the robot for the Robot Game.
