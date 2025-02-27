@@ -69,3 +69,10 @@ Each day, record what you DID and what you LEARNED.
  - learned basic things
  - learned u can take notes in python
 
+
+ # 2/27/25
+ 
+ - lined up robot D
+ - helped line up and set up robots
+ - learned a bit more about python
+
