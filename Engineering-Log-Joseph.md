@@ -21,6 +21,7 @@ I help to do the kraken with Weston
   
 helped Natheniel with coding 
 learned how to do python
+i helped Nathaiel with python 
 
 
   
