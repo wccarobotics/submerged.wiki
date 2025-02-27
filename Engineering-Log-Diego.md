@@ -15,9 +15,10 @@ Each day, record what you DID and what you LEARNED.
  -voting what robots are better
  -building a attachment 
  -working on attachment
- -building a wall
+ -building wall 
+  -building a wall
  -seeing how to use python for robotics
  -sorting pieces
  -building a floor
  -completing wall
- -
+ -using python
