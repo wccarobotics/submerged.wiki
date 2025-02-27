@@ -53,4 +53,8 @@ Each day, record what you DID and what you LEARNED.
 
 # 02/26/25
 - I made a diagram for our Innovation Project.
-- I started learning how to use python to code the robot for the Robot Game.
+- I started learning how to use python to code the robot for the Robot Game. I am at a beginner level in python code.
+
+# 02/27/25
+- I coded two different codes to do the squid mission model, as well as the squid delivery. 
+- I continued to learn how to use python. I am at an amateur level in python code.  
