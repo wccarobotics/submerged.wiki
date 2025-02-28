@@ -90,6 +90,16 @@ Each day, record what you DID and what you LEARNED.
 ![Screenshot_13-2-2025_83613_www bing com](https://github.com/user-attachments/assets/b4b6e855-48cb-4a52-a076-3deb99b16d0e)
 
 
+ # 2/28/25
+  
+ - I fixed the attachment the boys ruined
+ - It works way better now
+ - Double check your work
+ 
+![Screenshot_10-2-2025_9458_www bing com](https://github.com/user-attachments/assets/f0249ee2-6dfb-4234-940a-1f44b34dd680)
+
+
+
 
 
 
