@@ -58,3 +58,7 @@ Each day, record what you DID and what you LEARNED.
 # 02/27/25
 - I coded two different codes to do the squid mission model, as well as the squid delivery. 
 - I continued to learn how to use python. I am at an amateur level in python code.  
+
+# 02/28/25
+- I made a code to do the anglerfish mission model, which is worth 30 points.
+- I learned how to utilize driving for a set time instead of a set distance in python. I would say I am at an average level in python code.
