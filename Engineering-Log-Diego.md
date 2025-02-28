@@ -22,3 +22,4 @@ Each day, record what you DID and what you LEARNED.
  -building a floor
  -completing wall
  -using python
+ -building stuff
