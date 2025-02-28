@@ -15,6 +15,8 @@ Each day, record what you DID and what you LEARNED.
 - discuss about robots
 - get the feel of robots
 
+ 
+
 
 # 1/7/2025
 
@@ -75,4 +77,9 @@ Each day, record what you DID and what you LEARNED.
  - lined up robot D
  - helped line up and set up robots
  - learned a bit more about python
+
+
+ # 2/28/25
+ - did the same things
+
 
