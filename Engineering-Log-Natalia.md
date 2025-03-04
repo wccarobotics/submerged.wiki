@@ -11,3 +11,4 @@ i learned that the more accuracy the better and you have to test to see whats be
 - i learned to code more robots and make the robot pick up the squid and bring the robot back, i learned to organize legos too thats it.
 
 -today i learned how to use python to code.
+- today i learned to program with python again.
