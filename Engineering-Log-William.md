@@ -1,5 +1,5 @@
 Each day, record what you DID and what you LEARNED.
 
-# 2/28/2024
-- today I helped out by suggesting Nathaneal a better attachment model for the boat mission
-- what I learned is that most of the points we get are going to be made
+# 2/29/2024
+- today I helped out by suggesting Nathaneal a better attachment model for the boat mission including sorting pieces and helping out with doing the missions
+- i learned that we will **WIN**
