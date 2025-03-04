@@ -98,6 +98,14 @@ Each day, record what you DID and what you LEARNED.
  
 ![Screenshot_10-2-2025_9458_www bing com](https://github.com/user-attachments/assets/f0249ee2-6dfb-4234-940a-1f44b34dd680)
 
+ # 3/4/25
+
+ - I helped Lucas reset
+ - I worked on the submersible
+ - I'm hungry
+![Screenshot_10-2-2025_934_www bing com](https://github.com/user-attachments/assets/7ca49b51-493d-443b-9d54-f481398b6c9e)
+
+
 
 
 
