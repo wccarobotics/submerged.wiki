@@ -62,3 +62,11 @@ Each day, record what you DID and what you LEARNED.
 # 02/28/25
 - I made a code to do the anglerfish mission model, which is worth 30 points.
 - I learned how to utilize driving for a set time instead of a set distance in python. I would say I am at an average level in python code.
+
+# 03/03/25
+- I started working on a code to raise the mast.
+- I started learning how to use "br.driveArcDist," which lets you drive in an arc. I would say I am at an above-average level in python code.
+
+# 03/04/25
+- I completed the code for raising the mast.
+- I learned how to use "br.curve," which lets you drive in a curve.
