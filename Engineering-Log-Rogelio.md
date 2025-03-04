@@ -83,3 +83,9 @@ Each day, record what you DID and what you LEARNED.
  - did the same things
 
 
+ # 3/4/25
+
+ - sorted 
+ - 
+
+
