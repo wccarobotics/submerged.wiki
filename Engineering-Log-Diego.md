@@ -24,3 +24,4 @@ Each day, record what you DID and what you LEARNED.
  -using python
  -building stuff
  -sorting 5 boxes
+ -sorting small pieces
