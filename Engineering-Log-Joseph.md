@@ -23,7 +23,8 @@ helped Natheniel with coding
 learned how to do python
 i helped Nathaiel with python 
 I HELPED DOING CODDING IN PYTHON
- i helped with raise the maask
+ i helped with raise the mask
+i helped with 3 mission mo
   
 
     
