@@ -86,6 +86,10 @@ Each day, record what you DID and what you LEARNED.
  # 3/4/25
 
  - sorted 
- - 
+ 
+ # 3/5/25
+ - sorted Lego boxes
+ - cleaned legos 
+ - how to properly sort legos
 
 
