@@ -70,3 +70,7 @@ Each day, record what you DID and what you LEARNED.
 # 03/04/25
 - I completed the code for raising the mast.
 - I learned how to use "br.curve," which lets you drive in a curve.
+
+# 03/05/25
+- I made an improvement on our coral nursery attachment. With the improvement, the attachment is now more reliable.
+- I learned that cooperation can be important in the robot game. 
