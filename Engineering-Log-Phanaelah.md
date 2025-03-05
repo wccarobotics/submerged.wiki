@@ -105,6 +105,14 @@ Each day, record what you DID and what you LEARNED.
  - I'm hungry
 ![Screenshot_10-2-2025_934_www bing com](https://github.com/user-attachments/assets/7ca49b51-493d-443b-9d54-f481398b6c9e)
 
+ # 3/5/25
+
+ - I worked on the submersible some more.
+ - I got a bit closer this time.
+ - Need. More. Code
+![Screenshot_10-2-2025_9543_www bing com](https://github.com/user-attachments/assets/19a8543a-ba4f-4656-b937-c66d267eec65)
+
+
 
 
 
