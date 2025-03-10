@@ -113,6 +113,13 @@ Each day, record what you DID and what you LEARNED.
 ![Screenshot_10-2-2025_9543_www bing com](https://github.com/user-attachments/assets/19a8543a-ba4f-4656-b937-c66d267eec65)
 
 
+ # 3/10/25
+
+ - I sorted.
+ - I sorted.
+ - Sorting sucks.
+![Screenshot_10-2-2025_94454_www google com](https://github.com/user-attachments/assets/96df2cba-40cb-4075-8913-357aaee0631b)
+
 
 
 
