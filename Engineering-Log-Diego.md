@@ -25,3 +25,5 @@ Each day, record what you DID and what you LEARNED.
  -building stuff
  -sorting 5 boxes
  -sorting small pieces
+ -sorting
+ -
