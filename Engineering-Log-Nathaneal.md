@@ -65,5 +65,14 @@ cool memez daily
 - I learned that the robot needs gyro for our attachment to fix itself for the boat.
 
 - meme? eh... not now...
-![th](https://github.com/user-attachments/assets/a7b9f04e-2f97-4a19-8901-14145e7944d8)
+![th](https://github.com/user-attachments/assets/a7b9f04e-2f97-4a19-8901-14145e7944d8)'
+
+# 3/10/2025
+
+- we did a practice run for our robot game and fix some things
+- i learn3d that when you put in hard work, you can succeed
+
+-wanna meme? i dont know...
+![output-onlinegiftools](https://github.com/user-attachments/assets/a4924464-d987-4ecd-9ad8-de23cc5b1b20)
+
 
