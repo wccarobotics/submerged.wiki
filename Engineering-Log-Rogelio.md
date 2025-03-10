@@ -92,4 +92,9 @@ Each day, record what you DID and what you LEARNED.
  - cleaned legos 
  - how to properly sort legos
 
+ # 3/10/25
+
+ - sorted again
+ - did the all the missions
+- Learning python
 
