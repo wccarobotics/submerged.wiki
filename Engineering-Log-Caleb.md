@@ -74,3 +74,7 @@ Each day, record what you DID and what you LEARNED.
 # 03/05/25
 - I made an improvement on our coral nursery attachment. With the improvement, the attachment is now more reliable.
 - I learned that cooperation can be important in the robot game. 
+
+# 03/10/25
+- I made an attachment capable of doing the squid delivery and angler fish. I also worked on the code for it.
+- I learned that in python, a single degree of rotation can make a huge difference. 
