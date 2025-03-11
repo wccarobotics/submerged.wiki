@@ -98,3 +98,8 @@ Each day, record what you DID and what you LEARNED.
  - did the all the missions
 - Learning python
 
+
+ # 3/11/25
+ - sorted for a bit
+ - ran a mission
+ - learned python a little bit more
