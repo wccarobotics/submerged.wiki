@@ -9,6 +9,7 @@
   - https://www.chemistrylearner.com/electrolysis-of-water.html
   - https://www.youtube.com/watch?v=T-OwWOYHhMI&t=21s
   - https://www.youtube.com/watch?v=Gr1_Hzl1F-w
+  - https://www.abyss.com.au/en/blog/viewpost/648/how-much-of-the-ocean-is-explored-and-why-were-just-scratching-the-surface
 
 # Design
 - Clear evidence of an effective project plan 
