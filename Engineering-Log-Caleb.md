@@ -78,3 +78,7 @@ Each day, record what you DID and what you LEARNED.
 # 03/10/25
 - I made an attachment capable of doing the squid delivery and angler fish. I also worked on the code for it.
 - I learned that in python, a single degree of rotation can make a huge difference. 
+
+# 03/11/25
+- I did research for our Innovation Project and put them in the "What We Learned From Sources."
+- I learned that submarines use electrolysis, but not scuba divers. So we will gear our Innovation Project towards scuba divers, especially since they play such a big role in ocean exploration.
