@@ -121,6 +121,15 @@ Each day, record what you DID and what you LEARNED.
 ![Screenshot_10-2-2025_94454_www google com](https://github.com/user-attachments/assets/96df2cba-40cb-4075-8913-357aaee0631b)
 
 
+ # 3/11/25
+
+ - I sorted
+ - I also did some code
+ - gedigadagadigadaoh
+![Screenshot_11-3-2025_102730_www bing com](https://github.com/user-attachments/assets/9c7457a8-7bc0-4af4-a124-a9e50014181e)
+
+
+
 
 
 
