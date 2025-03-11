@@ -75,4 +75,13 @@ cool memez daily
 -wanna meme? i dont know...
 ![output-onlinegiftools](https://github.com/user-attachments/assets/a4924464-d987-4ecd-9ad8-de23cc5b1b20)
 
+# 3/11/2025
+
+- well i upgraded the attachment and tried to fix the code so it can work properly.
+- i learned that i need to improve on building attachments
+
+- last meme trust lucas...
+![meme-gif-3](https://github.com/user-attachments/assets/16f7ec3f-e03d-4b7f-be27-7d8088149c52)
+
+
 
