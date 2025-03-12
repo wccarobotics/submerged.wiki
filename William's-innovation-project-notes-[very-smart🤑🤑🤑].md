@@ -3,8 +3,6 @@ shells of arthropods would break off of its exoskeleton O deepest fish is 8000 f
 03/12/25
 
 - as you go down deeper you start going drunk
-- 
+- I'm smart
 [offside note: dude I'm kinda bored but I still like this 😐👍]
-[another offside note: don't take these notes seriously 💯. (off-offside note: nuh uh ☝️🤓)]
-- 
-- 
+[another offside note: don't take these notes seriously 💯. (off-offside note: yuh)]
