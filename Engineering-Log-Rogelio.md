@@ -103,3 +103,6 @@ Each day, record what you DID and what you LEARNED.
  - sorted for a bit
  - ran a mission
  - learned python a little bit more
+
+ # 3/12/25
+ - did basicly nothing, learned about innovation project
