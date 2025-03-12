@@ -1,0 +1,1 @@
+we talked about how saltwater makes or electricity than normal water
