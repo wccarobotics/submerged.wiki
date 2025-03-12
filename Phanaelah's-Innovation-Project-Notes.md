@@ -12,7 +12,7 @@
 
 
 # Electrolysis
-- To do this we need salt. Table salt.
+- To do this we need salt. Table salt.;)
 - We also need vinegar.
 - 90% water 10% salt. 
 - Mix the salt water solution till it is fully dissolved.
