@@ -9,4 +9,4 @@ Each day, record what you DID and what you LEARNED.
   Risk of barotrauma and health problems like lung or ear injuries
   Risk of decompression sickness from ascending too quickly
   Increased air consumption rates and nitrogen absorption
-- 
+- Inhalation of 100 percent oxygen works by accelerating the diffusion and elimination of the excess nitrogen absorbed during diving.
