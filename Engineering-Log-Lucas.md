@@ -44,3 +44,6 @@ Each day, record what you DID and what you LEARNED.
 
 # 2/17/25
 - I started coding the boat, sonar, and kelp sample missions.
+
+# 3/12/25
+- I unfortunately added comments to my code.
