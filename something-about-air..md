@@ -1,0 +1,1 @@
+h2o=h20(g)+h20(g) when go you go down deeper you can get drunk from air. math is hard to do for air. 2h2o=2h2o(g)+o2(g). 1 0 @-2=-2 2h@+1==-2/0. 4h+1+4e+4h0. saltwater electrolytes and normal water doesn't. air is different every time you go down. co2. 
