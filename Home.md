@@ -46,7 +46,7 @@ Welcome to the submerged wiki!
 - [[FLL Innovation Project Grading Sheet]]
 - [[Items Needed for Innovation Project]]
 - [[Innovation Project Survey]]
-- [[https://github.com/wccarobotics/submerged.wiki.git]]
+- [[Innovation Project Notes - Nathanael]]
 
 # Engineering Logs
 
