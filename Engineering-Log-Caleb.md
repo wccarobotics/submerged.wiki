@@ -82,3 +82,7 @@ Each day, record what you DID and what you LEARNED.
 # 03/11/25
 - I did research for our Innovation Project and put them in the "What We Learned From Sources."
 - I learned that submarines use electrolysis, but not scuba divers. So we will gear our Innovation Project towards scuba divers, especially since they play such a big role in ocean exploration.
+
+# 03/12/25
+- I finished coding my squid delivery and angler fish program.
+- I learned how sodium hydroxide can be used during the process of electrolysis.
