@@ -14,3 +14,4 @@ i learned that the more accuracy the better and you have to test to see whats be
 - today i learned to program with python again.
 - today i learned how to sort legoss.
 -today i learned how to sort legos again.
+-today i learned how tocode more.
