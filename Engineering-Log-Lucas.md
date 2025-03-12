@@ -47,3 +47,12 @@ Each day, record what you DID and what you LEARNED.
 
 # 3/12/25
 - I unfortunately added comments to my code.
+
+# 3/12/25 notes
+- pressure makes nitrogen toxic
+- 33 feet = 1 atm pressure
+- high pressure requires helium
+- we need helium
+- hydrogen is less dense than O2
+- oxidation is at anode
+- reduction is at cathode
