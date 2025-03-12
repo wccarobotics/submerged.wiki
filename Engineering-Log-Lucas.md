@@ -59,3 +59,4 @@ Each day, record what you DID and what you LEARNED.
 - electrolytes conduct
 - need distilled water
 - don't actually need electrolytes
+- CO2 can be reused
