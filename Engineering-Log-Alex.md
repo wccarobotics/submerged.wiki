@@ -29,3 +29,7 @@
 
 - I help Rogelio to build and attachment.
 - How to help to do things during robotics.
+
+# 3/12/25
+- What we talk is that how to the innovation project and how to present it.
+- what i learned is that i can help without coding and i can help the coder to give the suggestion.
