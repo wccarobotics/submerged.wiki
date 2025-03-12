@@ -80,8 +80,18 @@ cool memez daily
 - well i upgraded the attachment and tried to fix the code so it can work properly.
 - i learned that i need to improve on building attachments
 
-- last meme trust lucas...
+- last meme, trust lucas...
 ![meme-gif-3](https://github.com/user-attachments/assets/16f7ec3f-e03d-4b7f-be27-7d8088149c52)
+
+# 3/12/2025
+
+- we did the innovation learning for mr gambino to come today and some more coding
+- we learned that we need to have solid evidence of the innovation project to get good points
+
+- should i do a meme? Nah...
+![remot-removebg-preview](https://github.com/user-attachments/assets/4a6ce918-2316-49d3-a0ec-d6db4eb8b6c2)
+
+
 
 
 
