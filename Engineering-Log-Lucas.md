@@ -56,3 +56,6 @@ Each day, record what you DID and what you LEARNED.
 - hydrogen is less dense than O2
 - oxidation is at anode
 - reduction is at cathode
+- electrolytes conduct
+- need distilled water
+- don't actually need electrolytes
