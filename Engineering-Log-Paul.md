@@ -2,6 +2,11 @@ Each day, record what you DID and what you LEARNED.
 
 # 12/16/2024
 
-- What you did
-- What you did
-- What you learned
+- The problem for this is that the scaba diver does not have air. 
+- H2OU-H2[G]+O2[G]
+- Scuba diving is a water sport that involves breathing air from a tank while underwater.
+- When you down Increased pressure on your body
+  Risk of barotrauma and health problems like lung or ear injuries
+  Risk of decompression sickness from ascending too quickly
+  Increased air consumption rates and nitrogen absorption
+- 
