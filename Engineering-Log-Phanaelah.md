@@ -129,6 +129,16 @@ Each day, record what you DID and what you LEARNED.
 ![Screenshot_11-3-2025_102730_www bing com](https://github.com/user-attachments/assets/9c7457a8-7bc0-4af4-a124-a9e50014181e)
 
 
+ # 3/12/25
+
+ - I talked
+ - I listened
+ - Green Aesthetic
+![Screenshot_28-2-2025_121915_www bing com](https://github.com/user-attachments/assets/02dc2bc0-cb37-422c-8de0-6a38864bb620)
+
+
+
+
 
 
 
