@@ -16,6 +16,7 @@ help research
 I did Reasearch about how to purify water and stuff
 I help to do the kraken with Weston
  help to do the kraken with Weston
+i helped with the inovation projact
   
  help to do the kraken with Weston
   
