@@ -12,7 +12,7 @@
   - Electrolysis generates hydrogen, which is bad to breathe.  So we need a way to dispose of it
   - Pure water is not conductive, salty water generates unwanted byproducts
     - Possible solution: H2SO4
-- Talked with Mr. Gambino
+- Talked with Dr. Gambino
   - Validated that electrolysis should work, shouldn't need salt or sulpheric acid
   - Need distilled water, otherwise minerals may cause unwanted byproducts
   - Saltwater has electrolytes
