@@ -12,3 +12,12 @@
   - Electrolysis generates hydrogen, which is bad to breathe.  So we need a way to dispose of it
   - Pure water is not conductive, salty water generates unwanted byproducts
     - Possible solution: H2SO4
+- Talked with Mr. Gambino
+  - Validated that electrolysis should work, shouldn't need salt or sulpheric acid
+  - Need distilled water, otherwise minerals may cause unwanted byproducts
+  - Saltwater has electrolytes
+  - Need sufficient battery (9V should do)
+  - Diving deep and getting "drunk" - nitrogen narcosis
+  - Can't breathe pure oxygen, need helium when diving deep (300 ft)
+  - Water pressure increases at about 1 atmosphere per 33 feet of depth
+  - You need to adjust the gas mix depending on how deep you're diving
