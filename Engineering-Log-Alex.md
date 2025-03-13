@@ -33,3 +33,9 @@
 # 3/12/25
 - What we talk is that how to the innovation project and how to present it.
 - what i learned is that i can help without coding and i can help the coder to give the suggestion.
+
+
+# 3/13/25
+
+- We learned more about the things that we have done to help to do the innovation project.
+_ What i learned is that i can be useful. 
