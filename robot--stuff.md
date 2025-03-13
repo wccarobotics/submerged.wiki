@@ -1,0 +1,1 @@
+I talked about the robot and what we can say about the game. and how we used python for the robot and not spike cause spike didn't have what we need for the robot. 
