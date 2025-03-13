@@ -1,0 +1,1 @@
+ talk about the robot game and what we would do in found of the people and how we would  do it and go over how we stared and how we are now 
