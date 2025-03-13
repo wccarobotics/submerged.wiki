@@ -1,0 +1,7 @@
+
+- Describe and show how attachments work
+- Show python code and how it works
+- Why did we use python instead of Spike / Scratch?
+  - Commands use the gyro by default
+    - They are more accurate
+    - Can specify turns in terms of how many degrees to turn (for example)
