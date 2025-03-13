@@ -21,3 +21,6 @@
   - Can't breathe pure oxygen, need helium when diving deep (300 ft)
   - Water pressure increases at about 1 atmosphere per 33 feet of depth
   - You need to adjust the gas mix depending on how deep you're diving
+- Adjustments based on feedback
+  - Need a way to recycle Nitrogen or Helium, or a way to bring them with to mix with oxygen, or a way to generate them
+  - Need a way to distill water for processing
