@@ -137,6 +137,14 @@ Each day, record what you DID and what you LEARNED.
 ![Screenshot_28-2-2025_121915_www bing com](https://github.com/user-attachments/assets/02dc2bc0-cb37-422c-8de0-6a38864bb620)
 
 
+ # 3/13/25
+
+ - We voted for a team name
+ - I made logos for Team M arcus Bartholemew The Third Junior
+ - LIBERTY AND JUSTICE FOR ALL
+![Screenshot_13-3-2025_104429_www canva com](https://github.com/user-attachments/assets/26c3fc54-6568-41be-a946-a4c722a1e38d)
+
+
 
 
 
