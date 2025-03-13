@@ -86,3 +86,7 @@ Each day, record what you DID and what you LEARNED.
 # 03/12/25
 - I finished coding my squid delivery and angler fish program.
 - I learned how sodium hydroxide can be used during the process of electrolysis.
+
+# 03/13/25
+- I contributed ideas for our presentation and helped choose the team name. The final name we chose was "Marcus Bartholemew the Third Junior," named after our LEGO shark Marcus.
+- I learned how to effectively present the progress we made over the year to the judges at the competition. 
