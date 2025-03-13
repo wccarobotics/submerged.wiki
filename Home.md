@@ -3,7 +3,7 @@ Welcome to the submerged wiki!
 # Competition
 
 - [[Innovation Project Presentation]]
-' [[Robot Design Presentation]]
+- [[Robot Design Presentation]]
 
 # General
 
