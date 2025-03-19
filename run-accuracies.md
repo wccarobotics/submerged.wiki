@@ -4,7 +4,7 @@
 | Reef and Shark | Everything but Sample | | | | | | | | | | Water Sample |
 | Raise the Mast | | | | | | | | Getting Home | | | Raising Mast, Stealing chest |
 | Board Crossing | Trident Bottom(optional) | | | | | | | | Trident Top | | Delivering Marcus, Getting Home |
-| Squid Grabbing | Everything | | | | | | | | | | |
+| Squid Grabbing | | | | | | | | | | | Everything |
 | Shipping Lanes, Sonar | Everything | | | | | | | | | | |
 | Send Over Submersible | Everything | | | | | | | | | | |
 | Squid Delivery | Everything | | | | | | | | | | |
