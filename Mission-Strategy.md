@@ -26,20 +26,20 @@
 - bump into squid (Squidward)
 - end on right side
 
-# Run 6
+# Run 5
 - start on right side
 - remove kelp sample from stand
 - do boat mission
 - do sonar mission
 - end on right side
 
-# Run 7
+# Run 6
 - Bump into submersible to lower flag
 - spear submersible over
 - remove seabed sample
 - end on right side
 
-# Run 8
+# Run 7
 - start on right side
 - carry Squidward
 - do anglerfish
