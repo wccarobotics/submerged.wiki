@@ -7,4 +7,4 @@
 | Squid Grabbing | | | | | | | | | | | Everything |
 | Shipping Lanes, Sonar | Everything | | | | | | | | | | |
 | Send Over Submersible | Everything | | | | | | | | | | |
-| Squid Delivery | Everything | | | | | | | | | | |
+| Squid Delivery | | | | | | | | | Delivering Squid | | Angler Fish |
