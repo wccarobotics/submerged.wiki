@@ -8,3 +8,15 @@
 | Shipping Lanes, Sonar | Everything | | | | | | | | | | |
 | Send Over Submersible | Everything | | | | | | | | | | |
 | Squid Delivery | | | | | | | | | Delivering Squid | | Angler Fish |
+
+# Run timing
+
+Reef and shark - 30 sec
+Raise mas - 13 sec
+Board crossing - 13 sec
+Squid - 4 sec
+Boat / sonar - 24 sec
+Submersible - ~28 sec
+Squid delivery - 15 sec
+
+Total: 2:07
