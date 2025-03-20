@@ -12,7 +12,7 @@
 # Run timing
 
 - Reef and shark - 30 sec
-- Raise mas - 13 sec
+- Raise mast - 13 sec
 - Board crossing - 13 sec
 - Squid - 4 sec
 - Boat / sonar - 24 sec
@@ -20,3 +20,8 @@
 - Squid delivery - 15 sec
 
 Total: 2:07
+
+With attachment swaps:
+
+- Reef and shark - 29 sec
+- Raise mast - 18 sec
