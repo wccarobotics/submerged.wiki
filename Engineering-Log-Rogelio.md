@@ -120,4 +120,9 @@ Each day, record what you DID and what you LEARNED.
  - are breath has more density than water
  - if u are less density than water you can float above it and if u are higher than it you go down
  -  if you have 2 oxygens at -2 it becomes more positive 
- - 
+ 
+
+
+ # 3/24/25
+ - talked about innovation project
+ - talked about what were gonna do 
