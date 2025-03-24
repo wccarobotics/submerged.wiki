@@ -39,3 +39,8 @@
 
 - We learned more about the things that we have done to help to do the innovation project.
 _ What i learned is that i can be useful. 
+
+3/24/25
+
+- I help to present the innovation project and what we have done this year
+- i have learned nothing from today.
