@@ -28,4 +28,4 @@ Each day, record what you DID and what you LEARNED.
  -sorting
  -using python to code
  -talking about how divers can go deep underwater
- -learning about oxygen hydrogen helium and mixed airs 
+ -learning about oxygen hydrogen helium and helox 
