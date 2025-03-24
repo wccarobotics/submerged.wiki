@@ -90,3 +90,8 @@ Each day, record what you DID and what you LEARNED.
 # 03/13/25
 - I contributed ideas for our presentation and helped choose the team name. The final name we chose was "Marcus Bartholemew the Third Junior," named after our LEGO shark Marcus.
 - I learned how to effectively present the progress we made over the year to the judges at the competition. 
+
+# 03/24/25
+- I started practicing to be a technician for the robot game. I also worked on what M.A.R.C.U.S. stands for (Masterful, Awesome, Robotic, Cool, Ultimate Shark), as well as the pledge and law of Marcus.
+- I learned how to do alignments as a technician in the Robot Game.
+
