@@ -82,6 +82,7 @@ cool memez daily
 
 - last meme, trust lucas...
 ![meme-gif-3](https://github.com/user-attachments/assets/16f7ec3f-e03d-4b7f-be27-7d8088149c52)
+jk...
 
 # 3/12/2025
 
@@ -90,6 +91,15 @@ cool memez daily
 
 - should i do a meme? Nah...
 ![remot-removebg-preview](https://github.com/user-attachments/assets/4a6ce918-2316-49d3-a0ec-d6db4eb8b6c2)
+
+# 3/24/2025
+
+- we did a test run on robotics and we made some improvements
+- we learned that we needed to change some things so it can be good
+
+- meme? Nah, SpaceX.
+![space](https://github.com/user-attachments/assets/13b35127-e7b2-40cc-bd8e-02e7a8de3f03)
+
 
 
 
