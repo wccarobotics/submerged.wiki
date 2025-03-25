@@ -15,7 +15,7 @@
   - Built mission models
   - Did mission analysis
   - Built prototypes of attachments
-- Describe and show how attachments work - Phanaleah
+- Describe and show how attachments work - Phanaelah
   - Raise the mast
   - One more?
 - Python - Lucas
