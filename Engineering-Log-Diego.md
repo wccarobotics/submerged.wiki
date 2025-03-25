@@ -29,3 +29,11 @@ Each day, record what you DID and what you LEARNED.
  -using python to code
  -talking about how divers can go deep underwater
  -learning about oxygen hydrogen helium and helox 
+ -i
+#3/25/2025
+- learned how to go fast in robotics 
+-timing doing all the missions
+
+#
+
+#
