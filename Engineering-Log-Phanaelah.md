@@ -168,6 +168,15 @@ Each day, record what you DID and what you LEARNED.
 ![Screenshot_24-3-2025_10538_www canva com](https://github.com/user-attachments/assets/f20fe615-ba39-415b-b65d-fa7b5681777c)
 
 
+ # 3/26/25
+
+ - I worked on the innovation project
+ - I listened
+ - Nothing's new nothing's new, nothing's new, nothing's new, nothing's new, nothing's new, nothing's new, nothing's new, nothing's new, nothing's new, nothing's new, nothing's new.
+
+![Screenshot_26-3-2025_10748_www bing com](https://github.com/user-attachments/assets/c5053f72-56f8-45cf-a90f-3870bc655b28)
+
+
 
 
 
