@@ -1,0 +1,1 @@
+i learned today that divers use helium but when they use helium and they come back to the surface it willl chang your voice we also learned that we cant breath oxygen while we are diving becuase its bad that why we use hellium and i also took notes today and me and joseph and weston and lucas practice our robot game and we got alot of pionts lastly we did a last run 
