@@ -100,6 +100,15 @@ jk...
 - meme? Nah, SpaceX.
 ![space](https://github.com/user-attachments/assets/13b35127-e7b2-40cc-bd8e-02e7a8de3f03)
 
+# 3/26/2025
+
+- we did another run on robotics, and we did a better score than yesterday
+- we learned that we need to finish our robotics presentation so we can score better
+
+- meme? uhh i dunno im bored actually im just gonna put some random stuff on here:
+![Untitled](https://github.com/user-attachments/assets/7e8ffa9e-04ea-428f-96a0-4f76fc134b78)
+- heres a qr code...
+
 
 
 
