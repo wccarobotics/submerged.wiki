@@ -28,6 +28,7 @@
 - Mission strategy - Caleb
   - Who worked on attachment and coding for each attachment / run
 - Who worked on building and coding for each mission
+- Lessons learned and advice for other teams
 
 # resources used
 - https://flat.io/score/5c9914575634482d3c313567-super-mario-world-level-complete
