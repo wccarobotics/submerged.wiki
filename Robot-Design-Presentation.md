@@ -29,6 +29,18 @@
   - Who worked on attachment and coding for each attachment / run
 - Who worked on building and coding for each mission
 - Lessons learned and advice for other teams
+  - Easy points for this year
+    - 40 points - Slanted attachment that pushes down when you drive forward - can be used to solve coral buds and shark (Marcus)
+    - 20 points - Squidward / unknown creature - Drive forward then backwards.  No attachment needed, just a somewhat flat front for robot
+    - 30 points - Bang into send over the submersible mission model to lower flag.  Ideally contact should be made higher up on the post.
+    - 30 points - Angler fish - This can require accurate driving.  Consider using flexible attachment.
+  - Suggestions for next year
+    - Passive attachments
+    - Test different robot bases (FLLTutorials.com has some great ones)
+    - Use a robot with a flat back and line it up against the wall for launch.
+    - Consider using aligners
+    - Consider using PyBricks.  See https://github.com/FLL-Team-24277/FLL-Fall-2024-Submerged for lots of guidance and an example of how this can work
+    - Respect Marcus Bartholomew the Third Junior!
 
 # resources used
 - https://flat.io/score/5c9914575634482d3c313567-super-mario-world-level-complete
