@@ -34,6 +34,6 @@ Each day, record what you DID and what you LEARNED.
 - learned how to go fast in robotics 
 -timing doing all the missions
 
-#
-
-#
+#3/26/25
+-we did runs and calculated the points  
+-i learned how all the attachments work and how the missions are supposed to be done
