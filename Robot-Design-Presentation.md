@@ -17,7 +17,7 @@
   - Built prototypes of attachments
 - Describe and show how attachments work - Phanaelah
   - Raise the mast
-  - One more?
+  - Time permitting: Flip up coral reef?
 - Python - Lucas
   - Why did we use python instead of Spike / Scratch?
     - Commands use the gyro by default
