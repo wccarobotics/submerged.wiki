@@ -27,6 +27,7 @@
   - Show python code and how it works
 - Mission strategy - Caleb
   - Who worked on attachment and coding for each attachment / run
+- Who worked on building and coding for each mission
 
 # resources used
 - https://flat.io/score/5c9914575634482d3c313567-super-mario-world-level-complete
