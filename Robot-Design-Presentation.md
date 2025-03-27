@@ -6,11 +6,17 @@
     - Robot had attachment ports on both front and back, which meant sometimes we put the attachment on the wrong side of the robot.
 - Robot bases - Leo
   - Built a bunch of different robot bases
-    - Wanted to see which one was best
-      - Speed
-      - Accuracy
-      - Attachment swapping
-  - Robot Base analysis
+  - Wanted to see which one was best
+  - Brainstormed ways to test the robot bases
+    - Used sticky notes
+    - Collected the ideas in our wiki
+  - Robot testing
+    - Speed of attachment swapping
+    - Driving accuracy (drive across the field and back, measure how close robot ended up to the starting position)
+    - Other observations (Size, shape, sturdiness of robot base)
+  - Testing results
+    - This is a summary of the results of our testing
+    - We chose DroidBot E because its driving accuracy was pretty good and the attachment swapping was pretty quick
 - Mission analysis and prototyping - Payton
   - Built mission models
   - Did mission analysis
