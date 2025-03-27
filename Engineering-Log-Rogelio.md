@@ -112,7 +112,7 @@ Each day, record what you DID and what you LEARNED.
  - We need to figure out how to get rid of hydrogen since its bad the breathe
  -  As you go down deeper u get drunk
  - as you go down more ur ability to think goes way down
- -  30 feet is  1 atmosphere
+ -  33 feet is  1 atmosphere
  - if u go really down u have to breathe helium oxygen which makes u sound like micky mouse.
  - u get twice as many hydrogens than oxygens. 
  - all substances are bound by density 
