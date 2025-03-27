@@ -27,8 +27,15 @@
     - Attachment to align with whale and open its mouth
     - Learned how to build a one-way door from a YouTube video and built a prototype attachment to collect the krill and reef segments
 - Describe and show how attachments work - Phanaelah
-  - Raise the mast
-  - Time permitting: Flip up coral reef?
+  - Basic idea for Raise the Mast attachment: Use a passive attachment with a downward slope to push the mast up, similar to how we use an attachment with a downward slope to push levers down for the coral buds and shark release.
+  - Once basic ramp was designed, we tried to add a one-way door mechanism to grab the chest.
+  - There wasn't much space inside the mission model for the one-way door to work
+  - Tried to adjust one-way door to make it work, and noticed that we didn't even need the door - the bar that was supposed to prevent the door from swinging backwards was enough by itself.  The bar would get pushed up over the chest, and then pull the chest out when the robot backed up.
+  - Next, had issues programming the robot to maneuver from home to the mission model because the robot combined with the attachment was so big.  So we moved the ramp and grabber as close to the body of the robot as possible.
+  - Then, the mast kept tipping over backwards when the robot tried to raise it.  We kept slowing down the robot speed when pushing it to try to fix it but it would still happen
+  - Finally, we shortened the ramp so it would only push up the mast just far enough to latch.  We added horizontal beams at the end of the ramp to support the mast handles so they wouldn't fall down behind the ramp and catch our robot when it tried to back up.
+  - The final version of the attachment is very reliable (it almost never fails) and scores 50 points without using much time during the run.
+  - We used this engineering process for all of our attachments: coming up with an idea, testing it out, and then improving it (or in some cases abandoning it) based on our testing
 - Python - Lucas
   - Why did we use python instead of Spike / Scratch?
     - Commands use the gyro by default
