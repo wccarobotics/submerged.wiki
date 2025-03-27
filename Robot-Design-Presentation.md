@@ -18,9 +18,14 @@
     - This is a summary of the results of our testing
     - We chose DroidBot E because its driving accuracy was pretty good and the attachment swapping was pretty quick
 - Mission analysis and prototyping - Payton
-  - Built mission models
-  - Did mission analysis
-  - Built prototypes of attachments
+  - While we were analyzing the different robot bases, we were also analyzing the different missions
+  - We filled out questions for each mission for things like how hard it would be to complete and what type of attachment could be used
+  - Different groups worked on analyzing different missions
+  - Here's our analysis for Mission 1.  We thought that hanging the coral tree on its supports would be medium difficulty and require an active attachment.  Getting the bonus points for keeping the tree in its holder would be hard.  However, flipping up the coral buds would be easy, and could be done with a passive attachment that could also release Marcus Bartholomew the Third Junior (the shark).
+  - Also built prototypes of attachments
+    - Ramp attachment for coral buds and shark release
+    - Attachment to align with whale and open its mouth
+    - Learned how to build a one-way door from a YouTube video and built a prototype attachment to collect the krill and reef segments
 - Describe and show how attachments work - Phanaelah
   - Raise the mast
   - Time permitting: Flip up coral reef?
