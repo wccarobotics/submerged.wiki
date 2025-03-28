@@ -1,7 +1,10 @@
 
 
 - Identifying the problem
-  - Learned about the ocean (research)
+  - Research on ocean
+    - Ocean zones: https://www.youtube.com/watch?v=sE8JYv_cKng
+    - Studying submarine volcanoes: https://www.youtube.com/watch?v=vfDNJMSduJo
+    - Mariana Trench: https://www.youtube.com/watch?v=VoEVezcE0k0
   - SCUBA divers play a big role in ocean exploration
   - Much of the ocean hasn't been explored - https://www.abyss.com.au/en/blog/viewpost/648/how-much-of-the-ocean-is-explored-and-why-were-just-scratching-the-surface
   - Brainstorming
