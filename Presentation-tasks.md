@@ -18,3 +18,7 @@
 - Hotspot
 - Shark hats
 - Battery / Inverter
+
+Paul and Joseph - TV
+Leo - Bin
+Lucas - Battery
