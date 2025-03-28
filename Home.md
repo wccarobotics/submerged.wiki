@@ -7,6 +7,7 @@ Welcome to the submerged wiki!
 
 - [[Innovation Project Presentation]]
 - [[Robot Design Presentation]]
+- [[Presentation tasks]]
 
 # General
 
