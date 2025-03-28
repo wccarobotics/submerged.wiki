@@ -46,7 +46,7 @@
 - Mission strategy - Caleb
   - Who worked on attachment and coding for each attachment / run
 - Who worked on building and coding for each mission
-- Lessons learned and advice for other teams
+- Lessons learned and advice for other teams - Weston
   - Easy points for this year
     - 40 points - Slanted attachment that pushes down when you drive forward - can be used to solve coral buds and shark (Marcus)
     - 20 points - Squidward / unknown creature - Drive forward then backwards.  No attachment needed, just a somewhat flat front for robot
