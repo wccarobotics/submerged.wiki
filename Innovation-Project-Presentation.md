@@ -5,6 +5,7 @@
   - Brainstorming
   - Problem statement: SCUBA divers play a key role in ocean exploration but they are limited by the amount of air in their tanks
     - https://www.abyss.com.au/en/blog/viewpost/648/how-much-of-the-ocean-is-explored-and-why-were-just-scratching-the-surface
+- Project Plan
 - Proposed solution
   - Electrolysis - Splitting the oxygen out of water (H20) using electricity, and using that oxygen to breathe
     - https://www.chemistrylearner.com/electrolysis-of-water.html
