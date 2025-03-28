@@ -14,7 +14,7 @@
       - https://www.chemistrylearner.com/electrolysis-of-water.html
     - Submarines use electrolysis to generate Oxygen for breathing [Source](https://www.collinsaerospace.com/what-we-do/industries/military-and-defense/submarines-and-surface-ships/submarine-life-support-and-atmospheric-monitoring-technology)
   - Problem statement: SCUBA divers play a key role in ocean exploration but they are limited by the amount of air in their tanks
-- Further research - Weston
+- Further research - Joseph
   - https://www.youtube.com/watch?v=T-OwWOYHhMI&t=21s
     - Can use salt to help electrolysis, though it generates unwanted side products
   - https://www.youtube.com/watch?v=Gr1_Hzl1F-w
