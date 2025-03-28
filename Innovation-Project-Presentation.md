@@ -23,12 +23,11 @@
 - Proposal
   - A diving suit that uses electrolysis to allow SCUBA divers to stay underwater longer
   - takes in water, distills it, and electrolyzes it to generate oxygen to breathe
-
-- Met with chemistry professor
+- Met with chemistry professor (Dr. Gambino)
   - Learned
     - That you can't breathe pure oxygen, you need a filler gas
     - Pressure increases the further you go under water, by 1 atmosphere per 33 feet
-    - Nitrogen is typically used as a filler gas, and Helium is used for deeper dives.  Neon might also work.  Helium makes you talk funny
+    - Nitrogen is typically used as a filler gas, and Helium is used for deeper dives (300 feet).  Neon might also work.  Helium makes you talk funny
     - The mix of Nitrogen to oxygen changes depending on the depth you plan to dive, to avoid Nitrogen Narcosis (which is like being drunk)
     - Sulpheric acid is dangerous, not recommended
     - LEO
@@ -41,30 +40,3 @@
        - Use density to separate filler gas (such as helium) from CO2
        - Exhaust
 
-
-
-SCUBA divers don't have enough air under water
-- Electrolysis
-  - Using electricity to separate Hydrogen and Oxygen in water [Source](https://www.physicsforums.com/threads/separating-h2-from-o2-after-electrolysis.1003303/I)
-  - Submarines use electrolysis to generate Oxygen for breathing [Source](https://www.collinsaerospace.com/what-we-do/industries/military-and-defense/submarines-and-surface-ships/submarine-life-support-and-atmospheric-monitoring-technology)
-  - Experiment - Batteries, wires, lead, water, container, salt
-- Proposal - A SCUBA suit that uses electrolysis to allow SCUBA divers to stay underwater longer
-- Why?
-  - SCUBA divers play a big role in ocean exploration
-  - Much of the ocean hasn't been explored
-- Possible problems
-  - Electrolysis generates hydrogen, which is bad to breathe.  So we need a way to dispose of it
-  - Pure water is not conductive, salty water generates unwanted byproducts
-    - Possible solution: H2SO4
-- Talked with Dr. Gambino
-  - Validated that electrolysis should work, shouldn't need salt or sulpheric acid
-  - Need distilled water, otherwise minerals may cause unwanted byproducts
-  - Saltwater has electrolytes
-  - Need sufficient battery (9V should do)
-  - Diving deep and getting "drunk" - nitrogen narcosis
-  - Can't breathe pure oxygen, need helium when diving deep (300 ft)
-  - Water pressure increases at about 1 atmosphere per 33 feet of depth
-  - You need to adjust the gas mix depending on how deep you're diving
-- Adjustments based on feedback
-  - Need a way to recycle Nitrogen or Helium, or a way to bring them with to mix with oxygen, or a way to generate them
-  - Need a way to distill water for processing
