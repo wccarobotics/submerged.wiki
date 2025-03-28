@@ -17,4 +17,4 @@
 - Television (with HDMI cable)
 - Hotspot
 - Shark hats
-
+- Battery / Inverter
