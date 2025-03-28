@@ -1,12 +1,12 @@
 
 
-- Research
+- Research - William
   - Ocean zones: https://www.youtube.com/watch?v=sE8JYv_cKng
   - Studying submarine volcanoes: https://www.youtube.com/watch?v=vfDNJMSduJo
   - Mariana Trench: https://www.youtube.com/watch?v=VoEVezcE0k0
   - SCUBA divers play a big role in ocean exploration
   - Much of the ocean hasn't been explored - https://www.abyss.com.au/en/blog/viewpost/648/how-much-of-the-ocean-is-explored-and-why-were-just-scratching-the-surface
-- Project Plan
+- Project Plan - Paul
 - Identifying problem
   - Brainstorming
   - Electrolysis
@@ -26,7 +26,7 @@
 - Proposal
   - A diving suit that uses electrolysis to allow SCUBA divers to stay underwater longer
   - takes in water, distills it, and electrolyzes it to generate oxygen to breathe
-- Met with chemistry professor (Dr. Gambino)
+- Met with chemistry professor (Dr. Gambino) - Lucas
   - Learned
     - That you can't breathe pure oxygen, you need a filler gas
     - Pressure increases the further you go under water, by 1 atmosphere per 33 feet
@@ -37,7 +37,7 @@
     - Decompression stops are needed for deep diving.
     - Backpack sized nuclear reactors don't work
     - NASA uses electrolysis on the space station to recycle Oxygen
-- Updated proposal
+- Updated proposal - Caleb
   - Step 1
      - Recycle the filler gas
        - Use density to separate filler gas (such as helium) from CO2
