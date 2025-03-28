@@ -3,11 +3,16 @@
 - Avoid crossing board more than once.
 - Each group does missions with same attachments.
 
+# Run 0 
+- start on left side
+- knock debris out of way
+- flip coral reef up
+- return to left side
+
 # Run 1
 - start on left side
-- Move water sample and reef segments to the edge of the board.
 - Slanted attachment to do Marcus(shark) and flip coral buds up.
-- Remove and deliver diver and flip coral buds.
+- Remove and deliver diver.
 - end on left side
 
 # Run 2
