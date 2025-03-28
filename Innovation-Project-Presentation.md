@@ -1,19 +1,19 @@
 
 
-- Identifying the problem
-  - Research on ocean
-    - Ocean zones: https://www.youtube.com/watch?v=sE8JYv_cKng
-    - Studying submarine volcanoes: https://www.youtube.com/watch?v=vfDNJMSduJo
-    - Mariana Trench: https://www.youtube.com/watch?v=VoEVezcE0k0
+- Research
+  - Ocean zones: https://www.youtube.com/watch?v=sE8JYv_cKng
+  - Studying submarine volcanoes: https://www.youtube.com/watch?v=vfDNJMSduJo
+  - Mariana Trench: https://www.youtube.com/watch?v=VoEVezcE0k0
   - SCUBA divers play a big role in ocean exploration
   - Much of the ocean hasn't been explored - https://www.abyss.com.au/en/blog/viewpost/648/how-much-of-the-ocean-is-explored-and-why-were-just-scratching-the-surface
+- Project Plan
+- Identifying problem
   - Brainstorming
   - Electrolysis
     - Using electricity to separate Hydrogen and Oxygen in water [Source](https://www.physicsforums.com/threads/separating-h2-from-o2-after-electrolysis.1003303/I)
       - https://www.chemistrylearner.com/electrolysis-of-water.html
     - Submarines use electrolysis to generate Oxygen for breathing [Source](https://www.collinsaerospace.com/what-we-do/industries/military-and-defense/submarines-and-surface-ships/submarine-life-support-and-atmospheric-monitoring-technology)
   - Problem statement: SCUBA divers play a key role in ocean exploration but they are limited by the amount of air in their tanks
-- Project Plan
 - Further research
   - https://www.youtube.com/watch?v=T-OwWOYHhMI&t=21s
     - Can use salt to help electrolysis, though it generates unwanted side products
