@@ -2,18 +2,28 @@
 
 - Identifying the problem
   - Learned about the ocean (research)
+  - SCUBA divers play a big role in ocean exploration
+  - Much of the ocean hasn't been explored - https://www.abyss.com.au/en/blog/viewpost/648/how-much-of-the-ocean-is-explored-and-why-were-just-scratching-the-surface
   - Brainstorming
+  - Electrolysis
+    - Using electricity to separate Hydrogen and Oxygen in water [Source](https://www.physicsforums.com/threads/separating-h2-from-o2-after-electrolysis.1003303/I)
+      - https://www.chemistrylearner.com/electrolysis-of-water.html
+    - Submarines use electrolysis to generate Oxygen for breathing [Source](https://www.collinsaerospace.com/what-we-do/industries/military-and-defense/submarines-and-surface-ships/submarine-life-support-and-atmospheric-monitoring-technology)
   - Problem statement: SCUBA divers play a key role in ocean exploration but they are limited by the amount of air in their tanks
-    - https://www.abyss.com.au/en/blog/viewpost/648/how-much-of-the-ocean-is-explored-and-why-were-just-scratching-the-surface
 - Project Plan
-- Proposed solution
-  - Electrolysis - Splitting the oxygen out of water (H20) using electricity, and using that oxygen to breathe
-    - https://www.chemistrylearner.com/electrolysis-of-water.html
-    - https://www.youtube.com/watch?v=T-OwWOYHhMI&t=21s
-      - Can use salt to help electrolysis, though it generates unwanted side products
-    - https://www.youtube.com/watch?v=Gr1_Hzl1F-w
-      - Can use sulpheric acid instead of salt
-  - Proposed a diving suit that takes in water, distills it, and electrolyzes it to generate oxygen to breathe
+- Further research
+  - https://www.youtube.com/watch?v=T-OwWOYHhMI&t=21s
+    - Can use salt to help electrolysis, though it generates unwanted side products
+  - https://www.youtube.com/watch?v=Gr1_Hzl1F-w
+    - Can use sulpheric acid instead of salt
+  - Possible problems
+    - Electrolysis generates hydrogen, which is bad to breathe.  So we need a way to dispose of it
+    - Pure water is not conductive, salty water generates unwanted byproducts
+      - Possible solution: H2SO4
+- Proposal
+  - A diving suit that uses electrolysis to allow SCUBA divers to stay underwater longer
+  - takes in water, distills it, and electrolyzes it to generate oxygen to breathe
+
 - Met with chemistry professor
   - Learned
     - That you can't breathe pure oxygen, you need a filler gas
