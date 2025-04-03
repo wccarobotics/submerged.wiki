@@ -31,4 +31,4 @@
 # Animals are Dying
 - No Proposed Solution
 - Idk if this is a real note or a joke note. Pls checkout [["People and Notebook" ‐Weston Estrada, 2024 (aka the Joke Notes)]]
-- Animals will die until God returns.
+- Animals will die until God returns. b
