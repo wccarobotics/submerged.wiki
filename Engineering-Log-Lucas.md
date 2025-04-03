@@ -90,4 +90,12 @@ Each day, record what you DID and what you LEARNED.
 - saturated diving is connected by a hose
 - idea works well for caves and shallow dives
 - idea maybe works on saturated diving
-- 
+- He liked our idea for science
+- scuba diving done right is safe
+- rules
+  - never hold breath
+  - never go to deep
+  - never stay to long
+- keep it same size and around 40 pounds, more for science
+- maximum depth without jacket varies.
+- uses lead weights!
