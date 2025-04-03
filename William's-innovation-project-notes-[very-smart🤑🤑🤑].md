@@ -1,4 +1,4 @@
-shells of arthropods would break off of its exoskeleton O deepest fish is 8000 feet down we need to go deeper to find many more sea creatures and find out how they live so deep underwater in the water. 
+of arthropods would break off of its exoskeleton O deepest fish is 8000 feet down we need to go deeper to find many more sea creatures and find out how they live so deep underwater in the water. 
 - [William's offside notes: 🎰🙏😭 <(***LET ME HIT A JACKPOT PLEASE!***)] 
 
 # 04/03/25
@@ -23,4 +23,4 @@ shells of arthropods would break off of its exoskeleton O deepest fish is 8000 f
 - to navigate your way to a reef then you have to exhale completely when you breath and hear your way to the reef
 - the ocean also has an omni soundwaves which is basically having noise everywhere
   ![](https://oceanscubadive.com/wp-content/uploads/2017/08/Scuba-Diver-Fish.jpg)
-
+  ![](https://github.com/wccarobotics/submerged/blob/main/images/FLL%202025%20Logo%20Marcus%20Bartholomew%20the%20Third%20Junior.png)shells 
