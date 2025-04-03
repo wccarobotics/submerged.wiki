@@ -60,3 +60,34 @@ Each day, record what you DID and what you LEARNED.
 - need distilled water
 - don't actually need electrolytes
 - CO2 can be reused
+
+# 4/3/25 notes
+- yesterday the switch two was revealed
+- it is expensive
+- i am broke
+- rick carlton came
+- he is a scuba instucter
+- he has done more than 2500 dives
+- you can only absorb so much nitrogen at a time
+- less nitrogen = more time underwater
+- after 130 feet you need a different gas, ie helium
+- degassing takes a while sometimes more than 8 hours
+- said that rebreathers exist are closed system
+- liked our idea of recycling filler gas, dumping co2
+- he really enjoys diving
+- he is a scientific diver
+- he has NDAs :(
+- he can see big squid schools
+- you can't dive repeatedly
+- saturation diving uses pressurized chambers to not do long decompression.
+- you black out with too much oxygen
+- NDAs suck
+- I hate NDAs
+- They are evil
+- there is noise underwater
+- clicking noise is shrimp
+- nitogen narcosis makes you crazy
+- saturated diving is connected by a hose
+- idea works well for caves and shallow dives
+- idea maybe works on saturated diving
+- 
