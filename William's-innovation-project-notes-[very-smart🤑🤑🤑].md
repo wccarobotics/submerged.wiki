@@ -22,5 +22,5 @@ shells of arthropods would break off of its exoskeleton O deepest fish is 8000 f
 - people would think the ocean would be silent but then if you get near or on top of a reef, you'll hear many noises
 - to navigate your way to a reef then you have to exhale completely when you breath and hear your way to the reef
 - the ocean also has an omni soundwaves which is basically having noise everywhere
-- ![](https://oceanscubadive.com/wp-content/uploads/2017/08/Scuba-Diver-Fish.jpg)
+  ![](https://oceanscubadive.com/wp-content/uploads/2017/08/Scuba-Diver-Fish.jpg)
 
