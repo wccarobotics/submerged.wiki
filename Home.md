@@ -12,6 +12,7 @@ Welcome to the submerged wiki!
 # General
 
 - [[Brainstorming notes]]
+- [[What to do in Robotics Class]]
 
 # Robot Game
 
