@@ -22,3 +22,4 @@
 
 - Organize Legos
 - Practice building
+  - Go through lessons here: https://flltutorials.com/translations/en-us/RobotGame/BuildLessons.pdf
