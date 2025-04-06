@@ -10,6 +10,9 @@
   - Test runs, record accuracy
   - Look for ways to improve accuracy via programming (could turns relative to the starting gyro position help?)
   - Look for ways to make attachments more reliable
+- Could you use "scissors" to push the research vessel?
+  - Example: https://youtu.be/wTmEi7N3CTI?si=VNIaY2OxV_eCPSzA&t=44
+  - See lesson 7 here: https://flltutorials.com/translations/en-us/RobotGame/BuildLessons.pdf
 - Build attachment bases for DroidBot E: [Instructions](https://flltutorials.com/en/RobotGame/DroidBotEAttachment.pdf)
 
 # Innovation Project
