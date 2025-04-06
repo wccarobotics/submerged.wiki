@@ -24,3 +24,9 @@
 - Practice building
   - Go through lessons here: https://flltutorials.com/translations/en-us/RobotGame/BuildLessons.pdf
   - Build examples from Clever Contraptions or Simple Machines books.
+- Practice Innovation Project and Robot Design Presentations.
+  - Each team member should know the whole presentation and be able to give it by themselves.
+- Research strategies on YouTube
+  - Search for "FLL Submerged" for runs for current season
+  - Search for "FLL" or "First Lego League" for general strategies, tips, etc.
+  - Record what you learn and share with the team
