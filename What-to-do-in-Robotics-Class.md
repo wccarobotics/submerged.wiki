@@ -23,3 +23,4 @@
 - Organize Legos
 - Practice building
   - Go through lessons here: https://flltutorials.com/translations/en-us/RobotGame/BuildLessons.pdf
+  - Build examples from Clever Contraptions or Simple Machines books.
