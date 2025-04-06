@@ -13,6 +13,7 @@
 - Could you use "scissors" to push the research vessel?
   - Example: https://youtu.be/wTmEi7N3CTI?si=VNIaY2OxV_eCPSzA&t=44
   - See lesson 7 here: https://flltutorials.com/translations/en-us/RobotGame/BuildLessons.pdf
+  - Also see https://www.youtube.com/watch?v=quch8CF4oig
 - Build attachment bases for DroidBot E: [Instructions](https://flltutorials.com/en/RobotGame/DroidBotEAttachment.pdf)
 
 # Innovation Project
