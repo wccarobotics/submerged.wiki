@@ -30,3 +30,8 @@
   - Search for "FLL Submerged" for runs for current season
   - Search for "FLL" or "First Lego League" for general strategies, tips, etc.
   - Record what you learn and share with the team
+' Research new robot bases
+- Design and build a new robot base, or modify / improve an existing one
+- Take apart one DroidBot E and Project Alpha
+- Build Rubiks Cube solver: [Instructions](https://mindcuber.com/primecuber/PrimeCuber-v1p0.pdf)
+- Build Gyro Bot
