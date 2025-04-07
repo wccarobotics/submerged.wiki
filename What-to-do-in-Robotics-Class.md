@@ -18,6 +18,12 @@
 
 # Innovation Project
 
+- Discuss and record what we learned from Rick Carlton (diving instructor)
+- How will we update our proposal and presentation based on what we learned?
+- Research
+  - For existing sources, re-read or re-watch them and summarize what we learned from them
+  - Look for new research sources where needed
+
 # General
 
 - Organize Legos
