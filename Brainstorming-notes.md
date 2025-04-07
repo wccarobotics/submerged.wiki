@@ -11,3 +11,6 @@
 # ideas for innovation project
 - [[Serious Innovation Project ideas]]
 - [["People and Notebook" ‐Weston Estrada, 2024 (aka the Joke Notes)]]
+
+# Robot testing ideas
+- [[Robot base analysis brainstorming]]
