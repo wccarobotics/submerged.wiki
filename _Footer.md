@@ -22,3 +22,9 @@ All the following rules are curtesy of the MEME POLICE CORPORATION, 2024-2025. T
 
 
 
+
+![image](https://github.com/user-attachments/assets/01b925eb-bddc-44cd-ad71-832c1fadbab8)
+
+
+
+
