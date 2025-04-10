@@ -26,3 +26,10 @@ With attachment swaps:
 
 - Reef and shark - 29 sec
 - Raise mast - 18 sec
+
+# 2025-04-10
+
+Crossing board, delivering marcus, crab cages, etc.
+
+Increased right turn by 5 degrees
+
