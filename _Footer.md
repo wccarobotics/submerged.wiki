@@ -4,7 +4,7 @@
 MEME POLICE DOCUMENT OF THE LAW
 All the following rules are curtesy of the MEME POLICE CORPORATION, 2024-2025. The MEME POLICE’S goal is to provide a learning environment without distractions.
 
-1.	Only ONE MEME PER ENGINEERING LOG is allowed, additional memes will be DELETED IMMEDIATELY. NO MEMES WILL BE POSTED on serious pages, those relating to ROBOT DESIGN or the INNOVATION PROJECT.
+1.	Only ONE MEME PER ENGINEERING LOG is allowed, additional memes will be not DELETED IMMEDIATELY. NO MEMES WILL BE POSTED on serious pages, those relating to ROBOT DESIGN or the INNOVATION PROJECT.
 
 2.	All students are allowed to post memes on pages OTHER THAN THEIR OWN. Memes posted on other students’ pages will be DELETED IMMEDIATELY. 
 
