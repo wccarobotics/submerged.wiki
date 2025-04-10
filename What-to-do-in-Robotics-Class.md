@@ -26,7 +26,7 @@
 
 # General
 
-- Organize Legos
+- Organize Legos.  See [Lego Organization](https://github.com/wccarobotics/submerged/blob/main/docs/Lego%20Organization.pdf)
 - Practice building
   - Go through lessons here: https://flltutorials.com/translations/en-us/RobotGame/BuildLessons.pdf
   - Build examples from Clever Contraptions or Simple Machines books.
@@ -36,7 +36,13 @@
   - Search for "FLL Submerged" for runs for current season
   - Search for "FLL" or "First Lego League" for general strategies, tips, etc.
   - Record what you learn and share with the team
-' Research new robot bases
+- Practice programming
+  - Drive in a square
+  - Drive in a circle
+  - Drive in a figure 8
+  - Follow a line
+  - Square up on a line
+- Research new robot bases
 - Design and build a new robot base, or modify / improve an existing one
 - Take apart one DroidBot E(C) and Project Alpha
 - Build Rubiks Cube solver: [Instructions](https://mindcuber.com/primecuber/PrimeCuber-v1p0.pdf)
