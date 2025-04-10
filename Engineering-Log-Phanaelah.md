@@ -30,7 +30,7 @@ Each day, record what you DID and what you LEARNED.
  - The attachment worked (kinda)
  - Just be a chill guY
 
-![Screenshot_28-1-2025_95119_www bing com](https://github.com/user-attachments/assets/a4e3e4f8-167a-4371-8bba-006cbd6182a0)
+
  
    
 
