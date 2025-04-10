@@ -33,3 +33,13 @@ Crossing board, delivering marcus, crab cages, etc.
 
 Increased right turn by 5 degrees
 
+- Run 1 - Success, 1 trident piece
+- Run 2 - Success, 2 trident pieces
+- Run 3 - failed crabs, 1 trident piece, didn't come back to home.  Crab arm may not have lowered enough
+- Run 4 - Success, 1 trident piece
+- Run 5 - Success, 2 trident pieces
+- Run 6 - Success, 1 trident piece, squid didn't end up in home, neither did robot (though it was close)
+- Run 7 - failed crabs, 2 trident pieces.  May have started too far forward
+- Run 8 - Success, 2 trident pieces
+- Run 9 - failed crabs, 2 trident pieces, squid didn't make it back home.  May have hit crabs incorrectly, and kept trying to move when it couldn't?
+- Run 10 - Success, 1 trident piece
