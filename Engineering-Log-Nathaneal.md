@@ -107,8 +107,11 @@ jk...
 
 - meme? Uh I Dunno I'm bored actually I'm just going to put some random stuff on here 
 
-![Screenshot_26-3-2025_10748_www bing com](https://github.com/user-attachments/assets/0a90f9b0-bd8d-498c-bde3-a9a9aafed                              CALEB LEAVE MY ENGENEERING LOG ALONE OR ELSE
+![Screenshot_26-3-2025_10748_www bing com](https://github.com/user-attachments/assets/0a90f9b0-bd8d-498c-bde3-a9a9aafed
 
+
+![The Meme Police Be Like](https://github.com/user-attachments/assets/89a9203d-cb32-4576-b22f-97b1e673dc23)
+                              
 
 
 
