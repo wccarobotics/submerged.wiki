@@ -15,7 +15,7 @@ All the following rules are curtesy of the MEME POLICE CORPORATION, 2024-2025. T
 
 7.	MEMES that are posted by MEME POLICE MEMBERS and MEMES THAT EXALT THE MEME POLICE are allowed.
 
-8.	This document is NOT TO BE DELETED. Any student who DELETES THIS DOCUMENT or breaks a law of this document will LOSE ALL MEME PRIVELIGES, AS WELL AS THE ABILITY TO POST ANY MEMES EFFECTIVE IMMEDIATELY.
+8.	This document is  TO BE DELETED. Any student who DELETES THIS DOCUMENT or breaks a law of this document wONT LOSE ALL MEME PRIVELIGES, AS WELL AS THE ABILITY TO POST ANY MEMES EFFECTIVE IMMEDIATELY.
 
 
 
