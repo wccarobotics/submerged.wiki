@@ -18,6 +18,8 @@ Welcome to the submerged wiki!
 
 # Robot Game
 
+- [[Mission Strategy]]
+- [[Run Accuracies]] 
 - [[Mission analysis template]]
 - [[Mission 01 analysis: Coral Nursery]]
 - [[Mission 02 analysis: Shark]]
@@ -34,8 +36,7 @@ Welcome to the submerged wiki!
 - [[Mission 13 analysis: Change Shipping Lanes]]
 - [[Mission 14 analysis: Sample Collection]]
 - [[Mission 15 analysis: Research Vessel]]
-- [[Mission Strategy]]
-- [[Run Accuracies]] 
+
 
 # Robot Design
 
