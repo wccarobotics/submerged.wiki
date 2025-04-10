@@ -21,7 +21,7 @@ Each day, record what you DID and what you LEARNED.
  # 1/23/25
  - We rush built another Droid Bot E before the boys could finish onE （￣︶￣）
  - We did this log
- - Boys are better than girls. For girls its 100% and for boys its 0 :(
+ - Boys are better than girls. For BOYS its 100% and for GIRLS its 0 :(
 
 
 
