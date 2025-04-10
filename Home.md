@@ -1,6 +1,6 @@
 Welcome to the submerged wiki!
 
-The Meme Enforcement And aNnihilation (M.E.A.N.) has not declared war on Phanaeleh
+The Meme Enforcement And aNnihilation (M.E.A.N.) has declared war on Phanaeleh
 
 # RESPECT MARCUS (do idolize him)
 - [[MARCUS]]
