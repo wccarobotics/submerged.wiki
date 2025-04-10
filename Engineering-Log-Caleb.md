@@ -95,6 +95,10 @@ Each day, record what you DID and what you LEARNED.
 - I started practicing to be a technician for the robot game. I also worked on what M.A.R.C.U.S. stands for (Masterful, Awesome, Robotic, Cool, Ultimate Shark), as well as the pledge and law of Marcus.
 - I learned how to do alignments as a technician in the Robot Game.
 
+# 04/10/25
+- I worked on the MEME POLICE DOCUMENT OF THE LAW: The rules that students must follow, curtesy of the meme police.
+- I learned that some people can be VERY annoying by posting "Nothing's New" a million times.
+
 
 
 
