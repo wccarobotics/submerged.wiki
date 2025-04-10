@@ -23,7 +23,6 @@ Each day, record what you DID and what you LEARNED.
  - We did this log
  - Boys are better than girls. For girls its 100% and for boys its 0 :(
 
-![Screenshot_3-2-2025_83623_www bing com](https://github.com/user-attachments/assets/3e7c9298-38b5-4e88-889d-db5e58c53896)
 
 
  # 1/28/25
@@ -41,7 +40,6 @@ Each day, record what you DID and what you LEARNED.
   - We worked on raising the mast and taking the treasure from the kraken (don’t worry we gave it back)
   - Just do what u gotta dO
 
-![Screenshot_30-1-2025_102818_www bing com](https://github.com/user-attachments/assets/a8ecad06-accf-449c-b14f-0d63355aa2ef)
 
  
 
@@ -51,7 +49,6 @@ Each day, record what you DID and what you LEARNED.
  - We tested it on the robot and it worked.
  - Hard work sometimes actually pays ofF
 
-![Screenshot_3-2-2025_95627_www bing com](https://github.com/user-attachments/assets/543e4511-5ddc-4c28-9921-0393252897c4)
 
 
  
@@ -64,7 +61,7 @@ Each day, record what you DID and what you LEARNED.
  - MY HARD WORK WAS DESTROYED😭
  - Not all good things can last
 
-![Screenshot_6-2-2025_9573_www bing com](https://github.com/user-attachments/assets/fbfbdf51-4061-4084-ba3f-85453ef61b6a)
+
 
  # 2/10/25
 
@@ -78,7 +75,7 @@ Each day, record what you DID and what you LEARNED.
  - I starved
  - Eat breakfast before you leave home
 
-![Screenshot_13-2-2025_8353_www bing com](https://github.com/user-attachments/assets/3693043e-40c0-4ea0-98bc-3a1d386c1238)
+
 
  # 2/17/25
 
@@ -86,7 +83,6 @@ Each day, record what you DID and what you LEARNED.
  - I ate egg rolls from Pei Wei
  - I'm hungry
 
-![image](https://github.com/user-attachments/assets/4ccd9a63-746e-4fc0-92b8-770f6ccc4518)
 
 
  # 2/26/25
@@ -95,7 +91,7 @@ Each day, record what you DID and what you LEARNED.
  - I sat
  - You are my sunshine
 
-![Screenshot_13-2-2025_83613_www bing com](https://github.com/user-attachments/assets/b4b6e855-48cb-4a52-a076-3deb99b16d0e)
+
 
 
  # 2/28/25
@@ -104,7 +100,7 @@ Each day, record what you DID and what you LEARNED.
  - It works way better now
  - Double check your work
  
-![Screenshot_10-2-2025_9458_www bing com](https://github.com/user-attachments/assets/f0249ee2-6dfb-4234-940a-1f44b34dd680)
+
 
  # 3/4/25
 
