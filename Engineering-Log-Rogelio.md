@@ -126,3 +126,7 @@ Each day, record what you DID and what you LEARNED.
  # 3/24/25
  - talked about innovation project
  - talked about what were gonna do 
+
+ # 4/10/25
+ - talked about what we could do
+ - sorted legos
