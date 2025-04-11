@@ -37,3 +37,6 @@ Each day, record what you DID and what you LEARNED.
 #3/26/25
 -we did runs and calculated the points  
 -i learned how all the attachments work and how the missions are supposed to be done
+-designing a poster for the compition
+-learning how to make posters
+- marcus rules marcus rules marcus rules marcus rules marcus rules marcus rules marcus rules marcus rules marcus rules marcus rules marcus rules marcus rules marcus rules marcus rules marcus rules marcus rules marcus rules marcus rules marcus rules marcus rules marcus rules marcus rules marcus rules marcus rules marcus rules marcus rules marcus rules marcus rules marcus rules marcus rules marcus rules marcus rules marcus rules marcus rules marcus rulesv marcus rules marcus rules marcus rules marcus rules marcus rules marcus rules marcus rules marcus rules marcus rules marcus rules marcus rules marcus rules marcus rules marcus rules marcus rules marcus rules marcus rules marcus rules marcus rules marcus rules marcus rules marcus rules marcus rules
