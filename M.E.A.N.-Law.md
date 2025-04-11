@@ -15,7 +15,9 @@ All the following rules are curtesy of the MEME POLICE CORPORATION, 2024-2025. T
 
 7.	MEMES THAT EXALT THE MEME POLICE are allowed.
 
-8.	This document is NOT TO BE DELETED. Any student who DELETES THIS DOCUMENT or breaks a law of this document will LOSE ALL MEME PRIVELIGES, AS WELL AS THE ABILITY TO POST ANY MEMES EFFECTIVE IMMEDIATELY.
+8.      Students MUST respect Marcus Bartholomeu the Third Jr.  
+
+9.	This document is NOT TO BE DELETED. Any student who DELETES THIS DOCUMENT or breaks a law of this document will LOSE ALL MEME PRIVELIGES, AS WELL AS THE ABILITY TO POST ANY MEMES EFFECTIVE IMMEDIATELY.
 
 
 ![M E A N -removebg-preview](https://github.com/user-attachments/assets/af5aaa34-9f6f-49b9-822b-acad6c04805f)
