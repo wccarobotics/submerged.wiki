@@ -21,6 +21,6 @@ All the following rules are curtesy of the MEME POLICE CORPORATION, 2024-2025. T
 ![M E A N -removebg-preview](https://github.com/user-attachments/assets/af5aaa34-9f6f-49b9-822b-acad6c04805f)
 
 
-![GRASS](https://github.com/user-attachments/assets/f6537a08-bebe-4526-b758-e447ef2a3ff5)
-![GRASS](https://github.com/user-attachments/assets/f6537a08-bebe-4526-b758-e447ef2a3ff5)
+![BON APETIT](https://github.com/user-attachments/assets/5dab492d-8ed2-4f4a-b7a8-76c2f09521ae)
+
 
