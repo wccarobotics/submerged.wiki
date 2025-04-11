@@ -15,12 +15,11 @@ All the following rules are curtesy of the MEME POLICE CORPORATION, 2024-2025. T
 
 5.	UNNESSESARY TEXT posted by students also falls under the category of MEMES. UNNESSESARY TEXT will be DELETED IMMEDIATELY.
 
-6.	MARCUS BARTHOLEMEW THE THIRD JUNIOR MEMES, GOOFY SONIC MEMES, and WE ARE THE CHAMPIONS MEMES are allowed, but only on THEIR SPECIFIC PAGES.
+6.	MARCUS BARTHOLEMEW THE THIRD JUNIOR MEMES and WE ARE THE CHAMPIONS MEMES are allowed, but only on THEIR SPECIFIC PAGES.
 
 7.	MEMES that are posted by MEME POLICE MEMBERS and MEMES THAT EXALT THE MEME POLICE are allowed.
 
-8.	This document is  TO BE DELETED. Any student who DELETES THIS DOCUMENT or breaks a law of this document wONT LOSE ALL MEME PRIVELIGES, AS WELL AS THE ABILITY TO POST ANY MEMES EFFECTIVE IMMEDIATELY.
-goofy sonic is aluod in the goofy sonic page
+8.	This document is NOT TO BE DELETED. Any student who DELETES THIS DOCUMENT or breaks a law of this document will LOSE ALL MEME PRIVELIGES, AS WELL AS THE ABILITY TO POST ANY MEMES EFFECTIVE IMMEDIATELY.
 
 
 ![M E A N -removebg-preview](https://github.com/user-attachments/assets/af5aaa34-9f6f-49b9-822b-acad6c04805f)
