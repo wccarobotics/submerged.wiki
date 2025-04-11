@@ -1,4 +1,4 @@
-![Screenshot_10-2-2025_9458_www bing com](https://github.com/user-attachments/assets/9e51f593-339f-4d14-95db-447bb02f3868)
+
 \![M E A N -removebg-preview](https://github.com/user-attachments/assets/af5aaa34-9f6f-49b9-822b-acad6c04805f)
 
 MEME POLICE DOCUMENT OF THE LAW
