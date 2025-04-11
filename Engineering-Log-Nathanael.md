@@ -111,6 +111,12 @@ jk...
 
 
 ![The Meme Police Be Like](https://github.com/user-attachments/assets/89a9203d-cb32-4576-b22f-97b1e673dc23)
+
+
+# 4/11/2025
+
+- we did the attachment for the boat
+- we learned that the attachment had to be reliable and stable
                               
 
 
