@@ -16,7 +16,7 @@ The Meme Enforcement And aNnihilation (M.E.A.N.) has declared war on Phanaeleh
 - [[Presentation tasks]]
 
 # General
-
+- [[M.E.A.N.-Law]]
 - [[Brainstorming notes]]
 - [[What to do in Robotics Class]]
 
