@@ -23,6 +23,7 @@ All the following rules are curtesy of the MEME POLICE CORPORATION, 2024-2025. T
 7.	MEMES that are posted by MEME POLICE MEMBERS and MEMES THAT EXALT THE MEME POLICE are allowed.
 
 8.	This document is  TO BE DELETED. Any student who DELETES THIS DOCUMENT or breaks a law of this document wONT LOSE ALL MEME PRIVELIGES, AS WELL AS THE ABILITY TO POST ANY MEMES EFFECTIVE IMMEDIATELY.
+goofy sonic is aluod in the goofy sonic page
 
 ![Screenshot_10-2-2025_9423_www bing com](https://github.com/user-attachments/assets/b7b58306-1309-4f7a-8d6f-9d4040aa616c)
 ![Screenshot_10-2-2025_9458_www bing com](https://github.com/user-attachments/assets/9e51f593-339f-4d14-95db-447bb02f3868)
