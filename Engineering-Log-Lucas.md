@@ -1,5 +1,7 @@
 Each day, record what you DID and what you LEARNED.
 
+![M E A N -removebg-preview](https://github.com/user-attachments/assets/af5aaa34-9f6f-49b9-822b-acad6c04805f)
+
 # 12/16/2024
 
 - I worked on the innovation project
