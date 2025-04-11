@@ -3,6 +3,8 @@
 # Terms and Conditions
 - Phanealah will not edit other's engineering logs
 - Phanealah will not post text spam pages or meme pages
+- phanealah will not post memes outside her engineering log(limit of 1 meme on log)
+- Phanealah will follow [M.E.A.N. rules](https://github.com/wccarobotics/submerged/wiki/M.E.A.N.-Law)
 - Phanaelah will respect Marcus
 - M.E.A.N. Will not edit Phanealah's engineering log
 
