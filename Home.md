@@ -1,6 +1,6 @@
 Welcome to the submerged wiki!
 
-The Meme Enforcement And aNnihilation (M.E.A.N.) has declared war on Phanaeleh phanaleh (YOU SPELLED MY NAME WRONG) SKWAWK OFF JOEP
+The Meme Enforcement And aNnihilation (M.E.A.N.) has declared war on Phanaeleh phanaleh (YOU SPELLED MY NAME WRONG) SKWAWK OFF JOEP phakkznjbn phalawjdhe phalwsije womp womp
 
 # MARCUS
 - [[MARCUS]]
