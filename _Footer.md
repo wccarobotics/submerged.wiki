@@ -1,5 +1,8 @@
 
-![M E A N -removebg-preview](https://github.com/user-attachments/assets/af5aaa34-9f6f-49b9-822b-acad6c04805f)
+
+https://github.com/user-attachments/assets/249bd282-3e08-45de-85f8-8bc402c70f91
+
+
 
 MEME POLICE DOCUMENT OF THE LAW
 All the following rules are curtesy of the MEME POLICE CORPORATION, 2024-2025. The MEME POLICE’S goal is to provide a learning environment without distractions.
