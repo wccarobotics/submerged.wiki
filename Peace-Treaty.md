@@ -12,5 +12,4 @@
 M.E.A.N. Members:
 - Lucas
 
-Phanaelah:
-I'll sign as long as I can post as much memes as I want on my engineering log.
+Phanaelah:I'll sign as long as I can post as much memes as I want on my engineering log.
