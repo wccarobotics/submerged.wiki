@@ -47,3 +47,4 @@
 - Take apart one DroidBot E(C) and Project Alpha
 - Build Rubiks Cube solver: [Instructions](https://mindcuber.com/primecuber/PrimeCuber-v1p0.pdf)
 - Build Gyro Bot
+- Make team posters for robotics tournament
