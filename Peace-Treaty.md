@@ -8,7 +8,6 @@
 
 # SIGN
 M.E.A.N. Members:
-
-
+- Lucas
 
 Phanealah:
