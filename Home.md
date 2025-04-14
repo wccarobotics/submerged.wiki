@@ -56,6 +56,7 @@ The Meme Enforcement And aNnihilation (M.E.A.N.) has declared war on Phanaeleh
 # Innovation Project
 
 - [[Innovation Project Research Notes]]
+- [[Innovation Project Research Summary]]
 - [[Innovation Project Plan]]
 - [[FLL Innovation Project Grading Sheet]]
 - [[Items Needed for Innovation Project]]
