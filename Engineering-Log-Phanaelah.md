@@ -22,6 +22,7 @@ Each day, record what you DID and what you LEARNED.
  - We rush built another Droid Bot E before the boys could finish onE （￣︶￣）
  - We did this log
  - LUCAAAAAAAAAAAAAAAASSSS😡😡😡😡😡😡😡😡😡😡!!!!!!!!!!!!!!!!!!!
+- What?
 
 
 
@@ -57,8 +58,7 @@ Each day, record what you DID and what you LEARNED.
 
  # 2/6/25
 
- - The boys RUINED my work of art 😭
- - MY HARD WORK WAS DESTROYED😭
+ - The boys UPGRADED my work of art 😀
  - Not all good things can last
 
 
@@ -67,7 +67,7 @@ Each day, record what you DID and what you LEARNED.
 
  - I had a meme war with caleb and lucas
  - I made 32 pages of just memes
- - Memes are cool
+ - Memes are not cool
 
  # 2/12/25
 
@@ -96,7 +96,7 @@ Each day, record what you DID and what you LEARNED.
 
  # 2/28/25
   
- - I fixed the attachment the boys ruined
+ - I fixed more the attachment the boys fixed
  - It works way better now
  - Double check your work
  
@@ -168,17 +168,14 @@ Each day, record what you DID and what you LEARNED.
 
  - I worked on the innovation project
  - I listened
- - nothings new nothings new nothings new nothings new nothings new nothings new nothings new nothings new nothings new nothings new nothings new nothings new nothnothings new nothings new nothings new nothings new nothings new nothings new nothings new nothings new nothings new nothings new nothings new nothings new nothings new nothings new nothings new nothings new nothings new nothings new nothings new nothings new nothings new nothings new nothings new nothings new nothings new nothings new nothings new nothings new nothings new nothings new nothings new nothings new nothings new nothings new nothings new nothings new nothings new nothings new nothings new nothings new nothings new nothings new nothings new nothings new nothings new nothings new nothings new nothings new nothings new nothings new ings new  new ings new nothings new nothings new nothings new nothings new nothings new nothings new nothings new nothings new nothings new nothings new nothings new nothings new nothings new nothings new nothings new nothings new nothings new nothings new nothings new nothings new nothings new nothings new nothings new nothings new nothings new nothings new nothings new nothings new nothings new nothings new nothings new nothings new 
+ - somethings new somethings new somethings new somethings new somethings new somethings new somethings new somethings new somethings new somethings new somethings new somethings new somethings new somethings new somethings new somethings new somethings new somethings new somethings new somethings new somethings new somethings new somethings new somethings new somethings new somethings new somethings new somethings new somethings new somethings new somethings new somethings new somethings new somethings new somethings new somethings new somethings new somethings new somethings new somethings new somethings new somethings new somethings new somethings new somethings new somethings new somethings new somethings new somethings new somethings new somethings new somethings new somethings new somethings new somethings new somethings new somethings new somethings new somethings new somethings new somethings new somethings new somethings new somethings new somethings new somethings new somethings new somethings new somethings new somethings new somethings new somethings new somethings new somethings new somethings new somethings new somethings new 
 ![Screenshot_26-3-2025_10748_www bing com](https://github.com/user-attachments/assets/d15563d7-e502-4993-8725-1d899944db6e)
 
 
 
  # 4/11/25
 
- - i ate marcus
- - jk jk
- - Bon appletit
-![BON APETIT](https://github.com/user-attachments/assets/77bf2507-5c5d-41da-bd6c-bb561661832c)
+ - i love marcus
 
 
 
