@@ -75,7 +75,7 @@ The Meme Enforcement And aNnihilation (M.E.A.N.) has declared war on Phanaeleh
 - [[Engineering Log Lesly]]
 - [[Engineering Log Lucas]]
 - [[Engineering Log Natalia]]
-- [[Engineering Log Nathaneal]]
+- [[Engineering Log Nathanael]]
 - [[Engineering Log Paul]]
 - [[Engineering Log Payton]]
 - [[Engineering Log Phanaelah]]
