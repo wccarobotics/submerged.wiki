@@ -9,7 +9,7 @@ I help to do the kraken with Weston
 I helped with the innovation project
  I learned that another problem is the gases that you breath
 I learned that something in your tanks has to clean something your other tanks \
-i did someyhikng si
+i did someyhikng i helped with the attachment
 me eiejkx joseph u3![M E A N -removebg-preview](https://github.com/user-attachments/assets/af5aaa34-9f6f-49b9-822b-acad6c04805f)
 
 MEME POLICE DOCUMENT OF THE LAW
