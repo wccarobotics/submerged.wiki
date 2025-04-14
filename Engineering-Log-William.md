@@ -1,9 +1,3 @@
-FFGGFH? G? HFT
-DFCGDT
-
-FG? FDXFXDGGDFXFGFH
-JG! FXxdgfhT
-DTX
-DFGHTJX 
-- I helped by doing stuff am=n d making an attachment 
-- I learned that i am good nd mKING ttachment
+04/14/25
+- I helped by doing stuff and making an attachment 
+- I learned that I am good and making attachment, there wasnt much tho i aint gonna lie 
