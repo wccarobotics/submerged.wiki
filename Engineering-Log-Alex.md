@@ -52,4 +52,7 @@ _ What I learned is that I can be useful.
 - what we have done today is that gave some speeches like we were talking in front of them and pretend that the people right in front of them so they basically just practicing on their speeches today because we have good time in the robot game so we should do good in the game, but you never know what will happen.
 
 
+4/14/25
+
+- I destroyed a robot then I started to be sorting after destroying the robot
 ![peter griffin](https://github.com/user-attachments/assets/c9987d3a-2830-444b-95e5-7b9a760099c1)
