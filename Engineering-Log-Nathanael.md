@@ -117,6 +117,15 @@ jk...
 
 - we did the attachment for the boat
 - we learned that the attachment had to be reliable and stable
+
+
+# 4/14/2025
+
+- we did the attachment for the boat and took a robot apart
+- we learned that we need to pay attention and do something in robotics
+
+![mean enforcement backup](https://github.com/user-attachments/assets/15ca0476-b14a-426b-9911-d3ec9c5da816)
+pretty good if i say myself.
                               
 
 
