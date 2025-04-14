@@ -55,4 +55,4 @@ _ What I learned is that I can be useful.
 4/14/25
 
 - I destroyed a robot then I started to be sorting after destroying the robot
-![peter griffin](https://github.com/user-attachments/assets/c9987d3a-2830-444b-95e5-7b9a760099c1)
+- what I learn is that how destroy a robot
