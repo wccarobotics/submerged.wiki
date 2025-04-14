@@ -1,0 +1,1 @@
+Aprendí a organizar las cosas en su lugar y hacer trabajo en equipo 
