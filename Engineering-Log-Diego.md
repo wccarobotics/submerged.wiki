@@ -39,4 +39,8 @@ Each day, record what you DID and what you LEARNED.
 -i learned how all the attachments work and how the missions are supposed to be done
 -designing a poster for the compition
 -learning how to make posters
-- marcus rules marcus rules marcus rules marcus rules marcus rules marcus rules marcus rules marcus rules marcus rules marcus rules marcus rules marcus rules marcus rules marcus rules marcus rules marcus rules marcus rules marcus rules marcus rules marcus rules marcus rules marcus rules marcus rules marcus rules marcus rules marcus rules marcus rules marcus rules marcus rules marcus rules marcus rules marcus rules marcus rules marcus rules marcus rulesv marcus rules marcus rules marcus rules marcus rules marcus rules marcus rules marcus rules marcus rules marcus rules marcus rules marcus rules marcus rules marcus rules marcus rules marcus rules marcus rules marcus rules marcus rules marcus rules marcus rules marcus rules marcus rules marcus rules
+- Marcus rules Marcus rules Marcus rules Marcus rules Marcus rules Marcus rules Marcus rules Marcus rules Marcus rules marcs rules Marcus rules Marcus rules Marcus rules Marcus rules Marcus rules Marcus rules Marcus rules Marcus rules Marcus rules Marcus rules Marcus rules Marcus rules Marcus rules Marcus rules Marcus rules Marcus rules Marcus rules Marcus rules Marcus rules Marcus rules Marcus rules Marcus rules Marcus rules Marcus rules Marcus rules Marcus rules Marcus rules Marcus rules Marcus rules Marcus rules Marcus rules Marcus rules Marcus rules Marcus rules Marcus rules Marcus rules Marcus rules Marcus rules Marcus rules Marcus rules Marcus rules Marcus rules Marcus rules Marcus rules Marcus rules Marcus rules Marcus rules Marcus rules
+
+ -#4/14/25
+ -we sorted and did runs
+ -i learned how to make big attachments
