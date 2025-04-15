@@ -56,3 +56,8 @@ _ What I learned is that I can be useful.
 
 - I destroyed a robot then I started to be sorting after destroying the robot
 - what I learn is that how destroy a robot
+
+4/15/25
+
+- I pick legos piece from the floor and put it in the box they are supposed to be in.
+- I learned how to be cleaner
