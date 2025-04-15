@@ -101,3 +101,7 @@ Each day, record what you DID and what you LEARNED.
 - keep it same size and around 40 pounds, more for science
 - maximum depth without jacket varies.
 - uses lead weights!
+
+# 4/15/25
+- I taught robotics.
+- I didn't do much else.
