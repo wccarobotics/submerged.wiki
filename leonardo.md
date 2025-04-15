@@ -1,1 +1,0 @@
-i helped payton with her work and i helped her re fix her code. i also helped nathaneal make a better attachment for the boat and i also helped caleb with his inovatin project and caleb also helped me with my inovation project and i helped joseph and i helped willian and weston with their inovation project
