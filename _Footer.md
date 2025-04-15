@@ -1,4 +1,1 @@
-### ***DO NOT EDIT FOOTER CLICK HERE TO SEE WHY > https://www.bing.com/images/search?view=detailV2&ccid=68em6%2fe9&id=56942375CF9CB236E30586784B25B36F7C2BBB11&thid=OIP.68em6_e9dTNbo4Q3PhRjMQHaFj&mediaurl=https%3a%2f%2fth.bing.com%2fth%2fid%2fR.ebc7a6ebf7bd75335ba384373e146331%3frik%3dEbsrfG%252bzJUt4hg%26riu%3dhttp%253a%252f%252fmedia.giphy.com%252fmedia%252f5kq0GCjHA8Rwc%252fgiphy.gif%26ehk%3dVbkWsghkOxC%252bAtj4v7uv7XX3e2MIu0fatQBic0fxHQQ%253d%26risl%3d%26pid%3dImgRaw%26r%3d0&exph=405&expw=540&q=Rick+Roll+GIF+Link&simid=607997422643907623&FORM=IRPRST&ck=F7A6AC8A8505C476071AFEA04DD9C507&selectedIndex=1&itb=0&adlt=strict***
-
-
-GET OUT!!
+.
