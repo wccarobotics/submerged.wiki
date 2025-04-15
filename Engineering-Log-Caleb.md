@@ -99,9 +99,13 @@ Each day, record what you DID and what you LEARNED.
 - I worked on the MEME POLICE DOCUMENT OF THE LAW: The rules that students must follow, curtesy of the meme police.
 - I learned that some people can be VERY annoying by posting "Nothing's New" a million times.
 
-# 04?14/25
-- I worked on collecting data for the reef and shark mission.
+# 04/14/25
+- I worked on collecting data for the reef and shark mission
 - I learned that even if a mission is doing well or not so well, the result could change based on whether or not the wheels are clean.
+
+# 04/15/25 
+- I worked on coding the reef and shark mission.
+- I learned that things can be consistent on day, then inconsistent the next.
 
 
 
