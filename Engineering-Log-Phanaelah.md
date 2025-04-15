@@ -188,3 +188,10 @@ Each day, record what you DID and what you LEARNED.
 ![Untitled design (7)](https://github.com/user-attachments/assets/7816332b-3bfe-4712-b294-d2e4843e50b0)
 
 
+ # 4/15/25
+
+ - I got framed for posting memes
+ - I started building a Rubik's cube solving robot with Payton
+ - Seriously lucas, stop. Please.
+
+
