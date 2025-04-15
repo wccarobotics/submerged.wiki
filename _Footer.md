@@ -1,1 +1,1 @@
-.
+### ***DO NOT EDIT THE FOOTER CLICK HERE TO SEE WHY > https://m.media-amazon.com/images/M/MV5BNDMwNjQwMzM4Nl5BMl5BanBnXkFtZTYwMDg1MzQ3._V1_.jpg***
