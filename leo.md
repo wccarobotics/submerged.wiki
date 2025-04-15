@@ -1,1 +1,0 @@
-that the main oxygen that we breath nitrogen all substances have density i helped joseph code and nathaneal code ad i was doing anylizing amd i was asorting pieces 
