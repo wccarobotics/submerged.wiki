@@ -1,3 +1,3 @@
-04/14/25
-- I helped by doing stuff and making an attachment 
-- I learned that I am good and making attachment, there wasnt much tho i aint gonna lie 
+04/15/25
+- I helped a bit on making an attachment although I found out that we can't shoot things in the game 
+- I learned that we can't shoot things in games because it means it's interference 
