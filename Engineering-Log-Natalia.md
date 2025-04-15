@@ -19,4 +19,4 @@ i learned that the more accuracy the better and you have to test to see whats be
 -today i learned how to watch robots move in program.
 -today i learned how to sort robots.
 -today i learned how to sort legos again.
--today i learned how to sort legos.
+-today i learned how to sort legos and detatch parts from robots.
