@@ -126,6 +126,13 @@ jk...
 
 ![mean enforcement backup](https://github.com/user-attachments/assets/15ca0476-b14a-426b-9911-d3ec9c5da816)
 pretty good if i say myself.
+
+# 4/15/2025
+
+- we tried to fix the code to pick up the diver and the shark.
+- we learned that we needed to set the DriverArcDistance to like 130 so it could go tothe right place. Also to do something in robotics and look at the list.
+![napoleon-bonaparte-73543_1280](https://github.com/user-attachments/assets/19473632-1c55-4168-baed-74b402b12198)
+he was great...
                               
 
 
