@@ -193,5 +193,6 @@ Each day, record what you DID and what you LEARNED.
  - I got framed for posting memes
  - I started building a Rubik's cube solving robot with Payton
  - Seriously lucas, stop. Please.
+ - ok
 
 
