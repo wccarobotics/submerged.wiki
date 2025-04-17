@@ -61,3 +61,9 @@ _ What I learned is that I can be useful.
 
 - I pick legos piece from the floor and put it in the box they are supposed to be in.
 - I learned how to be cleaner
+
+
+4/17/25
+
+- I did some runs
+- i learn nothing
