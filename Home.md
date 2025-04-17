@@ -2,7 +2,7 @@ Welcome to the submerged wiki!
 
 
 
-[Please sign Peace Treaty](https://github.com/wccarobotics/submerged/wiki/Peace-Treaty)
+[The M.E.A.N. has won!](https://github.com/wccarobotics/submerged/wiki/Peace-Treaty)
 
 # MARCUS
 - [[MARCUS]]
