@@ -10,7 +10,7 @@ HAVE FUN SUGGESTING IDEAS!!!
 
 # Inbox [please edit on the bottom not the name]
 * [suggested by Alex] Nintendo switch 
-*
+* [suggested by Leo] a random shoe
 *
 *
 *
