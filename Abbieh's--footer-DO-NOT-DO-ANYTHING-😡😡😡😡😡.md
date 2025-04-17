@@ -1,6 +1,3 @@
 4/17/2025
 
-I was putting pieces away.
-
-
-I learned were they go.
+I was finding pieces on the floor a putting them away.
