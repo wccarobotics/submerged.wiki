@@ -110,7 +110,7 @@ Each day, record what you DID and what you LEARNED.
 # 04/17/25
 - I helped Lucas make our attachment for the crabs more reliable.
 - I learned that the meme police were victorious in the meme war!
-- He would win 
+- He would win.
 
 ![cool guy](https://github.com/user-attachments/assets/e4c2cfbb-2244-400e-be37-3b4c3b6de81b)
 
