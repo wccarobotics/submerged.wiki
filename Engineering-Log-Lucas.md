@@ -105,3 +105,11 @@ Each day, record what you DID and what you LEARNED.
 # 4/15/25
 - I taught robotics.
 - I didn't do much else.
+
+# 4/17/25
+- I worked on improving run accuracies.
+- [We won the Meme War :)](https://github.com/wccarobotics/submerged/wiki/Peace-Treaty)
+- He would win
+
+![cool guy](https://github.com/user-attachments/assets/d6e54e24-4f59-4176-86c5-51bfa43b523c)
+
