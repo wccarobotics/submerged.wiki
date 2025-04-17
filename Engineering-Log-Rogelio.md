@@ -131,7 +131,7 @@ Each day, record what you DID and what you LEARNED.
  - talked about what we could do
  - sorted legos
 
-
+# 4/17/25
  - ran through the presentation
  - sorted legos
  - had a lil talllllk 
