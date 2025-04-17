@@ -104,9 +104,12 @@ Each day, record what you DID and what you LEARNED.
 - I learned that even if a mission is doing well or not so well, the result could change based on whether or not the wheels are clean.
 
 # 04/15/25 
-- I worked on coding the reef and shark mission.
+- I worked on coding the reef and shark mission
 - I learned that things can be consistent on day, then inconsistent the next.
 
+# 04/17/25
+- I helped Lucas make our attachment for the crabs more reliable.
+- I learned that the meme police were victorious in the meme war!
 
 
 
