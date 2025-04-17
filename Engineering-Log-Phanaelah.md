@@ -173,19 +173,19 @@ Each day, record what you DID and what you LEARNED.
 
 
 
- # 4/11/25
-
- - i love marcus
-
-
-
+ 
  # 4/14/25
 
  - I took apart a robot (R.I.P.)
  - I reincarnated it as Gyro Bot
  - He balances.
  - Last meme lucas trust
-![Untitled design (7)](https://github.com/user-attachments/assets/7816332b-3bfe-4712-b294-d2e4843e50b0)
+![Untitled design (10)](https://github.com/user-attachments/assets/0874f010-9a83-44ad-87e2-b8a5948f0a41)
+
+https://github.com/user-attachments/assets/9ac6d5f9-15e1-4493-b540-4b01522e1e7c
+
+
+
 
 
  # 4/15/25
@@ -194,5 +194,13 @@ Each day, record what you DID and what you LEARNED.
  - I started building a Rubik's cube solving robot with Payton
  - Seriously lucas, stop. Please.
  - ok
+
+
+
+ # 4/17/25
+
+ - I continued building the Rubik's cube solving robot
+ - I crashed out
+ - This sucks
 
 
