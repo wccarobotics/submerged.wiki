@@ -1,4 +1,3 @@
-NO MORE MEMES ಠ_ಠ
-
+NO MORE MEMES thank you  /ᐠ｡ꞈ｡ᐟ\
 
 
