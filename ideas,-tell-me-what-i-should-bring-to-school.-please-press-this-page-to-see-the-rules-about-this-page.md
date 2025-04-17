@@ -12,6 +12,6 @@ HAVE FUN SUGGESTING IDEAS!!!
 * [suggested by Alex] Nintendo switch 
 * [suggested by Leo] a random shoe
 * [suggested by anonymous] bring all your hats and wear them all
-*
+* [suggested by anonymous] bring a monkey costume
 *
 *
