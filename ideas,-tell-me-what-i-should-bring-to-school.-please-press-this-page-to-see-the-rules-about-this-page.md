@@ -1,4 +1,17 @@
-### Rule 1: 
+# Rule 1: 
 do ***NOT*** say anything inappropriate things that's not school safe
 
-### Rule 2
+# Rule 2
+Please suggest items to bring to school in the area called "Inbox
+
+# Rule 3
+HAVE FUN SUGGESTING IDEAS!!!
+
+
+# Inbox [please edit on the bottom not the name]
+* 
+*
+*
+*
+*
+*
