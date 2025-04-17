@@ -133,6 +133,13 @@ pretty good if i say myself.
 - we learned that we needed to set the DriverArcDistance to like 130 so it could go tothe right place. Also to do something in robotics and look at the list.
 ![napoleon-bonaparte-73543_1280](https://github.com/user-attachments/assets/19473632-1c55-4168-baed-74b402b12198)
 he was great...
+
+# 4/17/2025
+
+- i did the reef and marcus mission and fixed it up because the chode was broken
+- we learned that we need to help each other
+![OIP__2_-removebg-preview](https://github.com/user-attachments/assets/4d01cbc5-017b-43ac-9f4f-db4f4a3a192d) ouch
+
                               
 
 
