@@ -50,3 +50,5 @@ Each day, record what you DID and what you LEARNED.
  -i learned how to upload images like meme police
  -i checked for any illegal memes
  -#4/17/25
+ -sorted pieces 
+ -practiced presentation
