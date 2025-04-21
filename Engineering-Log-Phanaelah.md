@@ -203,4 +203,9 @@ https://github.com/user-attachments/assets/9ac6d5f9-15e1-4493-b540-4b01522e1e7c
  - I crashed out
  - This sucks
 
+ # 4/21/25
+
+ - I almost finished the Rubik's cube solving robot (It looked like it was almost done at least)
+ - I continued to crash out
+ - When life gives you lemons, eat em. 
 
