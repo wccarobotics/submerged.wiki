@@ -110,9 +110,13 @@ Each day, record what you DID and what you LEARNED.
 # 04/17/25
 - I helped Lucas make our attachment for the crabs more reliable.
 - I learned that the meme police were victorious in the meme war!
-- He would win.
+- Link would win vs. Sonic
 
 ![cool guy](https://github.com/user-attachments/assets/e4c2cfbb-2244-400e-be37-3b4c3b6de81b)
+
+# 04/21/25
+- I worked as a timer for our first new and improved Robot Game practice run.
+- I learned more about how the strategy works and how it could be improved, such as adding bumpers.
 
 
 
