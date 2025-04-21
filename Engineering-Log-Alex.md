@@ -67,3 +67,9 @@ _ What I learned is that I can be useful.
 
 - I did some runs
 - i learn nothing
+
+4/21/25
+
+- I did my project
+- I learn more information about my project
+-
