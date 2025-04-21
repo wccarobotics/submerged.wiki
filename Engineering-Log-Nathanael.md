@@ -136,10 +136,14 @@ he was great...
 
 # 4/17/2025
 
-- i did the reef and marcus mission and fixed it up because the chode was broken
+- I did the reef and Marcus mission and fixed it up because the code was broken
 - we learned that we need to help each other
 ![OIP__2_-removebg-preview](https://github.com/user-attachments/assets/4d01cbc5-017b-43ac-9f4f-db4f4a3a192d) ouch
 
+# 4/17/2025
+
+- I helped kinda with coding. Then I did my project for social studies.
+- I learned not to slack off.
                               
 
 
