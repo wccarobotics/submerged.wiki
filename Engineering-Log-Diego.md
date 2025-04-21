@@ -52,3 +52,6 @@ Each day, record what you DID and what you LEARNED.
  -#4/17/25
  -sorted pieces 
  -practiced presentation
+#4/21/25
+ -i fully  learned how to control robots
+ - tested a robots accuracy
