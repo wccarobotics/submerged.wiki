@@ -13,4 +13,4 @@ that the main oxygen that we breath nitrogen all substances have density i helpe
 what i did today was was make a bettter attachment
 - i helped nathaneal and pual and i also helped josph and today we figured out that we will be making a stronger mission model and a stronger attachment - i also think if we do great then we might be able to get first place nathaneal showed me how to code in python and ik how python programing works and - we are trying to see if our robot design is good or not we also have to get better
 - lucas helped me today run the mission for 4,5,6,7 and mr plastod helped cus i was confused in some of the missions idk the date from none of these old ones
-
+4/2/2025 what i did today was thati was diong the robotics game and orginizing
