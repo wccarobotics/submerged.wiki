@@ -7,4 +7,4 @@ He'd win vs. Sonic
 
 ![image](https://github.com/user-attachments/assets/276028ba-1127-4e30-ae3b-e7d0063297fc)
 
-What is this guy, Link would easily beat him. His only unique thing is his hair. How's that gonna help him beet Link.
+What is this guy, Link would easily beat him. His only unique thing is his hair. How's that gonna help him beat Link?
