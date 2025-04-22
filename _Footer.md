@@ -1,4 +1,4 @@
-He'd win vs. Sonic
+He'd win vs. Sonic CCCCCCCAAAAAAAAAAAAAAAAAAAPPPPPPPPPP
 
 ![cool guy](https://github.com/user-attachments/assets/d6e54e24-4f59-4176-86c5-51bfa43b523c)
 
@@ -10,4 +10,3 @@ He'd win vs. Sonic
 What is this guy, Link would easily beat him.
 
 naur
-629561262956126295612vv6295612629561262956126295612vvv629561262956126295612vv
