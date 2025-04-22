@@ -9,3 +9,4 @@ He'd win vs. Sonic
 
 What is this guy, Link would easily beat him.
 
+naur
