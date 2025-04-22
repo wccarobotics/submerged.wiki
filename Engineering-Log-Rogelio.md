@@ -135,3 +135,14 @@ Each day, record what you DID and what you LEARNED.
  - ran through the presentation
  - sorted legos
  - had a lil talllllk 
+
+
+
+
+
+![image](https://github.com/user-attachments/assets/a36fe138-f7c9-4d6f-aa85-cab80670f34d)
+
+
+
+
+why did you skip school 
