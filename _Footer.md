@@ -10,3 +10,4 @@ He'd win vs. Sonic
 What is this guy, Link would easily beat him.
 
 naur
+629561262956126295612vv6295612629561262956126295612vvv629561262956126295612vv
