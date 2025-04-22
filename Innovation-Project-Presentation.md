@@ -42,4 +42,36 @@
      - Recycle the filler gas
        - Use density to separate filler gas (such as helium) from CO2
        - Exhaust
+- Met with Diving Instructor (Rick Carlton)
+  - Scuba diving is great
+    - Scuba diving is fun!
+    - Being underwater is relaxing - no stress, no worries
+    - Can travel all around the world
+    - Meet all kinds of different people
+    - Can see a whole new world that God created
+    - Can see cool creatures, colorful
+    - Seeing creatures for the first time
+    - Can see glowing squid at night (in Bradenton area)
+  - The deeper you dive, the less time you can spend underwater
+    - Boyle's Law
+    - Increased pressure results in body absorbing more nitrogen
+      - There are limits to how much Nitrogen you can safely absorb
+      - You need to spend time at lower pressure to allow Nitrogen to be released from your body
+    - Increased pressure also means that you use up your Oxygen supply faster
+  - Rebreather - recycles Oxygen that divers use
+    - Closed system
+    - Have CO2 scrubbers (which can run out)
+    - Rick doesn't use them - you need to be very careful to keep the gas mix correct.  Needs special training.
+  - Liked our idea
+    - Would be good for exploring caves
+      - Could spend more time in caves
+      - Cables with Oxygen don't work in caves
+      - Need lots of time decompressing for deep dives
+    - Could work for saturated diving
+    - Not generating bubbles has various advantages
+      - Wouldn't scare fish away (or change their behavior)
+      - Good for science (also because it wouldn't change their behavior)
+      - Bubbles wouldn't get in the way of photography
+  - Device should be 40 - 60 pounds or less
+    - Weight doesn't matter so much in the water but walking around outside of water can be a pain
 
