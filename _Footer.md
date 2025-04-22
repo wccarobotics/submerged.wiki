@@ -12,4 +12,5 @@ What is this guy, Link would easily beat him. His only unique thing is his hair.
 
 how about now?
 
-![image](https://github.com/user-attachments/assets/e0582e3d-7c0a-4772-8e5f-91c1ed1c191d)
+![image](https://github.com/user-attachments/assets/39da7360-1e3a-4ad1-95d7-bd40a5f4026b)
+
