@@ -180,9 +180,8 @@ Each day, record what you DID and what you LEARNED.
  - I reincarnated it as Gyro Bot
  - He balances.
  - Last meme lucas trust
-https://github.com/user-attachments/assets/9ac6d5f9-15e1-4493-b540-4b01522e1e7c
 
-
+![Untitled design (10)](https://github.com/user-attachments/assets/b5393340-697b-4263-8018-9ef0edb098b3)
 
 
 
