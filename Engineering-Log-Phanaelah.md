@@ -21,7 +21,7 @@ Each day, record what you DID and what you LEARNED.
  # 1/23/25
  - We rush built another Droid Bot E before the boys could finish onE （￣︶￣）
  - We did this log
- - LUCAAAAAAAAAAAAAAAASSSS😡😡😡😡😡😡😡😡😡😡!!!!!!!!!!!!!!!!!!!
+ - LUCAAAAAAAAAAAAAAAASSSS!!!!!!!!!!!!!!!!!!!
 - What?
 - Stooopp!😣
 
@@ -58,7 +58,7 @@ Each day, record what you DID and what you LEARNED.
 
  # 2/6/25
 
- - The boys UPGRADED my work of art 😀
+ - The boys DESTROYED my work of art 😭😭😭😭
  - Not all good things can last
 
 
@@ -67,7 +67,7 @@ Each day, record what you DID and what you LEARNED.
 
  - I had a meme war with caleb and lucas
  - I made 32 pages of just memes
- - Memes are not cool
+ - Memes are cool
 
  # 2/12/25
 
@@ -180,8 +180,6 @@ Each day, record what you DID and what you LEARNED.
  - I reincarnated it as Gyro Bot
  - He balances.
  - Last meme lucas trust
-![Untitled design (10)](https://github.com/user-attachments/assets/0874f010-9a83-44ad-87e2-b8a5948f0a41)
-
 https://github.com/user-attachments/assets/9ac6d5f9-15e1-4493-b540-4b01522e1e7c
 
 
