@@ -55,3 +55,15 @@ Each day, record what you DID and what you LEARNED.
 #4/21/25
  -i fully  learned how to control robots
  - tested a robots accuracy
+      
+
+
+
+
+
+
+
+![image](https://github.com/user-attachments/assets/334d7dc4-b594-4733-8c23-2a4a4fbd508d)
+
+
+nathaneal the scratch kid be like: 
