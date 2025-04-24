@@ -1,6 +1,6 @@
 Welcome to the submerged wiki!
 
-The meme police has stopped operations :(  (good)
+The meme police has stopped operations   (good)
 
 
 
