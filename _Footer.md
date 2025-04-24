@@ -4,5 +4,8 @@ He'd win vs. Sonic
 
 The one of the only Palpatines Link would beat.
 
-![caleb's LEAST favorite](https://github.com/user-attachments/assets/d096d988-5814-4078-9a0e-2614d3410127)
+![caleb's LEAST favorite](https://github.com/user-attachments/assets/d096d988-5814-4078-9a0e-2614d3410127)😭🙏💀💀
+
+
+
 
