@@ -12,3 +12,4 @@ Each day, record what you DID and what you LEARNED.
 - Inhalation of 100 percent oxygen works by accelerating the diffusion and elimination of the excess nitrogen absorbed during diving.
 - I was fixing the robot.
 - I fixed more robots.
+- This surface layer is also called the sunlight zone and extends from the surface to 200 meters (660 feet). It is in this zone that most of the visible light exists. With that sunlight comes heat from sun, which is responsible for wide variations in temperature across this zone, both with the seasons and latitudes - sea surface temperatures range from as high as 97°F (36°C) in the Persian Gulf to 28°F (-2°C) near the North Pole.
