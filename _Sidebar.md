@@ -7,5 +7,3 @@ He'd win vs. Sonic
 she'd win 50/50 vs sonic
 
 ![caleb's favorite](https://github.com/user-attachments/assets/d096d988-5814-4078-9a0e-2614d3410127)
-
-This footer is perfect! - Caleb East
