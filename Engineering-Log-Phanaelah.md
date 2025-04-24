@@ -206,3 +206,11 @@ Each day, record what you DID and what you LEARNED.
  - I continued to crash out
  - When life gives you lemons, eat em. 
 
+
+ # 4/24/25
+
+
+ - Payton finished the Rubik's cube solving robot
+ - She got mad (idk why)
+ - An apple a day gives the doctor no pay
+
