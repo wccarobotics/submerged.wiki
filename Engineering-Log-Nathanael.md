@@ -142,9 +142,17 @@ he was great...
 
 # 4/17/2025
 
-- I helped kinda with coding. Then I did my project for social studies.
+- I helped kind of with coding. Then I did my project for social studies.
 - I learned not to slack off.
-                              
+
+# 4/24/2025
+
+- I helped do some research for the innovation project
+- I learned that we need to work together
+
+!PEANUT BUTTA JELLY TIME!
+![R](https://github.com/user-attachments/assets/b635c131-397d-4d24-95e9-1413b548e477)
+!PEANUT BUTTA JELLY TIME!                              
 
 
 
