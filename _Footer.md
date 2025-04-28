@@ -3,3 +3,5 @@
 
 Palpatine would win. NOT cap.
 
+# NAH SONIC WOULD SOLO ALL OF THEM EZ WIN GUYS AM I RIGHT?
+
