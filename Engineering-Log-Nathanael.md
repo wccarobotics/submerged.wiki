@@ -154,6 +154,14 @@ he was great...
 ![R](https://github.com/user-attachments/assets/b635c131-397d-4d24-95e9-1413b548e477)
 !PEANUT BUTTA JELLY TIME!                              
 
+# 4/28/2025
+
+- I helped do some code for the reef and shark code. It was buggy but I made it good.
+- I learned that we need to help each other
+
+ok
+![ChatGPT Image Apr 24, 2025, 02_38_04 PM](https://github.com/user-attachments/assets/d0e31e77-ff67-47fb-8c2d-4233079a0dfe)
+**BEYBLADE BEYBLADE LET IT RIP!** 
 
 
 
