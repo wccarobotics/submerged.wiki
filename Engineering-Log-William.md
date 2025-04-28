@@ -1,3 +1,3 @@
-04/24/25
-- i did research on the ocean 
+04/28/25
+- i did research on the ocean, i also sorted pieces
 - i learned nothing.
