@@ -3,3 +3,5 @@
 
 Use Google for searches
 10^100
+
+link wins lol cry
