@@ -3,5 +3,3 @@
 
 Palpatine would win. NOT cap.
 
-
-caleb has been summoned
