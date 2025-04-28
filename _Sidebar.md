@@ -2,5 +2,5 @@
 
 ![Microsoft windows](https://github.com/user-attachments/assets/a585a01e-61b0-4031-b32c-ada1ef14fcaa)
 
-![Introducing (1)](https://github.com/user-attachments/assets/b517ad35-99c8-4743-a539-dc6defbb8e43)
 
+![10^100 search](https://github.com/user-attachments/assets/0bcdb0b6-1354-4b01-9c8b-0055c8d4bace)
