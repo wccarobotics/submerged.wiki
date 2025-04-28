@@ -118,5 +118,7 @@ Each day, record what you DID and what you LEARNED.
 - I worked as a timer for our first new and improved Robot Game practice run.
 - I learned more about how the strategy works and how it could be improved, such as adding bumpers.
 
-
+# 04/28/25
+- I practiced the presentation and learned a bit about squid_delivery.py, which is where we do the anglerfish, as well as the squid. Lucas taught me how to do that run so I could work on it while he was in math.
+- I learned, like I said above, how to do the squid_delivery.py mission. Basically, I learned how to align the robot and what each command does in the code.
 
