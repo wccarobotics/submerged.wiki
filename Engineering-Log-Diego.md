@@ -57,13 +57,12 @@ Each day, record what you DID and what you LEARNED.
  - tested a robots accuracy
       
 
+![image](https://github.com/user-attachments/assets/b747cf61-43a4-43c7-b3ff-6897d3f2b470)
 
 
 
 
 
 
-![image](https://github.com/user-attachments/assets/334d7dc4-b594-4733-8c23-2a4a4fbd508d)
-
-
-nathaneal the scratch kid be like: 
+#4/28/25
+i fixed the scissors attachment
