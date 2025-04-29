@@ -137,12 +137,6 @@ Each day, record what you DID and what you LEARNED.
  - had a lil talllllk 
 
 
+# 4/29/25
 
-
-
-![image](https://github.com/user-attachments/assets/a36fe138-f7c9-4d6f-aa85-cab80670f34d)
-
-
-
-
-why did you skip school 
+  - had an interview
