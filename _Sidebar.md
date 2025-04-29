@@ -10,5 +10,7 @@
 Im just a hedgehog on a roomba. Out for a joyride, whats it to ya? Might turn this vaccum into an uber, get places much soona'.
 Im just a hedgehog on a roomba. Out for a joyride, whats it to ya? Might turn this vaccum into an uber, get places much soona'.
 Roomba, the hedgehogs riding. Roomba, the hedgehogs riding, roomba the hedgehog's riding all over the flooring.
+![image](https://github.com/user-attachments/assets/4c7d4df5-d0b2-42bb-87a6-33200ac9e543)
+
 
 
