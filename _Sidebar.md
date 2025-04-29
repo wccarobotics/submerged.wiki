@@ -18,9 +18,7 @@
 ![BOI TIS AD IS AWESOME SAUCE](https://github.com/user-attachments/assets/9376d29b-17d4-4b49-923d-fc6a2f8ee7b7)
 
 
-https://www.canva.com/design/DAGmBkUZi9Y/7xMIuoNUyKJQ_eJtjgOu6w/view?utm_content=DAGmBkUZi9Y&utm_campaign=designshare&utm_medium=link2&utm_source=uniquelinks&utlId=hf8936d4b7e
 
-https://www.canva.com/design/DAGmBkUZi9Y/7xMIuoNUyKJQ_eJtjgOu6w/view?utm_content=DAGmBkUZi9Y&utm_campaign=designshare&utm_medium=link2&utm_source=uniquelinks&utlId=hf8936d4b7e
 
 
 
