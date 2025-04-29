@@ -1,7 +1,5 @@
 Each day, record what you DID and what you LEARNED.
 
-![M E A N -removebg-preview](https://github.com/user-attachments/assets/af5aaa34-9f6f-49b9-822b-acad6c04805f)
-
 # 12/16/2024
 
 - I worked on the innovation project
@@ -113,3 +111,23 @@ Each day, record what you DID and what you LEARNED.
 
 ![cool guy](https://github.com/user-attachments/assets/d6e54e24-4f59-4176-86c5-51bfa43b523c)
 
+# 4/29/25 notes
+- We talked to a shark named Valerie Hagen.
+- she agreed to name a shark Marcus Bartholomeu the Third Jr.
+- she liked our idea
+- she works at Mote
+- mote's making new aquarium
+- she does animal care
+- she tags sharks
+- they fish the sharks to tag them
+- they have many types of tags
+- she helps stopping the shark fin/meat trade
+- BRUVS videos underwater for an hour with a GoPro in a box
+- used it to increase shark protection
+- PCR helps identify shark species
+- she survived bottom of radio towers
+- one type of tag is popped off by metal corroding
+- one type of tag uses clicking noise that can be tracked
+- one type of tag uses acetometers then pops off.
+- basic type of tag just has a number
+- also there's GPS tags which are $5000 a piece
