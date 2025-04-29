@@ -82,3 +82,7 @@ The meme police has stopped operations   (good)
 - [[Engineering Log Rogelio]]
 - [[Engineering Log Weston]]
 - [[Engineering Log William]]
+
+# Extra Stuff
+
+- https://github.com/wccarobotics/submerged/wiki/Another-One-(info)-Valorie-i-think
