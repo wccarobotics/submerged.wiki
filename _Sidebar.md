@@ -15,9 +15,7 @@
 
 ![AFTER OUR HERO WINS, WHO WILL BE NEXT](https://github.com/user-attachments/assets/98de283f-8cd6-468d-8fa2-db3133d84772)
 
-https://www.canva.com/design/DAGmCtlapAA/jYn1r-vJs6UuU4qUwOF8xw/edit?utm_content=DAGmCtlapAA&utm_campaign=designshare&utm_medium=link2&utm_source=sharebutton
-
-
+https://www.canva.com/design/DAGmCtlapAA/jYn1r-vJs6UuU4qUwOF8xw/
 
 
 
