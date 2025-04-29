@@ -23,6 +23,6 @@ of arthropods would break off of its exoskeleton O deepest fish is 8000 feet dow
 - to navigate your way to a reef then you have to exhale completely when you breath and hear your way to the reef
 - the ocean also has an omni soundwaves which is basically having noise everywhere
 - ***_[side note: told Mr. Garcia about how Lesly sticking gum under her table and he didn't do anything, I'm not going to lie, I feel stupid cuz he thinks I'm talking about when she's next to the girls, not her own table. idiotic, absolute stupid thing I didn't explain but then again, what am I supposed to do, this is Mr. Garcia we're talking about, he'd target others THAN the girls, he really needs to change that because if I said it was Leo then he would've gotten mad at him. utterly dumb, fix that problem Mr. Garcia, we need you to be equal than non-equal, please and thank you]_***
-- 
+- sharks can still be killed for meat but trading fins got banned
   ![](https://oceanscubadive.com/wp-content/uploads/2017/08/Scuba-Diver-Fish.jpg)
   ![](https://github.com/wccarobotics/submerged/blob/main/images/FLL%202025%20Logo%20Marcus%20Bartholomew%20the%20Third%20Junior.png) 
