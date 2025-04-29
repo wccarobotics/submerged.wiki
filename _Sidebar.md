@@ -7,3 +7,8 @@
 ![Introducing (1)](https://github.com/user-attachments/assets/25a161d3-4793-4b17-890a-5b6e399830e0)
 ![image](https://github.com/user-attachments/assets/c3301406-a842-4114-b221-cdd90283febd)
 
+Im just a hedgehog on a roomba. Out for a joyride, whats it to ya? Might turn this vaccum into an uber, get places much soona'.
+Im just a hedgehog on a roomba. Out for a joyride, whats it to ya? Might turn this vaccum into an uber, get places much soona'.
+Roomba, the hedgehogs riding. Roomba, the hedgehogs riding, roomba the hedgehog's riding all over the flooring.
+
+
