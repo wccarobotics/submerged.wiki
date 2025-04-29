@@ -7,9 +7,11 @@
 ![Introducing (1)](https://github.com/user-attachments/assets/25a161d3-4793-4b17-890a-5b6e399830e0)
 ![image](https://github.com/user-attachments/assets/c3301406-a842-4114-b221-cdd90283febd)
 
-Im just a hedgehog on a roomba. Out for a joyride, whats it to ya? Might turn this vaccum into an uber, get places much soona'.
-Im just a hedgehog on a roomba. Out for a joyride, whats it to ya? Might turn this vaccum into an uber, get places much soona'.
-Roomba, the hedgehogs riding. Roomba, the hedgehogs riding, roomba the hedgehog's riding all over the flooring.
+AAAAAAAAAAAAAAAEEEEEEEEEEEEEEEEEEEEEEEAAAAAAAAAAAAAAAAAAAAAEEEEEEEEEEEEEEEEEEEEAAAAAAAAAAAAAAAAAAAAAAA
+![Screenshot_24-4-2025_1477_www bing com](https://github.com/user-attachments/assets/676fecf9-cab0-4a51-ac90-fb66c8dcb9dd)
+
+
+
 ![image](https://github.com/user-attachments/assets/4c7d4df5-d0b2-42bb-87a6-33200ac9e543)
 
 
