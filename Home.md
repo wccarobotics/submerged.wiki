@@ -86,4 +86,3 @@ The meme police has stopped operations   (good)
 # Extra Stuff
 
 - [[Another One (info) Valorie i think]]
-- [[Meeting with Valerie Hagan *phanaelah's notes*]]
