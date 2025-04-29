@@ -15,5 +15,9 @@
 ![Convicing Paul (1)](https://github.com/user-attachments/assets/6024dcd4-6fbc-4c74-9c5c-2b259b66529f)
 
 
+![BOI TIS AD IS AWESOME SAUCE](https://github.com/user-attachments/assets/9376d29b-17d4-4b49-923d-fc6a2f8ee7b7)
+
+
+
 
 
