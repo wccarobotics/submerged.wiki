@@ -122,3 +122,7 @@ Each day, record what you DID and what you LEARNED.
 - I practiced the presentation and learned a bit about squid_delivery.py, which is where we do the anglerfish, as well as the squid. Lucas taught me how to do that run so I could work on it while he was in math.
 - I learned, like I said above, how to do the squid_delivery.py mission. Basically, I learned how to align the robot and what each command does in the code.
 
+# 04/29/25
+- I helped present our Innovation Project to the shark researcher who came on Zoom call.
+- I learned a bit about shark tagging and how it works.
+
