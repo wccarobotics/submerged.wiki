@@ -1,1 +1,6 @@
-Stuff
+- Loved our idea, said she would love to try it.
+- Different tags use different levels of technology.
+- Sharks are hunted for both their fins and their meat.
+- Website called globalfinprint.org, we could check it out. 
+- Some tags use a gyroscope to tell where the tag is on a 3D plane.
+- S.U.B.S. (SCUBA Unlimited Breathing System) aka the Marcus Bartholemew the Third Junior the First (Shortened to MBTJF) 
