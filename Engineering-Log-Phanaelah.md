@@ -214,3 +214,15 @@ Each day, record what you DID and what you LEARNED.
  - She got mad (idk why)
  - An apple a day gives the doctor no pay
 
+
+
+ # 4/29/25
+
+
+ - We talked to the MOTE diver Valerie Hagan
+ - We now know that people eat shark fin soup
+ - AAAAAAAAAAAAAAAAAAEEEEEEEEEEEEEEEEEEEEEEEEEEEEAAAAAAAAAAAAAAAAAAAAAAAEEEEEEEEEEEEEEEEEEEEEEEEEAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA
+
+![Screenshot_24-4-2025_1477_www bing com](https://github.com/user-attachments/assets/5e99a626-d5ef-4166-9639-3cb69078c61d)
+
+
