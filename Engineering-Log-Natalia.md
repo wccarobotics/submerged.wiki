@@ -22,3 +22,4 @@ i learned that the more accuracy the better and you have to test to see whats be
 -today i learned how to sort legos and detatch parts from robots.
 -today i built a robot and sorted legos
 -today i learned how to built parts of robots.
+- TODAY i learned about shark tagging .
