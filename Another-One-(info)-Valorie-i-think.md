@@ -1,6 +1,6 @@
 # So, this is another one of the people so we can get information.
 
-[[Another One (info)]]
+[[[Another One (info)](https://github.com/wccarobotics/submerged/wiki/Another-One-(info)-Valorie-i-think)]]
 
 - so, we explained what the robot game is first.
 - we also talked about the name so ye.
