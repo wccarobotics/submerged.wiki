@@ -12,7 +12,8 @@
 ![Screenshot_24-4-2025_1477_www bing com](https://github.com/user-attachments/assets/9f71f278-b08e-44aa-9510-1a2c9d1cec76)
 
 
-![Convicing Paul](https://github.com/user-attachments/assets/4b71bca5-e7d9-4a54-a33b-85d39b2ffcd3)
+![Convicing Paul (1)](https://github.com/user-attachments/assets/6024dcd4-6fbc-4c74-9c5c-2b259b66529f)
+
 
 
 
