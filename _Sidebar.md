@@ -10,7 +10,7 @@
 
 
 
-![playstation](https://github.com/user-attachments/assets/5da69cfb-a3f0-42e6-b2ab-aff345d4f1eb)
+![Playstation (1)](https://github.com/user-attachments/assets/ea9e801c-9aed-4aac-a095-cf8ec5426898)
 
 
 
