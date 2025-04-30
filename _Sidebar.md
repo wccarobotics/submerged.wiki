@@ -3,8 +3,6 @@
 ![OIP (5)](https://github.com/user-attachments/assets/51d3e9c3-c176-4367-9921-070cf2462827)
 
 ![william vs godzilla who will win](https://github.com/user-attachments/assets/5e1d9df1-5f6d-421c-bd8d-88be685a4a41)
-![image](https://github.com/user-attachments/assets/29bd248f-b227-4235-bf3b-be42d13a4a18)
-william vs godzilla
 
 
 
