@@ -1,3 +1,5 @@
+
+![Your paragraph text](https://github.com/user-attachments/assets/a6706392-a59b-4f45-8a88-0f4352663d52)
 Welcome to the submerged wiki!
 
 The meme police has stopped operations. For now...
