@@ -12,6 +12,7 @@ I learned that something in your tanks has to clean something your other tanks \
 I did something I helped with the attachment
 I did mean police duty
  I helped with the robot run also I helped on the coding, and I learned how to do the coding in square 
+i learned that volcanic stuff form under w2ater and also there is no food also there 
 me joseph u3! [M E A N -removing-preview] (https://github.com/user-attachments/assets/af5aaa34-9f6f-49b9-822b-acad6c04805f)
 
 MEME POLICE DOCUMENT OF THE LAW
