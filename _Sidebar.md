@@ -23,14 +23,9 @@
 
 ![AFTER OUR HERO WINS, WHO WILL BE NEXT](https://github.com/user-attachments/assets/98de283f-8cd6-468d-8fa2-db3133d84772)
 
-DONT PRESS THE LINK
 
-https://www.canva.com/design/DAGmCtlapAA/jYn1r-vJs6UuU4qUwOF8xw/edit
-https://www.canva.com/design/DAGmCtlapAA/jYn1r-vJs6UuU4qUwOF8xw/edit
-https://www.canva.com/design/DAGmCtlapAA/jYn1r-vJs6UuU4qUwOF8xw/edit
-https://www.canva.com/design/DAGmCtlapAA/jYn1r-vJs6UuU4qUwOF8xw/edit
-v
 
-https://thafd.bing.com/th/id/OIP.w_SgEDteqNg0FGabyevQYwHaIv?rs=1&pid=ImgDetMain
-https://thafd.bing.com/th/id/OIP.w_SgEDteqNg0FGabyevQYwHaIv?rs=1&pid=ImgDetMain
+
+
+
 ![R (2)](https://github.com/user-attachments/assets/67daec69-d69d-40c6-9b30-6c55bcf0541f)
