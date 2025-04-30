@@ -31,3 +31,4 @@ v
 
 https://thafd.bing.com/th/id/OIP.w_SgEDteqNg0FGabyevQYwHaIv?rs=1&pid=ImgDetMain
 https://thafd.bing.com/th/id/OIP.w_SgEDteqNg0FGabyevQYwHaIv?rs=1&pid=ImgDetMain
+![R (2)](https://github.com/user-attachments/assets/67daec69-d69d-40c6-9b30-6c55bcf0541f)
