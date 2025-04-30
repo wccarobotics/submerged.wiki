@@ -19,7 +19,9 @@ Mariana trench research
 
 - i learned that volcanic stuff form under w2ater
 - there is no food
-- there is alwaynew animal that they have found
+- there is Alway new animal that they have found
+-they get food from the sienites
+-it is 36000 fett low
 
 MEME POLICE DOCUMENT OF THE LAW
 All the following rules are curtesy of the MEME POLICE CORPORATION, 2024-2025. The MEME POLICE’S goal is to provide a learning environment without distractions.
