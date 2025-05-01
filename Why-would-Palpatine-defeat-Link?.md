@@ -19,8 +19,11 @@
 - And to that I say: "Of course!"
 -
 - The force is very powerful,
-- But Link is very good.
+- But Link is pretty good.
 - So could the force defeat Link?
 - Well, I believe it could.
 -
-- Palpatine has force crush, force push and force lightning
+- Palpatine could use force lightning 
+- And here this story takes a bend
+- Because as Link absorbs the voltage 
+- He knows he's met end.
