@@ -26,4 +26,4 @@
 - Palpatine could use force lightning 
 - And here this story takes a bend
 - Because as Link absorbs the voltage 
-- He knows he's met end.
+- He knows he's met his end.
