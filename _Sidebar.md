@@ -10,4 +10,7 @@
 
 ![AFTER OUR HERO WINS, WHO WILL BE NEXT](https://github.com/user-attachments/assets/98de283f-8cd6-468d-8fa2-db3133d84772)
 
+![iPhone](https://github.com/user-attachments/assets/d96a4663-519a-43be-b0ad-6bf8825cf104)
+
+
 
