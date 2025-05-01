@@ -1,6 +1,2 @@
-![R](https://github.com/user-attachments/assets/e2944c7e-3da2-4079-9f9b-6558a1210984)
-
-![R](https://github.com/user-attachments/assets/e2944c7e-3da2-4079-9f9b-6558a1210984)
-
-![R](https://github.com/user-attachments/assets/e2944c7e-3da2-4079-9f9b-6558a1210984)
-
+![PayForSnak](https://github.com/user-attachments/assets/a4d10659-c285-4fea-b314-64aa98c75884)
+LINK: https://forms.gle/ajcpJDmPe4ZDet688
