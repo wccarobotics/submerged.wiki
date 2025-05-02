@@ -1,4 +1,6 @@
-![A+(2)](https://github.com/user-attachments/assets/e078152c-5368-46c5-8e81-ecaa357f49f0)
+
+![A+(1)](https://github.com/user-attachments/assets/aac59487-918f-430e-a3d3-3b039a8109c8)
+
 LINK: https://forms.gle/ajcpJDmPe4ZDet688
 
 Why would Palpatine defeat Link?
