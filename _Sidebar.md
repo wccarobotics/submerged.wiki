@@ -11,7 +11,5 @@
 
 ![iPhone](https://github.com/user-attachments/assets/d96a4663-519a-43be-b0ad-6bf8825cf104)
 LINK: https://forms.gle/ajcpJDmPe4ZDet688
-https://www.bing.com/videos/riverview/relatedvideo?q=rickroll+ink&adlt=strict&mid=CFAC16CA30B5EF2ADD68CFAC16CA30B5EF2ADD68&FORM=VAMGZC
-
 
 
