@@ -14,7 +14,5 @@
 
 
 ![iPhone](https://github.com/user-attachments/assets/d96a4663-519a-43be-b0ad-6bf8825cf104)
-LINK: https://tse2.mm.bing.net/th/id/OIP.r_4WZMBuRp91lq0JYsl1ogHaEK?rs=1&pid=ImgDetMain
- https://forms.gle/ajcpJDmPe4ZDet688
-
+LINK: https://forms.gle/ajcpJDmPe4ZDet688
 
