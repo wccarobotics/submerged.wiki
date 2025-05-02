@@ -32,4 +32,14 @@ Why would Palpatine defeat Link?
 - And here this story takes a bend
 - Because as Link absorbs the voltage 
 - He knows he's met his end.
+-
+- But then in a twist of fate,
+- Link eats a meal.
+- A fairy destroys death's date.
+- Palpatine is surprised he feels
+- 
+- Palpatine comes in for a swing,
+- Stasis it is for him.
+- Link attacks Palpatine,
+- And goodbye to the Lord of Siths.
 
