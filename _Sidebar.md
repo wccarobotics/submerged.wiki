@@ -1,6 +1,4 @@
-
-![william vs godzilla who will win](https://github.com/user-attachments/assets/6f71e77f-6986-4462-84c1-8d671d0fe422)
-![SamSong](https://github.com/user-attachments/assets/9d909396-1c39-4505-8d09-1dae3c7a6387)
+![Ram](https://github.com/user-attachments/assets/7142a2f7-93cc-4bfb-a33f-53b6925b465e)
 
 ![Xbox](https://github.com/user-attachments/assets/364d6dec-930a-4fe5-8372-b6856997a965)
 
