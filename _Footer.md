@@ -42,3 +42,7 @@ Why would Palpatine defeat Link?
 - Link attacks Palpatine,
 - And goodbye to the Lord of Siths.
 
+
+
+
+WHO WOULD WIN WHITE BEARD VS LUFFY
