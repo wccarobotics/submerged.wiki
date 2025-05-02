@@ -1,7 +1,4 @@
-
-![output-onlinegiftools(1)](https://github.com/user-attachments/assets/821e1816-8272-4b60-8830-9bad893aa7d0)
-
-
+https://github.com/user-attachments/assets/bb24f099-602a-4649-93f5-bbba5de6627f
 LINK: https://forms.gle/ajcpJDmPe4ZDet688
 
 Why would Palpatine defeat Link?
