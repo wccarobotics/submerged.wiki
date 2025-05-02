@@ -64,6 +64,7 @@ The meme police has stopped operations. For now...
 - [[Items Needed for Innovation Project]]
 - [[Innovation Project Survey]]
 - [[Innovation Project Notes - Nathanael]]
+- [[Innovation Project Naming Ideas]]
 
 # Engineering Logs
 
