@@ -46,3 +46,7 @@ Why would Palpatine defeat Link?
 
 
 WHO WOULD WIN WHITE BEARD VS LUFFY
+
+
+
+![image](https://github.com/user-attachments/assets/1766c20a-91a4-4cec-ba7a-06e150bc383f)
