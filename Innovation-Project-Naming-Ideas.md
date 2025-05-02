@@ -1,0 +1,11 @@
+- Daniel: Infinidive
+- Ken: Aquabreather
+- Lucas: M.A.R.C.U.S.
+- AI:
+  - AquaVive
+  - OxyGenix
+  - HydroBreath
+  - NeptuneX
+  - DeepAir
+  - BlueLung
+  - ReO2
