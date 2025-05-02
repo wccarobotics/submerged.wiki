@@ -1,0 +1,1 @@
+Link would beat Palpatine in a 1v1.
