@@ -30,7 +30,7 @@ Why would Palpatine defeat Link?
 - Palpatine could use force lightning 
 - And here this story takes a bend
 - Because as Link absorbs the voltage 
-- He knows he's met his end.
+- He knows it's Palpatine's end.
 -
 - But then in a twist of fate,
 - Link eats a meal.
