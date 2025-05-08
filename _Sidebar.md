@@ -12,3 +12,8 @@
 ![iPhone](https://github.com/user-attachments/assets/d96a4663-519a-43be-b0ad-6bf8825cf104)
 LINK: https://forms.gle/ajcpJDmPe4ZDet688
 
+
+![Untitled](https://github.com/user-attachments/assets/22ec807d-66f6-466d-a234-447ffccbb80d)
+
+![AMOUGUS](https://github.com/user-attachments/assets/d0b0c92d-03a4-431b-94f1-609badbbaf98)
+
