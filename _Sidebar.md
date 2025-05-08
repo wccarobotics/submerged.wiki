@@ -17,3 +17,6 @@ LINK: https://forms.gle/ajcpJDmPe4ZDet688
 
 ![AMOUGUS](https://github.com/user-attachments/assets/d0b0c92d-03a4-431b-94f1-609badbbaf98)
 
+![Convicing Paul (1)](https://github.com/user-attachments/assets/ee850b82-00bf-45c2-825e-a30da5d6fd01)
+
+
