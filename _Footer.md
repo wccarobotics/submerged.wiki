@@ -6,3 +6,6 @@ click here to sign up as a Pokémon trainer!> https://form.jotform.com/251255070
 
 ![AMOUGUS](https://github.com/user-attachments/assets/ceec0ab4-618a-4f79-ba53-48759bd2f05c)
 ![Untitled](https://github.com/user-attachments/assets/b828af90-8aca-4682-bab5-70818c180ee4)
+
+
+![Convicing Paul (1)](https://github.com/user-attachments/assets/1c390b03-efc5-43e0-9233-8931464052f3)
