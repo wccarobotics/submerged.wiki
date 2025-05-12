@@ -2,10 +2,8 @@
 
 Welcome to the submerged wiki!
 
-meow meow meow meow 😥 meow meow meow meow meow 😭✋
-![Screenshot_29-4-2025_133826_www bing com](https://github.com/user-attachments/assets/7956f4c7-752d-40d2-8bea-f7d580740339)
-
-
+The meme police has stopped operations. For now...
+WE ARE THE CHAMPIONS
 
 
 
