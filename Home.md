@@ -6,6 +6,10 @@ The meme police has stopped operations. For now...
 WE ARE THE CHAMPIONS 
 
 
+# Presentation Scripts
+
+- [[Nathan Presentation script]]
+
 
 # MARCUS
 - [[MARCUS]]
