@@ -164,6 +164,17 @@ ok
 **BEYBLADE BEYBLADE LET IT RIP!** 
 
 
+# 5/13/2025
+
+---
+
+# i will do my part in the robot design presentation.
+
+---
+
+- So last year was the first year we did the robot game. We did pretty good on the robot game because we scored 250 points in the robot game. We used the advanced driving base from the spike prime software. There is some flaws with it though. First, the red pins make swapping attachments take longer. second, the front and the back of the robot are similar so it sometimes gets confusing on where to put the attachment.
+
+
 
 
 
