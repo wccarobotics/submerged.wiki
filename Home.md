@@ -94,3 +94,4 @@ WE ARE THE CHAMPIONS
 # Extra Stuff
 
 - [[Another One (info) Valorie i think]]
+- [[Metal sonic speech]]
