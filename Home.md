@@ -3,7 +3,7 @@
 Welcome to the submerged wiki!
 
 The meme police has stopped operations. For now...
-WE ARE THE CHAMPIONS
+WE ARE THE CHAMPIONS ogga booggaaaa
 
 
 
