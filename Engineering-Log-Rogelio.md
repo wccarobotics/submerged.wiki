@@ -140,3 +140,7 @@ Each day, record what you DID and what you LEARNED.
 # 4/29/25
 
   - had an interview
+
+ # 5/13/25
+ - sorted legos 
+ 
