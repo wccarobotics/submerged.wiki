@@ -2,7 +2,7 @@
 
 Welcome to the submerged wiki!
 
-The meme police has stopped operations. For now...
+The meme police has resumed limited operations. Stay Alert...
 WE ARE THE CHAMPIONS 
 
 
