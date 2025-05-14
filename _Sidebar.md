@@ -12,4 +12,5 @@ LINK: https://forms.gle/ajcpJDmPe4ZDet688
 
 
 https://github.com/user-attachments/assets/f9286b64-c14f-4aaf-ac71-8de5b21145ba
+![you ladies alright (2)](https://github.com/user-attachments/assets/14540630-b953-44ab-984e-24d33cbf5fe0)
 
