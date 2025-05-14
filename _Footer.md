@@ -12,34 +12,48 @@ click here to fill out a form -> https://form.jotform.com/251255070874154
 - And while the Force is definitely a thing,
 - Let's keep our feet on solid ground.
 
+
+
 - I get the appeal of that dark power,
 - The lightning and the sway.
 - But Link? He's not some pushover,
 - He's faced the dark of day.
+
+
 
 - You might imagine this big showdown,
 - Sparks flying, chaos reigns.
 - And think that raw, untamed energy,
 - Will leave Link in some chains.
 
+
+
 - But think about what Link has tanked.
 - Giant lasers, magic spells.
 - He's got a resilience that just completely compels.
+
+
 
 - So Palpatine throws lightning? Okay.
 - Link's got a shield for that exact same reason.
 - It's not some flimsy piece of wood,
 - It holds up in any season.
 
+
+
 - And let's be real, Link's no slouch with a blade.
 - He's precise, he's got the skill.
 - He's taken down colossal beasts,
 - With nothing but pure will.
 
+
+
 - That Master Sword's got history,
 - A power all its own.
 - It's not just sharp, it's imbued with light,
 - A darkness overthrown.
+
+
 
 - So yeah, while Palpatine's got tricks,
 - And the Force can be intense,
