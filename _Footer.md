@@ -8,31 +8,43 @@ wanna become a Pokémon trainer?
 click here to fill out a form -> https://form.jotform.com/251255070874154
 
 - "Why would Palpatine defeat Link?"
-- I often hear people say.
-- In what way could Palpatine live
-- To see another day?
--
-- Link's sword-fighting skills are better
-- And dare I almost say
-- That Palpatine would lose to Link
-- But the answer is: no way!
--
-- Right now you might be thinking
-- "How could Palpatine win?"
-- Link seems like the favorite,
-- So why don't I give in?
--
-- The answer is simple:
-- and that is with the force.
-- Is it strong enough to defeat Link though?
-- And to that I say: "Of course!"
--
-- The force is very powerful,
-- But Link is pretty good.
-- So could the force defeat Link?
-- Well, I believe it could.
--
-- Palpatine could use force lightning 
-- And here this story takes a bend
-- Because as Link absorbs the voltage 
-- He knows he's met his end.
+- Honestly, I've heard that tossed around.
+- And while the Force is definitely a thing,
+- Let's keep our feet on solid ground.
+
+- I get the appeal of that dark power,
+- The lightning and the sway.
+- But Link? He's not some pushover,
+- He's faced the dark of day.
+
+- You might imagine this big showdown,
+- Sparks flying, chaos reigns.
+- And think that raw, untamed energy,
+- Will leave Link in some chains.
+
+- But think about what Link has tanked.
+- Giant lasers, magic spells.
+- He's got a resilience that just completely compels.
+
+- So Palpatine throws lightning? Okay.
+- Link's got a shield for that exact same reason.
+- It's not some flimsy piece of wood,
+- It holds up in any season.
+
+- And let's be real, Link's no slouch with a blade.
+- He's precise, he's got the skill.
+- He's taken down colossal beasts,
+- With nothing but pure will.
+
+- That Master Sword's got history,
+- A power all its own.
+- It's not just sharp, it's imbued with light,
+- A darkness overthrown.
+
+- So yeah, while Palpatine's got tricks,
+- And the Force can be intense,
+- Putting money on Link to pull through?
+- Honestly, it just makes sense.
+
+
+*better version, definetly not made with ai.
