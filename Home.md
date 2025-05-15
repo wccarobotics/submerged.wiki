@@ -98,3 +98,4 @@ WE ARE THE CHAMPIONS
 - [[Another One (info) Valorie i think]]
 - [[Metal sonic speech]]
 - [[ideas, tell me what i should bring to school. please press this page to see the rules about this page]]
+- [[Meeting with Valerie Hagan      P.D]]
