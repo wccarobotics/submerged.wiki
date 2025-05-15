@@ -7,7 +7,7 @@ Please suggest items to bring to school in the area called "Inbox
 # Rule 3
 do NOT spam
 
-# Rule 3
+# Rule 4
 HAVE FUN SUGGESTING IDEAS!!!
 
 
