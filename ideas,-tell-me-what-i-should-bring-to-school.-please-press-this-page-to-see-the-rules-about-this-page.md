@@ -16,3 +16,4 @@ HAVE FUN SUGGESTING IDEAS!!!
 * [suggested by anonymous]   chicken leg [not school safe, cannot do]
 * [suggested by anonymous] $100 for everyone
 * [suggested by anonymous] pure uranium [not school safe sadly 😭]
+   suggest by a anonmous   you should bring a bomb but it is super nice and save people trust
