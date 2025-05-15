@@ -12,6 +12,7 @@
 ![iPhone](https://github.com/user-attachments/assets/d96a4663-519a-43be-b0ad-6bf8825cf104)
 LINK: https://forms.gle/ajcpJDmPe4ZDet688
 
+![strategy](https://github.com/user-attachments/assets/e9838d8d-7e2f-4552-9868-0c0a8272bd6e)
 
 https://github.com/user-attachments/assets/ee377fbc-013e-40b2-aa53-fb96c4a1ad7a
 
