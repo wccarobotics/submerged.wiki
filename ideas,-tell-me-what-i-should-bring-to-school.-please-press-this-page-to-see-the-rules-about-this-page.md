@@ -19,3 +19,4 @@ HAVE FUN SUGGESTING IDEAS!!!
 * [suggested by anonymous]   chicken leg 
 * [suggested by anonymous] $100 for everyone
 * [suggested by anonymous] pure uranium [not school safe sadly 😭]
+* [suggested by phanaelah] batcat
