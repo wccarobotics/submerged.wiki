@@ -2,6 +2,6 @@
 
 ![Link's Restaurant ](https://github.com/user-attachments/assets/9be6b123-7971-451a-8f0c-10802f8fcf12)
 
-![Indiana Jones](https://github.com/user-attachments/assets/fd0cb44d-813d-4ee1-8583-9b7471020003)
+![10^100 search](https://github.com/user-attachments/assets/89453882-721d-4c5c-b910-5933c8dbcd75)
 
 ![Samsung Galaxy](https://github.com/user-attachments/assets/e151a384-8394-4bcb-baa1-56c67954720d)
