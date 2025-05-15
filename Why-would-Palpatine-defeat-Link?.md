@@ -1,29 +1,7 @@
-- "Why would Palpatine defeat Link?"
-- I often hear people say.
-- In what way could Palpatine live
-- To see another day?
--
-- Link's sword-fighting skills are better
-- And dare I almost say
-- That Palpatine would lose to Link
-- But the answer is: no way!
--
-- Right now you might be thinking
-- "How could Palpatine win?"
-- Link seems like the favorite,
-- So why don't I give in?
--
-- The answer is simple:
-- and that is with the force.
-- Is it strong enough to defeat Link though?
-- And to that I say: "Of course!"
--
-- The force is very powerful,
-- But Link is pretty good.
-- So could the force defeat Link?
-- Well, I believe it could.
--
-- Palpatine could use force lightning 
-- And here this story takes a bend
-- Because as Link absorbs the voltage 
-- He knows he's met his end.
+The M.E.A.N. has deleted this page
+
+Reason: False information
+
+If you feel this is unjust, talk to a M.E.A.N. agent
+
+![M E A N -removebg-preview](https://github.com/user-attachments/assets/c12a2052-483f-4b1c-a7c0-0ea170f4d690)
