@@ -16,3 +16,9 @@ Each day, record what you DID and what you LEARNED.
 - The ocean twilight zone is a layer of water that lies 200 to 1,000 meters below the ocean surface, just beyond the reach of sunlight. Also known as the mesopelagic, it is defined by the amount of light that penetrates the water above it: enough for animals to see, but too dim for plant life to grow. The twilight zone contains a large and least exploited fish stock and recycles about 80% of the organic material that sinks from the surface waters.
 - The depths from 1,000-4,000 meters (3,300 - 13,100 feet) comprise the bathypelagic zone. Due to its constant darkness, this zone is also called the midnight zone. The only light at this depth and lower comes from the bioluminescence of the animals themselves.
 1-Aboard R/V Falkor, the group will head straight to the volcanic region to obtain a detailed geological understanding of up to 12 different submarine volcanoes. What makes this expedition unique is that the team will attempt to do this across a suite of volcanos for the very first time. The idea is that neighboring volcanoes eject larvae or produce refuge, so that when one is erupting species move between the volcanoes.
+
+# Presentation script
+
+## Rick Carlton meeting
+
+## Lessons learned
