@@ -15,4 +15,4 @@ HAVE FUN SUGGESTING IDEAS!!!
 * [suggested by anonymous] bring a monkey costume
 * [suggested by anonymous]   chicken leg [not school safe, cannot do]
 * [suggested by anonymous] $100 for everyone
-* [suggested by anonymous] pure uranium
+* [suggested by anonymous] pure uranium [not school safe sadly 😭]
