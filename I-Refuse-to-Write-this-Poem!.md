@@ -19,9 +19,9 @@
 - But for some reason, I'm still writing
 -
 - I may eventually make a poem
-- About Sonic and Link
-- But until I receive and apology,
-- I will not rethink.
+- About Sonic and Link someday.
+- But right now I'm still fuming
+- Over Lucas' foul play.
 
-Copyright 2025 Caleb West / Poetic Propaganda, Inc. This file may not be deleted, changed, or copied without permission. All rights reserved.
+Copyright 2025 Caleb West / Poetic Propaganda, Inc. This file may not be deleted, changed, or copied without permission. All rights reserved. If you would like a poem by Poetic Propaganda, Inc., talk to Caleb or leave it in the footer or something. Honestly, I really don't care.
 
