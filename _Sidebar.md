@@ -1,5 +1,4 @@
 
-https://github.com/user-attachments/assets/f834d68b-47f2-406f-b651-2d64f43d26ee
 
 ![Chop-Chop get to work](https://github.com/user-attachments/assets/4c2c43de-1b11-4845-b698-947775b7520b)
 
