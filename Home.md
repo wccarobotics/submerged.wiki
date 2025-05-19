@@ -6,6 +6,8 @@ The meme police has resumed limited operations. Stay Alert...
 
 WE ARE THE CHAMPIONS 
 
+If you have read my poems, "Why Would Palpatine Defeat Link?" and "I Refuse to Write this Poem!" and would like an extremely biased piece of propaganda, talk to Caleb or leave an idea for a poem below.
+
 
 # Presentation Scripts
 
