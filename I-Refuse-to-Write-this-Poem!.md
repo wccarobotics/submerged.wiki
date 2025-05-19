@@ -4,7 +4,7 @@
 - And I've decided to rethink.
 -
 - You see I talked to my friend Lucas
-- And he said
+- And Lucas said
 - That he would like a poem
 - Of how Sonic could be dead
 -
