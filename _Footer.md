@@ -2,7 +2,7 @@
 
 to become a Pokémon Trainer, click here -> https://form.jotform.com/251255070874154
 
-**Warning: The following poem may contain false or misleading opinions. Read at your own discretion.**
+**Warning: Do not read if you disagree with certain facts. Read at your own discretion.**
 
 Why would Palpatine defeat Link?
 - "Why would Palpatine defeat Link?"
