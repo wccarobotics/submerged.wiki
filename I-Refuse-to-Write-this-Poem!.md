@@ -1,0 +1,14 @@
+- I refuse to write this poem
+- I've been writing it all day
+- Now I'm getting kind of bored
+- And I think I'd rather play.
+-
+- I refuse to write this poem
+- I'm not having any fun
+- And I can't wait until
+- This poem is done.
+-
+- I refuse to write this poem
+- And now I'm kind of sad
+- Because I spent so much time on a poem
+- That is actually pretty bad.
