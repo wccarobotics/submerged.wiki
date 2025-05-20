@@ -23,5 +23,7 @@
 - But right now I'm still fuming
 - Over Lucas' foul play.
 
+Also See: [[Why Would Palpatine Defeat Link?]] and [[I Refuse to Write this Poem!]]
+
 Copyright 2025 Caleb West / Poetic Propaganda, Inc. This file may not be deleted, changed, or copied without permission. All rights reserved. If you would like a poem by Poetic Propaganda, Inc., talk to Caleb or leave it in the footer or something.
 
