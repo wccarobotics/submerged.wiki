@@ -6,7 +6,7 @@ The meme police has resumed limited operations. Stay Alert...
 
 WE ARE THE CHAMPIONS 
 
-If you have read my poems, [[Why Would Palpatine Defeat Link?]] and [[That Time When I Was Going To Write A Poem About Link vs. Sonic But Then I Decided To Change My Mind]] and would like an extremely biased piece of propaganda, talk to Caleb or leave an idea for a poem below.
+If you have read my poems, [[Why Would Palpatine Defeat Link?]], [[I Refuse to Write this Poem!]] and [[That Time When I Was Going To Write A Poem About Link vs. Sonic But Then I Decided To Change My Mind]] and would like an extremely biased piece of propaganda, talk to Caleb or leave an idea for a poem below.
 
 # (Extremely Biased) Poems By Caleb
 
