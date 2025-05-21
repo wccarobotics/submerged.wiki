@@ -2,7 +2,7 @@
 
 ![Chop-Chop get to work](https://github.com/user-attachments/assets/4c2c43de-1b11-4845-b698-947775b7520b)
 
-![Link's Restaurant ](https://github.com/user-attachments/assets/9be6b123-7971-451a-8f0c-10802f8fcf12)
+![oh dayum](https://github.com/user-attachments/assets/32b2c101-66d6-4815-b54a-eb495fa7951e)
 
 ![10^100 search](https://github.com/user-attachments/assets/89453882-721d-4c5c-b910-5933c8dbcd75)
 
