@@ -15,4 +15,12 @@
 - Meeting with Valerie Hagan - Leo
 - Meeting with Ken Wetmore and Stephen Arrington - Phanaleah
 
-HI
+# Robot Design
+
+- Last year - Nathaneal
+- Robot bases and testing - Leo
+- Mission analysis and Prototyping - Payton
+- Attachment development - Phanaleah
+- Programming - Lucas
+- Mission strategy - Caleb
+- Lessons learned and advice - Joseph
