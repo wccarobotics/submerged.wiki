@@ -4,23 +4,23 @@
 
 # Innovation Project
 
-- Research - William
-- Project Plan - Weston
-- Identifying problem, more research - Joseph
-- Initial proposal - Leo
-- Meeting with Dr. Gambino - Lucas
-- Updated proposal - Caleb
-- Meeting with Diving instructor - Payton
-- Updated proposal - Caleb
-- Meeting with Valerie Hagan - Leo
-- Meeting with Ken Wetmore and Stephen Arrington - Phanaleah
+- [[Script - Research]] - William
+- [[Script - Project Plan]] - Weston
+- [[Script - Identifying problem, more research]] - Joseph
+- [[Script - Initial proposal]] - Leo
+- [[Script - Meeting with Dr. Gambino]] - Lucas
+- [[Script - Updated proposal]] - Caleb
+- [[Script - Meeting with Diving instructor]] - Payton
+- [[Script - Updated proposal]] - Caleb
+- [[Script - Meeting with Valerie Hagan]] - Leo
+- [[Script - Meeting with Ken Wetmore and Stephen Arrington]] - Phanaleah
 
 # Robot Design
 
-- Last year - Nathaneal
-- Robot bases and testing - Leo
-- Mission analysis and Prototyping - Payton
-- Attachment development - Phanaleah
-- Programming - Lucas
-- Mission strategy - Caleb
-- Lessons learned and advice - Joseph
+- [[Script - Last year]] - Nathaneal
+- [[Script - Robot bases and testing]] - Leo
+- [[Script - Mission analysis and Prototyping]] - Payton
+- [[Script - Attachment development]] - Phanaleah
+- [[Script - Programming]] - Lucas
+- [[Script - Mission strategy]] - Caleb
+- [[Script - Lessons learned and advice]] - Joseph
