@@ -1,0 +1,19 @@
+- Why would Link defeat Sonic?
+- I often hear people say
+- In what way could Link survive
+- To see another day?
+-
+- Sonic runs so much faster
+- And dare I almost say
+- That Link would get cooked by Sonic
+- But the answer is... No way!
+-
+- With Sonic running at the speed of sound
+- How could Link defeat him?
+- Sonic is actually pretty strong
+- So in what way could Link beat him?
+-
+- While it is true that Sonic is fast
+- In the air, he's kind of stuck
+- So if Link Ultrahands him up off the ground, 
+- Then Sonic is out of luck.
