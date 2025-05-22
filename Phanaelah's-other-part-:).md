@@ -16,4 +16,4 @@ He talked about safety and how diving can put a life at risk
 
 He also talked about his own life experiences
 
-He also talked about KISS
+He also talked about KISS which means Keep It Simple Stupid
