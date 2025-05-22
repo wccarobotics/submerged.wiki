@@ -1,1 +1,1 @@
-so are project plan is baes on the rubricked, and we did Reseach and then we came up with a problem and a solution to the problem and then we talk to expert to improve are solution.
+So our project plan was based on the rubrics. We did Reseach and then we came up with a problem and a solution to the problem and then we talked to experts and we used their feedback to improve our solution. 
