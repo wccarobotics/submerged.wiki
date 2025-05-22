@@ -1,6 +1,3 @@
-
-https://github.com/user-attachments/assets/f834d68b-47f2-406f-b651-2d64f43d26ee
-
 ![Chop-Chop get to work](https://github.com/user-attachments/assets/4c2c43de-1b11-4845-b698-947775b7520b)
 
 ![Link's Restaurant ](https://github.com/user-attachments/assets/9be6b123-7971-451a-8f0c-10802f8fcf12)
