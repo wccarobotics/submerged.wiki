@@ -17,10 +17,10 @@
 
 # Robot Design
 
-- [[Script - Last year]] - Nathaneal
+- [Script - Last year](https://github.com/wccarobotics/submerged/wiki/Nathan-Presentation-script) - Nathaneal
 - [[Script - Robot bases and testing]] - Leo
 - [[Script - Mission analysis and Prototyping]] - Payton
-- [[Script - Attachment development]] - Phanaleah
+- [Script - Attachment development](https://github.com/wccarobotics/submerged/wiki/Phanaelah%27s-Part-%3A%29) - Phanaleah
 - [[Script - Programming]] - Lucas
 - [[Script - Mission strategy]] - Caleb
 - [[Script - Lessons learned and advice]] - Joseph
