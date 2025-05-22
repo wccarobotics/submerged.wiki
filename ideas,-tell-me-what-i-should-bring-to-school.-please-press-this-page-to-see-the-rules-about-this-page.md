@@ -17,7 +17,7 @@ HAVE FUN SUGGESTING IDEAS!!!
 * [suggested by anonymous] bring all your hats and wear them all
 * [suggested by anonymous] bring a monkey costume
 * [suggested by bootleg metal sonic] bring me boy
-* [suggested by anonymous]   chicken leg 
+* [suggested by anonymous] yum yum
 * [suggested by anonymous] $100 for everyone
 * [suggested by anonymous] pure uranium [not school safe sadly 😭]
 * [suggested by phanaelah] batcat
