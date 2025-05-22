@@ -2,8 +2,8 @@
 A diving suit that uses electrolysis to allow SCUBA divers to stay underwater longer
 takes in water, distills it, and electrolyzes it to generate oxygen to breathe
 
+# Met with chemistry professor (Dr. Gambino) - Lucas
 
-Met with chemistry professor (Dr. Gambino) - Lucas
 Learned
 That you can't breathe pure oxygen, you need a filler gas
 Pressure increases the further you go under water, by 1 atmosphere per 33 feet
