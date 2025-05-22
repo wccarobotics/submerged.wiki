@@ -1,6 +1,6 @@
 We met with a recreational diver named pastor ken wetmore
 
-He really liked our idea
+He said he really liked our idea
 
 He told us about rebreathers and how they work
 
