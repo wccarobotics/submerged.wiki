@@ -10,6 +10,8 @@ If you have read my poems, [[Why Would Palpatine Defeat Link?]], [[I Refuse to W
 
 # (Extremely Biased) Poems By Caleb
 
+# Bootleg Metal Sonic is coool
+
 
 # anonymous
 
