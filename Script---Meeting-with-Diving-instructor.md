@@ -1,0 +1,2 @@
+ Also, we met a diving instructor named in Rick Carlton, we showed them our proposal for the suit, and you said you liked it. He also told us about his adventures around the world he has been to Egypt the Red Sea and plan to go caved diving. He told us that Increased pressure means you use up air supply faster, Increased pressure means your body absorbs more Nitrogen, need decompression stops, Otherwise, Nitrogen bubbles in body will expand, causing the bends.
+
