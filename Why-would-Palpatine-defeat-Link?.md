@@ -1,3 +1,5 @@
+**Warning: This poem contains information that smart people may find upsetting. Read at your own discretion.**
+
 Why would Palpatine defeat Link?
 - "Why would Palpatine defeat Link?"
 - I often hear people say.
