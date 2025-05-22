@@ -13,7 +13,7 @@
 - [[Script - Meeting with Diving instructor]] - Payton
 - [[Script - Updated proposal]] - Caleb
 - [[Script - Meeting with Valerie Hagan]] - Leo
-- [[Script - Meeting with Ken Wetmore and Stephen Arrington]] - Phanaleah
+- [[Script - Meeting with Ken Wetmore and Stephen Arrington]] - Phanaelah
 
 # Robot Design
 
