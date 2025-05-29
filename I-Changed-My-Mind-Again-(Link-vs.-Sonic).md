@@ -16,4 +16,4 @@
 - While it is true that Sonic is fast
 - In the air, he's kind of stuck
 - So if Link Ultrahands him up off the ground, 
-- Then Sonic is out of luck.
+- Then Sonic's out of luck.
