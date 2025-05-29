@@ -1,0 +1,1 @@
+A lot went into our mission strategy this year, and what we came up with was to avoid crossing the board more than once, complete multiple missions that are close to each other with the same attachment, and use passive attachments when we can.
