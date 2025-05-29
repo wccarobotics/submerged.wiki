@@ -9,4 +9,8 @@
 
 ![oh dayum](https://github.com/user-attachments/assets/32b2c101-66d6-4815-b54a-eb495fa7951e)
 
-![Playstation (1)](https://github.com/user-attachments/assets/65f05523-ae21-4d0a-905d-f70c365b8404)
+![Playstation (1)](https://github.com/user-attachments/assets/65f05523-ae21-
+
+https://github.com/user-attachments/assets/a690cac7-9608-43a0-92be-25a6592dbfc7
+
+4d0a-905d-f70c365b8404)
