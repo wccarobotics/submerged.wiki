@@ -7,7 +7,7 @@ ICI Center
 Daytona Beach, FL 32114  
 
 - [Official Tournament Website](https://floridasunshineinvitational.com/)
-- [Schedule App](https://my.yapp.us/SUBMERGED) - You can install this on your phone
+- [Tournament Schedule App](https://my.yapp.us/SUBMERGED) - You can install this on your phone
 
 ## Information needed
 
