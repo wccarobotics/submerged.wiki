@@ -33,7 +33,8 @@ Excursion day: Visit [Kennedy Space Center](https://www.kennedyspacecenter.com/)
 Robot Game Practice
 
 ### Thursday, June 26th
-Tournament Robot Game Runs
+Opening Ceremony  
+Tournament Robot Game Runs  
 
 ### Friday, June 27th
 Team judging presentations (not open to public)
