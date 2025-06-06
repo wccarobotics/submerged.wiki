@@ -2,12 +2,12 @@
 
 The tournament will take place from June 24th to 8th at Embry-Riddle Aeronautical University in Daytona Beach, Florida.
 
-[Official Tournament Website](https://floridasunshineinvitational.com/)
-[Schedule App](https://my.yapp.us/SUBMERGED) - You can install this on your phone
+- [Official Tournament Website](https://floridasunshineinvitational.com/)
+- [Schedule App](https://my.yapp.us/SUBMERGED) - You can install this on your phone
 
 ## Information needed
 
-Please text Daniel Plaisted with the following information.
+Please text or email Daniel Plaisted with the following information.
 
 - Who is coming?
   - We need full names of all students as well as family members, friends etc. who are coming.  We also need ages for anyone under 18.  We need this so we can get badges for everyone to enter the event.
