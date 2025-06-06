@@ -5,6 +5,7 @@ The tournament will take place from June 24th to 8th at Embry-Riddle Aeronautica
 ICI Center  
 600 S Clyde Morris Blvd  
 Daytona Beach, FL 32114  
+[Google Maps Link](https://maps.app.goo.gl/dmFUoRsUXaewQAHH8)
 
 - [Official Tournament Website](https://floridasunshineinvitational.com/)
 - [Tournament Schedule App](https://my.yapp.us/SUBMERGED) - You can install this on your phone
