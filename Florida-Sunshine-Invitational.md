@@ -5,7 +5,7 @@ The tournament will take place from June 24th to 8th at Embry-Riddle Aeronautica
 [Official Tournament Website](https://floridasunshineinvitational.com/)
 [Schedule App](https://my.yapp.us/SUBMERGED) - You can install this on your phone
 
-# Information needed
+## Information needed
 
 Please text Daniel Plaisted with the following information.
 
@@ -16,3 +16,26 @@ Please text Daniel Plaisted with the following information.
 - Who needs lodging?
   - WCCA will provide lodging for students that want it.  We understand that some students will be staying with their families, so we need to know who needs lodging so we know how many hotel rooms to reserve.
   - We will be staying at [Home2 Suites By Hilton Daytona Beach Speedway](https://www.booking.com/Share-B0f4ZJ), if you would like to book a room for your family in the same hotel
+
+## Tournament schedule
+
+### Monday, June 23rd
+Travel to Daytona Beach.  Check into hotel.
+
+### Tuesday, June 24th
+Excursion day: Visit [Kennedy Space Center](https://www.kennedyspacecenter.com/)
+
+### Wednesday, June 25th
+Robot Game Practice
+
+### Thursday, June 26th
+Tournament Robot Game Runs
+
+### Friday, June 27th
+Team judging presentations (not open to public)
+
+### Saturday, June 28th
+Award ceremony (1:30 - 3:00 pm)
+
+### Sunday, June 29th
+Travel back to Bradenton
