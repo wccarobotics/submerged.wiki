@@ -31,11 +31,14 @@ Travel to Daytona Beach.  Check into hotel.
 Excursion day: Visit [Kennedy Space Center](https://www.kennedyspacecenter.com/)
 
 ### Wednesday, June 25th
-Robot Game Practice
+- 12:00 - Robot Game Practice starts
+- 3:00 - Opening Ceremony
+- 3:30 - Cultural Festival
 
 ### Thursday, June 26th
-Opening Ceremony  
-Tournament Robot Game Runs  
+- 9:00 - Robot Game Opening Ceremony  
+- 9:00 - 5:00 - Robot Game runs
+- 6:00 pm - 9:00 pm - Team social at [GameTime Daytona Arcade](https://www.gametimeplayers.com/home-daytona/)
 
 ### Friday, June 27th
 Team judging presentations (not open to public)
