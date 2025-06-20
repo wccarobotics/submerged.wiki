@@ -24,7 +24,11 @@ Please text or email Daniel Plaisted with the following information.
 
 ## Meals
 
-[FSI Menu](https://raw.githubusercontent.com/wccarobotics/submerged/main/docs/FSI%202025%20Menu.pdf)
+The team will be eating lunch and dinner at the Boundless Cafe on Emory-Riddle campus.  For others that would like to eat with us, meal tickets will need to be purchased ahead of time, by Sunday the 22nd.  The price is $12 per person for lunch and $14 for dinner.
+
+Here is the menu of what the food will be for each meal: [FSI Boundless Menu](https://github.com/wccarobotics/submerged/blob/main/docs/FSI%202025%20Menu.pdf)
+
+Here is the link to purchase meal tickets: [FSI Meal Tickets](https://infinitycoe.square.site/shop/fsi2025/IJG3A2ATWEVJWYY2V7TEQIZK?page=1&limit=30&sort_by=name&sort_order=asc)
 
 ## Tournament schedule
 
