@@ -41,10 +41,12 @@ Excursion day: Visit [Kennedy Space Center](https://www.kennedyspacecenter.com/)
 - 6:00 pm - 9:00 pm - Team social at [GameTime Daytona Arcade](https://www.gametimeplayers.com/home-daytona/)
 
 ### Friday, June 27th
-Team judging presentations (not open to public)
+- 9:00 am - Team judging presentations start (not open to public)
+- 3:30 pm - Alliance matches start for our team
 
 ### Saturday, June 28th
-Award ceremony (1:30 - 3:00 pm)
+- 10:00 - Church service at [Daytona Beach Seventh-day Adventist Church](https://www.dbadventist.org/)
+- 1:00 - Award ceremony (Attendance optional)
 
 ### Sunday, June 29th
 Travel back to Bradenton
