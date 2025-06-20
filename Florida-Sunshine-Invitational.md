@@ -22,6 +22,10 @@ Please text or email Daniel Plaisted with the following information.
   - WCCA will provide lodging for students that want it.  We understand that some students will be staying with their families, so we need to know who needs lodging so we know how many hotel rooms to reserve.
   - We will be staying at [Home2 Suites By Hilton Daytona Beach Speedway](https://www.booking.com/Share-B0f4ZJ), if you would like to book a room for your family in the same hotel
 
+## Meals
+
+[FSI Menu](https://raw.githubusercontent.com/wccarobotics/submerged/main/docs/FSI%202025%20Menu.pdf)
+
 ## Tournament schedule
 
 ### Monday, June 23rd
