@@ -1,6 +1,6 @@
 # Florida Sunshine Invitational Information
 
-The tournament will take place from June 24th to 8th at Embry-Riddle Aeronautical University in Daytona Beach, Florida.  The address is:
+The tournament will take place from June 24th to 28th at Embry-Riddle Aeronautical University in Daytona Beach, Florida.  The address is:
 
 ICI Center  
 600 S Clyde Morris Blvd  
