@@ -67,4 +67,4 @@ Each day, record what you DID and what you LEARNED.
 #4/28/25
 i fixed the scissors attachment
 
-https://thafd.bing.com/th/id/OIP.w_SgEDteqNg0FGabyevQYwHaIv?rs=1&pid=ImgDetMain
+https://thafd.bing.com/th/id/OIP.w_SgEDteqNg0FGabyevQYwHaIv?rs=1&pid=ImgDetMain                                                                                                                  hi my sigmas
