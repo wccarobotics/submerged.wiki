@@ -69,6 +69,6 @@ i fixed the scissors attachment
 
 https://thafd.bing.com/th/id/OIP.w_SgEDteqNg0FGabyevQYwHaIv?rs=1&pid=ImgDetMain                                                                                                                  hi my sigmas  
 
-<img width="474" height="434" alt="image" src="https://github.com/user-attachments/assets/3e2960e6-9e65-4505-872e-36a8a9308ad6" />
 
 
+<img width="474" height="266" alt="image" src="https://github.com/user-attachments/assets/62687bc7-97ba-48a2-9441-2477bf7237fd" />
