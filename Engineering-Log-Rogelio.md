@@ -143,7 +143,8 @@ Each day, record what you DID and what you LEARNED.
 
  # 5/13/25
  - sorted legos 
-<img width="889" height="2000" alt="443275079-9be6b123-7971-451a-8f0c-10802f8fcf12" src="https://github.com/user-attachments/assets/e36fe790-632e-4d20-9d99-faa694a2e09f" />
+![Emmet Ladrikowski (LM2)](https://github.com/user-attachments/assets/862bc5a4-c0a2-4bb5-8888-2d492cf53ccf)
+
 
 
  
